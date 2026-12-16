@@ -1,0 +1,30 @@
+camera_name: raisa_c922
+image_width: 960
+image_height: 540
+checkerboard_cols: 10
+checkerboard_rows: 7
+square_size_m: 0.025
+samples: 20
+reprojection_error_px: 0.569233
+camera_matrix:
+  rows: 3
+  cols: 3
+  data:
+  - 712.9663024127308
+  - 0.0
+  - 499.3825459463081
+  - 0.0
+  - 713.9625163926592
+  - 250.9558447798939
+  - 0.0
+  - 0.0
+  - 1.0
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data:
+  - 0.036949687792914326
+  - 0.05051629195089432
+  - 0.000900574106448432
+  - 0.00833914564205936
+  - -0.26889381179813177

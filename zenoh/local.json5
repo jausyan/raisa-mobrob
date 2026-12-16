@@ -1,0 +1,7 @@
+// zenoh-bridge-ros2dds on THIS PC, ROS domain 43. Connects THROUGH the SSH tunnel local_up.sh opens (local 7448 -> robot 7447).
+// What can arrive is decided by the robot-side allow-list (zenoh/robot.json5).
+{
+  connect: { endpoints: ["tcp/127.0.0.1:7448"] },
+  scouting: { multicast: { enabled: false } },
+  plugins: { ros2dds: { domain: 43 } },
+}

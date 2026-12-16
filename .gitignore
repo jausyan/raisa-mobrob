@@ -1,0 +1,51 @@
+# colcon / ROS 2 build output
+build/
+install/
+log/
+build_raw/
+install_raw/
+
+# runtime state of the helper scripts (script/*_start.sh): pid files and logs
+run/
+*.pid
+*.log
+
+# editor, assistant and local tooling
+.vscode/
+.remember/
+.claude/
+graphify-out/
+.idea/
+*.swp
+*~
+
+# Python / C++ caches
+__pycache__/
+*.pyc
+.pytest_cache/
+*.o
+*.a
+
+# recordings, captures and scratch data (large, may show people)
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.bag
+*.db3
+rosbag2_*/
+*.jpg
+*.jpeg
+*.png
+!docs/**/*.png
+
+# vendor SDK documents from Reeman (PDFs/zip, not ours to redistribute, 7 MB)
+dev/
+
+# secrets: never commit credentials, tokens or robot configs
+.env
+*.env
+*.pem
+*.key
+robot.yaml
+gateway.env
