@@ -45,7 +45,27 @@ void wait(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, float
     }
 }
 
-bool moveTo(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, float x, float y, float z, const NavMonitorParams &nav) {
+std::string waitForButton(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, const std::vector<std::string> &accept, double timeout,
+                          const std::function<void(double)> &tick) {
+    node->clearButtons();
+    const double t0 = node->now().seconds();
+    while (rclcpp::ok()) {
+        rclcpp::spin_some(node);
+        if (node->isStopRequested()) return "cancel";
+        while (auto b = node->popButton()) {
+            if (*b == "cancel") return "cancel";
+            for (const auto &a : accept) if (*b == a) return *b;
+        }
+        const double left = timeout > 0 ? timeout - (node->now().seconds() - t0) : -1.0;
+        if (timeout > 0 && left <= 0) return "";
+        if (tick) tick(left);
+        rate.sleep();
+    }
+    return "";
+}
+
+bool moveTo(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, float x, float y, float z, const NavMonitorParams &nav,
+            const std::function<void(const NavStatus&)> &tick) {
     RCLCPP_INFO(node->get_logger(), "moveTo (%.2f, %.2f) heading %.2f", x, y, z);
 
     // 0) do not publish before reeman_bridge is matched: an early goal is lost silently
@@ -115,13 +135,15 @@ bool moveTo(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, flo
             default: break;
         }
         node->publishState("MOVE dist=" + std::to_string(s.dist).substr(0, 4) + "m");
+        if (tick) tick(s);
         rate.sleep();
     }
     node->publishCancel();
     return false;
 }
 
-bool centeringFace(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, const FaceParams &fp, float timeout, float hold_time) {
+bool centeringFace(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, const FaceParams &fp, float timeout, float hold_time,
+                   const std::function<void()> &tick) {
     const bool use_vf = fp.source == "vision_face";
     RCLCPP_INFO(node->get_logger(), "centeringFace: source=%s, hold %.1f s, timeout %.0f s", fp.source.c_str(), hold_time, timeout);
     FaceServo servo(fp.servo);
@@ -141,6 +163,7 @@ bool centeringFace(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &ra
 
     while (rclcpp::ok()) {
         rclcpp::spin_some(node);
+        if (tick) tick();
         const double now = node->now().seconds();
         if (node->isStopRequested()) { RCLCPP_WARN(node->get_logger(), "centeringFace: stop requested"); stopRobot(node); return false; }
         if (now - t0 > timeout) {

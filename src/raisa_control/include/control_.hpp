@@ -2,6 +2,7 @@
 #define CONTROL___HPP
 
 #include <rclcpp/rclcpp.hpp>
+#include <functional>
 #include <string>
 #include "math_.hpp"
 #include "nav_monitor_.hpp"
@@ -58,7 +59,8 @@ bool waitForStart(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rat
      * - true when started, false on shutdown.
      */
 
-bool moveTo(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, float x, float y, float z, const NavMonitorParams &nav);
+bool moveTo(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, float x, float y, float z, const NavMonitorParams &nav,
+            const std::function<void(const NavStatus&)> &tick = nullptr);
     /**
      * Move the robot to a point in the map frame and wait until it arrives. The goal goes through reeman_bridge, so
      * the safety gate applies (e-stop, navigation mode, goal on free map space); a refused goal fails here.
@@ -75,12 +77,26 @@ bool moveTo(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, flo
      * It first waits (up to nav.start_timeout) until reeman_bridge is connected, because a goal published before
      * DDS has matched the bridge is dropped without any error (also fails fast if the ROS_DOMAIN_ID is wrong).
      *
+     * - tick: optional, called every loop while the base is moving (the interactive missions use it to update the screen).
+     *
      * returns:
      * - true if it arrived, false if the bridge was not found, the goal was refused, the base failed or stopped it,
      *   it timed out, or /mission/stop was received (the Reeman goal is cancelled in every failure case).
      */
 
-bool centeringFace(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, const FaceParams &fp, float timeout, float hold_time);
+std::string waitForButton(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, const std::vector<std::string> &accept, double timeout,
+                          const std::function<void(double)> &tick = nullptr);
+    /**
+     * Wait for a button from the kiosk page (mission/button). Buttons not in `accept` are ignored (a double tap or a button from an old
+     * screen does nothing). "cancel" is always accepted, and /mission/stop counts as "cancel".
+     *
+     * - tick: optional, called every loop with the seconds left (timeout > 0), to keep the screen updated.
+     *
+     * returns: the accepted button id, "cancel", "" on timeout, or "" when ROS is shutting down.
+     */
+
+bool centeringFace(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &rate, const FaceParams &fp, float timeout, float hold_time,
+                   const std::function<void()> &tick = nullptr);
     /**
      * Face engagement. With fp.source = "vision_face" (default) it reads the `vision_face` package:
      *  - vision_face autonomous (default): vision_face itself aligns and approaches (face_dist in its vision_config.yaml). This function
@@ -101,6 +117,7 @@ bool centeringFace(const std::shared_ptr<RaisaController>&node, rclcpp::Rate &ra
      * - fp: servo, camera and sensor-fusion parameters.
      * - timeout: seconds before giving up if no face was engaged.
      * - hold_time: seconds to stay engaged before the function returns.
+     * - tick: optional, called every loop (the interactive missions keep their kiosk screen alive with it).
      *
      * returns:
      * - true if a face was engaged for hold_time, false on timeout or /mission/stop.

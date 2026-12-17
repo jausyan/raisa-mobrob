@@ -21,6 +21,7 @@
 #include <geometry_msgs/msg/pose_stamped.hpp>
 #include <geometry_msgs/msg/twist.hpp>
 #include <geometry_msgs/msg/vector3_stamped.hpp>
+#include <sensor_msgs/msg/compressed_image.hpp>
 #include <sensor_msgs/msg/image.hpp>
 #include <sensor_msgs/msg/point_cloud2.hpp>
 #include <std_msgs/msg/bool.hpp>
@@ -32,6 +33,9 @@
 #include "fast_servo_.hpp"
 #include "face_tracker_.hpp"
 #include "pose_history_.hpp"
+#include "vision_gate_.hpp"
+#include "vision_order_.hpp"
+#include "hand_trigger_.hpp"
 
 /// Haar-cascade face tracking for RAISA, laid out like vision_video:
 ///   camera / MJPEG url / video file / image topic -> Haar face detection -> tracker -> solvePnP pose
@@ -145,7 +149,23 @@ private:
   cv::Size frame_size_;
   std::string last_state_;
   bool moving_ = false;
-  bool paused_ = false;
+  bool paused_ = false;                                       // vision_face/pause (the mission programs)
+  // mode from the order topic (vision_order_.hpp): FACE (default) | HAND (classifier trigger only, never drives) | PAUSE (frames ignored)
+  VisionMode mode_ = VisionMode::FACE;
+  VisionMode after_hand_trigger_ = VisionMode::FACE;          // mode entered when the hand trigger fires
+  HandTrigger hand_trigger_;
+  double hand_frame_period_ = 0.1, last_hand_frame_ = -1e9;
+  int hand_jpeg_quality_ = 80;
+  void setMode(VisionMode m, const std::string & why);
+  void orderCallback(const std::string & text);
+  void handCallback(const std::string & text);
+  void publishHandFrame(const cv::Mat & frame, double t);
+  void showModeFrame(const cv::Mat & frame, double t);        // preview window while the face pipeline is off (HAND / PAUSE)
+  double mode_since_ = 0.0;                                   // when the current mode started
+  HandReading last_hand_;
+  double last_hand_time_ = -1e9;
+  VisionGate gate_;                                           // + navigation / text-command hold, see vision_gate_.hpp
+  std::string gate_reason_;
 
   std::vector<std::pair<float, float>> laser_;
   double laser_time_ = 0.0;
@@ -176,4 +196,9 @@ private:
   rclcpp::Subscription<sensor_msgs::msg::PointCloud2>::SharedPtr laser_sub_;
   rclcpp::Subscription<geometry_msgs::msg::PoseStamped>::SharedPtr robot_sub_;
   rclcpp::Subscription<std_msgs::msg::Bool>::SharedPtr pause_sub_;
+  rclcpp::Subscription<std_msgs::msg::String>::SharedPtr command_sub_, nav_status_sub_;
+  rclcpp::Subscription<geometry_msgs::msg::PoseStamped>::SharedPtr goal_sub_;
+  rclcpp::Publisher<std_msgs::msg::String>::SharedPtr gate_pub_, mode_pub_, trigger_pub_;
+  rclcpp::Publisher<sensor_msgs::msg::CompressedImage>::SharedPtr hand_frame_pub_;
+  rclcpp::Subscription<std_msgs::msg::String>::SharedPtr order_sub_, hand_sub_;
 };

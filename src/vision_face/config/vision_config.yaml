@@ -1,51 +1,45 @@
-# vision_face: Haar face tracking + solvePnP pose + GStreamer stream + optional direct visual servoing (layout of vision_video)
 vision_face_node:
   ros__parameters:
-    # ---- mode ----
-    autonomous: true            # true  = the node also drives the robot (cmd_vel) to keep face_dist from the face
-                                # false = it only publishes the face pose (vision_face/pose, geometry_msgs) for a control package
-    face_dist: 0.5              # m, distance to keep from the face (along the optical axis, Z)
 
-    # ---- input ----
-    input_mode: "url"           # url (MJPEG / RTSP) | device (/dev/videoN) | file | topic (sensor_msgs/Image)
-    input_source: "http://127.0.0.1:8090/mjpeg"   # raisa-vision holds the C922 exclusively and serves it here
-    mirrored: true              # raisa-vision's image is mirrored: flipped back before detection.
-                                # If the robot turns AWAY from the face, this flag is wrong.
-    camera_width: 0             # only for input_mode: device (0 = driver default)
+    autonomous: true
+
+    face_dist: 0.5
+
+    input_mode: "url"
+    input_source: "http://127.0.0.1:8090/mjpeg"
+    mirrored: true
+
+    camera_width: 0
     camera_height: 0
     camera_fps: 0
-    camera_fourcc: ""           # e.g. "MJPG"
-    max_frame_age_s: 1.0        # no new frame for this long = no face
-    process_hz: 10.0            # max detection rate
-    control_hz: 20.0            # servo loop rate (cmd_vel must be repeated, the bridge has a watchdog)
-    max_pose_age_s: 1.0         # the face counts as visible this long after its last detection (the map position keeps the geometry)
-    cv_threads: 1               # OpenCV threads (the NUC is shared)
+    camera_fourcc: ""
+    max_frame_age_s: 1.0
+    process_hz: 10.0
+    control_hz: 20.0
+    max_pose_age_s: 1.0
+    cv_threads: 1
 
-    # ---- Haar cascade ----
-    cascade: "haarcascade_frontalface_default.xml"   # file name (searched in /usr/share/opencv4/haarcascades) or a full path
+    cascade: "haarcascade_frontalface_default.xml"
     scale_factor: 1.1
-    min_neighbors: 5            # higher = fewer false faces, more misses
+    min_neighbors: 5
     min_size_px: 40
-    detect_width: 480           # image is shrunk to this width before detection (speed)
+    detect_width: 480
 
-    # ---- tracker: locks the largest face, a second person does not steal the lock ----
     track_gate: 1.0
     track_min_scale: 0.5
     track_max_scale: 2.0
     track_ema: 0.6
     track_hold_s: 0.8
 
-    # ---- solvePnP: a Haar box is a square on the face. Tune object_width_m with one measured distance ----
     object_width_m: 0.15
     object_height_m: 0.15
     pose_frame_id: "camera_optical"
-    offset_x_m: 0.0             # added to the pose [m, camera frame]
+    offset_x_m: 0.0
     offset_y_m: 0.0
     offset_z_m: 0.0
-    crosshair_offset_x_px: 0    # [px, + = right] moves the crosshair; the pose is measured from the crosshair
-    crosshair_offset_y_px: 0    # [px, + = down]
+    crosshair_offset_x_px: 0
+    crosshair_offset_y_px: 0
 
-    # calibration of the RAISA C922 (from raisa_vision: ~/.ros/raisa_c922_calib.yaml, 10x7 board, 20 samples, error 0.57 px)
     calib_width: 960
     calib_height: 540
     camera_matrix: [712.9663024127308, 0.0, 499.3825459463081,
@@ -53,85 +47,77 @@ vision_face_node:
                     0.0, 0.0, 1.0]
     distortion_coeffs: [0.036949687792914326, 0.05051629195089432, 0.000900574106448432, 0.00833914564205936, -0.26889381179813177]
 
-    # ---- autonomous control: step-and-settle pulses (X = turn, Z = drive; Y is only reported) ----
-    # Built for the Reeman base as MEASURED on 2026-12-16: it ignores the size of a turn command (fixed rate), starts ~0.5 s late and
-    # needs ~0.3 s to stop; a 0.1 s pulse does nothing, 0.2 s = 9 deg, 0.3 s = 11 deg, 0.5 s = 17 deg. A proportional controller wobbles
-    # forever on that, so: measure the face, send ONE timed pulse (a bit short), wait until the base has stopped, measure again.
-    pose_ema: 0.4               # smoothing of the face position (1 = off); Haar boxes jitter
-    compensate_delay: true      # steer on the face's fixed map position seen from the CURRENT base pose (needs reeman/pose)
-    world_ema: 0.35             # averaging of the face's map position over measurements (1 = off)
-    latency_s: 0.15             # camera + MJPEG delay on top of the frame read time
-    servo_drive: "base_cmd"     # base_cmd = FAST: the base's own /cmd/turn + /cmd/move (reeman_bridge base_turn / base_move): smooth, exact, speed by error size
-                                # cmd_vel  = the older timed pulses / raw speed through /cmd/speed (the servo_* values below)
-    fast_deadband_deg: 5.0      # base_cmd: aligned inside this
-    fast_dist_tol: 0.06         # m
-    fast_drive_cone_deg: 8.0    # move only while aligned within this
+    pose_ema: 0.4
+    compensate_delay: true
+    world_ema: 0.35
+    latency_s: 0.15
+    servo_drive: "base_cmd"
+
+    fast_deadband_deg: 5.0
+    fast_dist_tol: 0.06
+    fast_drive_cone_deg: 8.0
     fast_fwd_enabled: true
-    fast_turn_slow: 0.2         # speed argument for small turns (peak ~19 deg/s)
-    fast_turn_fast: 0.5         # speed argument for turns above fast_turn_fast_above_deg (peak ~55 deg/s)
+    fast_turn_slow: 0.2
+    fast_turn_fast: 0.5
     fast_turn_fast_above_deg: 12.0
-    fast_turn_overshoot_deg: [0.2, 3.2, 0.5, 9.1, 1.0, 21.0]   # measured {speed, overshoot} pairs: the base overshoots every command by this
+    fast_turn_overshoot_deg: [0.2, 3.2, 0.5, 9.1, 1.0, 21.0]
     fast_min_turn_cmd_deg: 2.0
     fast_max_turn_cmd_deg: 55.0
-    fast_move_slow: 0.1         # speed argument for short moves
-    fast_move_fast: 0.2         # speed argument for long moves (peak ~40 cm/s)
+    fast_move_slow: 0.1
+    fast_move_fast: 0.2
     fast_move_fast_above_m: 0.30
-    fast_move_overshoot_cm: [0.1, 3.4, 0.2, 7.3]               # measured {speed, overshoot} pairs
+    fast_move_overshoot_cm: [0.1, 3.4, 0.2, 7.3]
     fast_min_move_cmd_cm: 3.0
-    fast_max_move_cmd_cm: 25.0  # per step; the lidar guard blocks anything nearer than guard_hard_stop
-    fast_busy_min_s: 1.3        # no new command before this after one (the base may start up to ~0.9 s late)
-    servo_dist_tol: 0.06        # m (a 0.1 s change in the pulse = 6 cm)
-    servo_deadband_deg: 6.0     # aligned below this (the base cannot turn less than ~9 deg)
-    servo_turn_cmd: 0.10        # rad/s sent during a turn pulse (the base ignores the magnitude, the sign is the direction)
-    servo_turn_offset: 0.063    # rad     turn model: rotation = offset + rate * pulse
-    servo_turn_rate: 0.475      # rad/s
-    servo_turn_gain: 0.8        # aim at this fraction of the error: stopping short never overshoots into a reversal
-    servo_turn_min_pulse: 0.2   # s, shorter pulses do nothing
-    servo_turn_max_pulse: 0.6   # s
-    servo_fwd_enabled: true     # forward approach to face_dist; false = only align
-    servo_fwd_mode: "raw"       # raw   = plain proportional speed for the distance: vx = kp * error, continuous (like the first version)
-                                # pulse = timed forward steps (step-and-settle, the model below). Safer: the base stops ~0.5 s after the
-                                #         zero command and moves ~0.6 m/s once started, so raw can overshoot toward the person
-    servo_kp_dist: 0.30         # 1/s   raw mode
-    servo_max_vx: 0.08          # m/s   raw mode
-    servo_max_accel_vx: 0.10    # m/s^2 raw mode: smooth start / stop
-    servo_fwd_cmd: 0.08         # m/s sent during a forward pulse
-    servo_fwd_offset: -0.112    # m       forward model: distance = offset + rate * pulse. The base moves ~0.63 m/s once started (0.5 s late),
-    servo_fwd_rate: 0.63        # m/s     whatever small vx is sent; measured: 0.2 s = 1.4 cm, 0.3 s = 7.8 cm, 0.5 s = 20 cm
-    servo_fwd_gain: 0.8         # aim at this fraction of the remaining distance (never overshoot into the person)
-    servo_fwd_min_pulse: 0.25
-    servo_fwd_max_pulse: 0.45   # ~17 cm per step
-    servo_drive_cone_deg: 8.0   # forward only while |bearing| is below this
-    servo_settle_s: 1.0         # after a pulse: base delay + stopping + margin, before the next decision
-    servo_lost_timeout: 0.5     # s without the face: stop deciding (then recovery)
-    # recovery (like vision_video): face lost for good -> turn toward where it was last seen (map position from the base pose), give up after the timeout
-    recovery: true
-    recovery_timeout: 10.0      # s after the face was last seen
+    fast_max_move_cmd_cm: 25.0
+    fast_busy_min_s: 1.3
+    servo_dist_tol: 0.06
+    servo_deadband_deg: 6.0
+    servo_turn_cmd: 0.10
+    servo_turn_offset: 0.063
+    servo_turn_rate: 0.475
+    servo_turn_gain: 0.8
+    servo_turn_min_pulse: 0.2
+    servo_turn_max_pulse: 0.6
+    servo_fwd_enabled: true
+    servo_fwd_mode: "raw"
 
-    # ---- lidar guard (reeman/laser_points + reeman/pose from reeman_bridge) ----
-    guard_enabled: true         # no fresh lidar = no forward motion
+    servo_kp_dist: 0.30
+    servo_max_vx: 0.08
+    servo_max_accel_vx: 0.10
+    servo_fwd_cmd: 0.08
+    servo_fwd_offset: -0.112
+    servo_fwd_rate: 0.63
+    servo_fwd_gain: 0.8
+    servo_fwd_min_pulse: 0.25
+    servo_fwd_max_pulse: 0.45
+    servo_drive_cone_deg: 8.0
+    servo_settle_s: 1.0
+    servo_lost_timeout: 0.5
+
+    recovery: true
+    recovery_timeout: 10.0
+
+    guard_enabled: true
     guard_half_angle_deg: 15.0
-    guard_hard_stop: 0.5        # m, never drive forward with something nearer than this (one step moves up to ~17 cm)
-    guard_between_margin: 0.35  # something this much nearer than the face is in the way
+    guard_hard_stop: 0.5
+    guard_between_margin: 0.35
     guard_laser_max_age_s: 1.0
     laser_topic: "reeman/laser_points"
     robot_pose_topic: "reeman/pose"
 
-    # ---- display / recording ----
-    show_window: false          # needs a screen: false on the robot
+    show_window: true
     window_name: "vision_face"
-    record_video: false         # true = save the raw frames (no boxes) to record_dir
+    record_video: false
     record_dir: "video"
 
-    # ---- GStreamer stream (same params / pipeline as vision_geo and vision_video in ~/robotX), annotated frames ----
     enable_stream: true
-    stream_host: "192.168.77.218"    # receiver IP = THIS PC as the robot sees it (hotspot 192.168.77.x now; it was 192.168.200.159 on the LAN). Check: ip -4 addr; view with script/gst_host.sh --vision
+    stream_host: "192.168.77.218"
     stream_port: 5000
-    stream_width: 640                # keep the camera's aspect ratio (C922 = 16:9), else the picture is squashed. 0 / 0 = camera size
+    stream_width: 640
     stream_height: 360
     stream_fps: 15
-    stream_bitrate_kbps: 2000        # h264 only
-    stream_codec: "auto"             # auto = h264 (robotX pipeline) if x264enc exists, else jpeg RTP; or force h264 | jpeg
+    stream_bitrate_kbps: 2000
+    stream_codec: "auto"
     stream_jpeg_quality: 70
     stream_undistort: false
     stream_undistort_alpha: 1.0

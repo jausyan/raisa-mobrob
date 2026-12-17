@@ -17,6 +17,8 @@ set(projectLibSources
   utils/vision_.cpp
   utils/fusion_.cpp
   utils/servo_.cpp
+  utils/mission_.cpp
+  utils/missions_.cpp
 )
 
 find_package(ament_cmake REQUIRED)
@@ -36,7 +38,7 @@ ament_target_dependencies(raisa_control_lib ${rosDeps})
 target_link_libraries(raisa_control_lib reeman_bridge::reeman_bridge_lib nlohmann_json::nlohmann_json)
 
 # control = the mission (moveTo + centeringFace sequence), testing = moveTo to waypoint 0 only
-set(missionExecutables control testing)
+set(missionExecutables control testing mission_server)
 foreach(exe ${missionExecutables})
   add_executable(${exe} src/mission/${exe}.cpp)
   target_link_libraries(${exe} raisa_control_lib)
@@ -48,7 +50,7 @@ install(DIRECTORY launch config DESTINATION share/${PROJECT_NAME})
 
 if(BUILD_TESTING)
   find_package(ament_cmake_gtest REQUIRED)
-  foreach(t vision fusion servo center)
+  foreach(t vision fusion servo center mission missions)
     ament_add_gtest(test_${t} test/test_${t}.cpp)
     target_link_libraries(test_${t} raisa_control_lib)
     ament_target_dependencies(test_${t} ${rosDeps})

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="google" content="notranslate">
+<title>RAISA</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #007bc0; color: #fff;
+               font-family: "Work Sans", "Segoe UI", system-ui, sans-serif; -webkit-user-select: none; user-select: none; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 6vh 6vw; text-align: center; }
+  .top { font-size: 36px; letter-spacing: .25em; opacity: .85; font-weight: 600; }
+  .mid { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4vh; width: 100%; }
+  .icon { font-size: 220px; line-height: 1; }
+  .text { font-size: 72px; font-weight: 700; line-height: 1.15; max-width: 1000px; }
+  .detail { font-size: 54px; font-weight: 600; background: rgba(255,255,255,.18); border-radius: 28px; padding: 14px 44px; }
+  .meta { font-size: 38px; opacity: .9; min-height: 1.3em; }
+  .dots { display: flex; gap: 18px; }
+  .dots i { width: 22px; height: 22px; border-radius: 50%; background: rgba(255,255,255,.35); }
+  .dots i.on { background: #fff; }
+  .buttons { display: flex; flex-direction: column; gap: 3vh; width: 100%; max-width: 980px; }
+  button { font: inherit; font-size: 64px; font-weight: 800; border: 0; border-radius: 40px; height: 170px; color: #007bc0; background: #fff;
+           box-shadow: 0 10px 0 rgba(0,0,0,.22); cursor: pointer; }
+  button:active { transform: translateY(8px); box-shadow: 0 2px 0 rgba(0,0,0,.22); }
+  button.danger { height: 120px; font-size: 44px; color: #fff; background: #c0392b; }
+  button[disabled] { opacity: .5; }
+  .warn { background: #c0392b; border-radius: 20px; padding: 10px 30px; font-size: 34px; }
+  .bar { height: 14px; width: 70%; max-width: 700px; background: rgba(255,255,255,.3); border-radius: 7px; overflow: hidden; }
+  .bar > div { height: 100%; background: #fff; width: 0; transition: width .4s linear; }
+</style>
+</head>
+<body>
+  <div class="top">RAISA</div>
+  <div class="mid">
+    <div class="icon" id="icon">🤖</div>
+    <div class="text" id="text"></div>
+    <div class="detail" id="detail" hidden></div>
+    <div class="meta" id="meta"></div>
+    <div class="bar" id="bar" hidden><div id="barfill"></div></div>
+    <div class="dots" id="dots"></div>
+  </div>
+  <div class="buttons" id="buttons"></div>
+  <div class="warn" id="warn" hidden>Menghubungkan ke robot…</div>
+<script>
+const ICONS = {GO_SENDER:'🚚', AT_SENDER:'📦', GO_RECEIVER:'🚚', AT_RECEIVER:'🎁', GO_HOME:'🏠', READY:'👋', APPROACH:'🙂', SEARCH_HELP:'🙋', MENU:'🤖', PICK_SENDER:'📦', PICK_RECEIVER:'🎁', PICK_DEST:'📍', GO:'🚶', ARRIVED:'📍',
+               DONE:'✅', CANCELLED:'✖️', FAILED:'⚠️'};
+let lastKey = '', maxLeft = 0;
+function el(id) { return document.getElementById(id); }
+async function press(id, btn) {
+  btn.disabled = true;                                   // one tap = one press
+  try {
+    await fetch('/api/mission/button', {method: 'POST', headers: {'Content-Type': 'application/json', 'X-Raisa-Web': '1'},
+                                        body: JSON.stringify({button: id})});
+  } catch (e) {}
+}
+function render(ui) {
+  el('icon').textContent = ICONS[ui.stage] || '🤖';
+  el('text').textContent = ui.text || '';
+  const d = el('detail'); d.hidden = !ui.detail; d.textContent = ui.detail || '';
+  const meta = [];
+  if (ui.dist >= 0) meta.push('Jarak ke tujuan: ' + ui.dist.toFixed(1) + ' m');
+  if (ui.timeout_left >= 0) meta.push('Sisa waktu: ' + Math.ceil(ui.timeout_left) + ' detik');
+  el('meta').textContent = meta.join('   ·   ');
+  const bar = el('bar');
+  if (ui.timeout_left >= 0) { maxLeft = Math.max(maxLeft, ui.timeout_left); bar.hidden = false; el('barfill').style.width = (100 * ui.timeout_left / Math.max(maxLeft, 1)) + '%'; }
+  else { bar.hidden = true; maxLeft = 0; }
+  const dots = el('dots'); dots.textContent = '';
+  for (let i = 1; i <= (ui.steps || 0); i++) { const s = document.createElement('i'); if (i <= ui.step) s.className = 'on'; dots.appendChild(s); }
+  const key = ui.stage + '|' + JSON.stringify(ui.buttons || []);   // rebuild the buttons only when they change, so a tap is never lost
+  if (key !== lastKey) {
+    lastKey = key;
+    const box = el('buttons'); box.textContent = '';
+    for (const b of (ui.buttons || [])) {
+      const x = document.createElement('button'); x.textContent = b.label; if (b.danger) x.className = 'danger';
+      x.onclick = () => press(b.id, x); box.appendChild(x);
+    }
+  }
+}
+async function tick() {
+  try {
+    const r = await fetch('/api/state', {cache: 'no-store'}); const s = await r.json();
+    el('warn').hidden = !!s.mission_server; render(s.ui || {});
+  } catch (e) { el('warn').hidden = false; }
+}
+setInterval(tick, 500); tick();
+</script>
+</body>
+</html>

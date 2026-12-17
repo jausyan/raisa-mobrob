@@ -18,6 +18,8 @@
  *        mission/state, mission/say
  */
 
+#include <deque>
+#include <optional>
 #include <string>
 #include <vector>
 #include <rclcpp/rclcpp.hpp>
@@ -61,6 +63,15 @@ public:
     bool isGoalSent();
     std::string getGoalRejected();                         // "" or why the gate refused the goal
 
+    // Interactive missions (web panel): mission/command (JSON), mission/button, mission/ui
+    std::optional<std::string> popCommand();
+    std::optional<std::string> popButton();
+    void clearButtons();
+    void publishVisionOrder(const std::string &text);      // /vision/order: RAISA-GO:VISION-FACE | -HAND | -PAUSE (vision_face)
+    std::optional<std::string> popTrigger();               // vision_face/trigger events, e.g. "HAND:Kertas"
+    void clearTriggers();
+    void publishUi(const std::string &json);
+
     // Operator commands
     bool isStartRequested();
     void clearStartRequest();
@@ -86,6 +97,9 @@ private:
     void vf_error_cb(const geometry_msgs::msg::Vector3Stamped::SharedPtr msg);
     void vf_detected_cb(const std_msgs::msg::Bool::SharedPtr msg);
     void vf_state_cb(const std_msgs::msg::String::SharedPtr msg);
+    void command_cb(const std_msgs::msg::String::SharedPtr msg);
+    void button_cb(const std_msgs::msg::String::SharedPtr msg);
+    void trigger_cb(const std_msgs::msg::String::SharedPtr msg);
     void start_cb(const std_msgs::msg::Empty::SharedPtr msg);
     void stop_cb(const std_msgs::msg::Empty::SharedPtr msg);
 
@@ -101,6 +115,7 @@ private:
     rclcpp::Time                    vf_pose_rx{0, 0, RCL_ROS_TIME}, vf_state_rx{0, 0, RCL_ROS_TIME}, vf_err_rx{0, 0, RCL_ROS_TIME};
     bool                            vf_err_seen = false;
     bool                            vf_pose_seen = false, vf_zero_pose = true, vf_detected_flag = false;
+    std::deque<std::string>         commands, buttons, triggers;
     bool                            goal_sent = false;
     std::string                     goal_rejected;
     bool                            start_requested = false;
@@ -110,7 +125,9 @@ private:
     rclcpp::Publisher<std_msgs::msg::Empty>::SharedPtr            cancel_pub;
     rclcpp::Publisher<geometry_msgs::msg::Twist>::SharedPtr       vel_pub;
     rclcpp::Publisher<std_msgs::msg::Bool>::SharedPtr             vf_pause_pub;
+    rclcpp::Publisher<std_msgs::msg::String>::SharedPtr           ui_pub;
     rclcpp::Publisher<std_msgs::msg::String>::SharedPtr           say_pub;
+    rclcpp::Publisher<std_msgs::msg::String>::SharedPtr           vision_order_pub;
     rclcpp::Publisher<std_msgs::msg::String>::SharedPtr           state_pub;
 
     rclcpp::Subscription<geometry_msgs::msg::PoseStamped>::SharedPtr pose_sub;
@@ -122,6 +139,7 @@ private:
     rclcpp::Subscription<geometry_msgs::msg::Vector3Stamped>::SharedPtr vf_error_sub;
     rclcpp::Subscription<std_msgs::msg::Bool>::SharedPtr              vf_detected_sub;
     rclcpp::Subscription<std_msgs::msg::String>::SharedPtr            vf_state_sub;
+    rclcpp::Subscription<std_msgs::msg::String>::SharedPtr            command_sub, button_sub, trigger_sub;
     rclcpp::Subscription<std_msgs::msg::Empty>::SharedPtr             start_sub;
     rclcpp::Subscription<std_msgs::msg::Empty>::SharedPtr             stop_sub;
 };

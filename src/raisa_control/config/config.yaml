@@ -1,40 +1,36 @@
-# raisa_control: mission + face visual servoing. Same layout as robotX/config/config.yaml (all nodes, dotted groups).
-# Waypoints are in the Reeman MAP frame (m, yaw rad); index = waypoint number used by src/mission/control.cpp.
-# The values below are PLACEHOLDERS (the mock room): set them from the real map (RViz Publish Point / reeman/waypoints).
 /**:
   ros__parameters:
     mission:
-      autostart: false              # false = wait for /mission/start (script/mission_start.sh --yes): the base is shared and moves
+      autostart: false
       loop: false
-      on_fail: abort                # abort | skip : what a failed step does
+      on_fail: abort
       wp_x:   [1.0, 3.0, 5.0]
       wp_y:   [1.0, 1.0, 1.0]
       wp_yaw: [0.0, 0.0, 3.14]
-      engage_hold_s: 3.0            # stay engaged on the face this long
-      face_timeout_s: 30.0          # centeringFace gives up after this
-      wait_time: 2.0                # standing still after the greeting
+      engage_hold_s: 3.0
+      face_timeout_s: 30.0
+      wait_time: 2.0
 
-    nav:                            # moveTo
+    nav:
       arrive_dist: 0.6
-      start_timeout_s: 8.0          # also the wait for the bridge's acknowledgement
+      start_timeout_s: 8.0
       goal_timeout_s: 300.0
 
-    face:                           # centeringFace
-      source: vision_face           # vision_face = read vision_face/{pose,detected,state} (src/vision_face) | faces = raisa-vision vision/faces JSON
-                                    #   vision_face autonomous: it aligns/approaches itself (its face_dist), this only waits for ON_TARGET
-                                    #   vision_face pose-only : the servo below drives from the face pose (servo.target_dist)
-      vf_state_fresh_s: 1.0         # vision_face/state older than this = vision_face not running
-      vf_pose_fresh_s: 0.5          # vision_face/pose older than this = no face
-      center_tol_deg: 5.0           # centred = |horizontal bearing| below this; only the left/right offset counts, the vertical one is ignored
-      dist_tol_m: 0.08              # distance aligned = within this of vision_face's face_dist (vision_face/error z)
-      accept_closer: true           # nearer than face_dist also counts (the base never reverses: no rear lidar)
-      servo_mode: goal              # goal = look-and-move with nav goals (default) | cmd_vel = continuous /cmd/speed
-      allow_cmd_vel: false          # cmd_vel stays disabled until true (never tested on the real base)
+    face:
+      source: vision_face
+
+      vf_state_fresh_s: 1.0
+      vf_pose_fresh_s: 0.5
+      center_tol_deg: 5.0
+      dist_tol_m: 0.08
+      accept_closer: true
+      servo_mode: goal
+      allow_cmd_vel: false
       min_conf: 0.5
       face_fresh_s: 0.5
       use_lidar_range: true
       range_tol_deg: 6.0
-      range_rel_tol: 0.4            # lidar range must agree with the face-size range within max(abs, rel*range), else face size is used
+      range_rel_tol: 0.4
       range_abs_tol: 0.5
       cone_deg: 20.0
       goal_period: 2.0
@@ -47,7 +43,7 @@
       max_vth: 0.35
       kp_dist: 0.5
       max_vx: 0.25
-      target_dist: 1.0              # stop this far from the face (m)
+      target_dist: 1.0
       dist_tol: 0.1
       drive_cone_deg: 10.0
       min_free: 0.6
@@ -55,5 +51,16 @@
       filter_alpha: 0.5
 
     camera:
-      hfov_deg: 70.0                # calibrate
+      hfov_deg: 70.0
       face_height_m: 0.22
+
+    interactive:
+      wait_sender_s: 120.0
+      wait_receiver_s: 120.0
+      wait_start_s: 60.0
+      arrived_hold_s: 8.0
+      approach_person: true
+      approach_timeout_s: 25.0
+      approach_hold_s: 1.5
+      approach_wait_vf_s: 1.5
+      result_hold_s: 8.0

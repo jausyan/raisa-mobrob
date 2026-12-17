@@ -176,3 +176,61 @@ Slows Reeman (`/cmd/max_speed`, floor 0.3), holds/cancels near moving people, re
 * **Safety:** `/reeman/base_encode` reported `emergencyButton: 0` = **E-STOP PRESSED** (0 = pressing, 1 = released). The robot will
   refuse to navigate until it is released.
 * Not tested: `/cmd/speed` teleop, `/cmd/nav_name`, mapping mode. (All write to the base; need a go-ahead and `raisa-agent` stopped.)
+
+
+## Web panel: guide + delivery (`raisa_web` + `mission_server`)
+
+Start on the robot: `script/web_start.sh [--kiosk] [--pin 1234]` (stop: `--stop`, check: `--status`). Panel: `http://127.0.0.1:8300/`
+(from your PC: `ssh -L 8300:127.0.0.1:8300 raisa@<robot>`, then open the same address).
+
+- **Waypoints**: click the map (drag = heading) or "Use robot's current pose", give a name, save. They are listed, drawn on the map and stored in
+  `~/.local/share/raisa_web/waypoints.json` (Reeman map frame).
+- **Feature 1, guide**: pick a destination (and optionally where to go afterwards). The screen shows "Saya akan mengantar Anda, tekan MULAI",
+  the robot then goes to the waypoint ("Silakan ikuti saya", distance left) and announces the arrival.
+- **Feature 2, delivery**: pick sender, receiver (and optionally a home). The robot goes to the sender, the screen asks to put the item and press
+  KIRIM (120 s, else it cancels and stays), it goes to the receiver, the screen asks to take the item and press SELESAI, then it returns home.
+  BATAL on every screen cancels (goal cancelled, robot stops). A button only counts in its own stage.
+- **Kiosk window** (`--kiosk` / `kiosk_enabled: true`): our own Chrome window (own profile `/tmp/raisa-kiosk-ui`, same place and size as the
+  main kiosk) opens when a mission starts and closes when it is over. It does not touch the raisa-agent UI; it only covers it while it is open.
+  Only the window this node started is ever closed.
+- **Safety**: missions go through `moveTo` (the bridge's gate: e-stop, navigation mode, goal on free map). A mission is refused while another one
+  runs, while the raisa-agent patrol runs (`/api/patrol` `running: true`), without a robot pose, or with an unknown waypoint.
+  The panel listens on localhost only; admin actions (save/delete waypoints, start) work from localhost or with a PIN; every POST needs the
+  `X-Raisa-Web: 1` header and a same-host `Origin`. The visitor buttons only work from localhost.
+- Topics: `mission/command` (web to robot), `mission/button`, `mission/stop`, `mission/ui` (stage, text, buttons for the kiosk page).
+
+## vision_face gate: the vision never fights the navigation
+
+`vision_face` (autonomous) drives the base with its own turn/move commands, which breaks a navigation goal. The gate (`vision_gate_.hpp`) holds the vision, without sending any stop command, while:
+- a goal is sent (`goal_pose`) until `reeman/nav_status` reports it finished, plus `nav_release_delay_s` (1 s); then the vision is released and does the last alignment on the face by itself;
+- a text command is active on `vision_face/command`: `NAV-GO:VISION-PAUSE` / `UAV-GO:VISION-PAUSE` (anything with PAUSE or HOLD) holds, `NAV-DONE:VISION-RESUME` (RESUME, ACTIVATE, START) releases;
+- `vision_face/pause` is true (the mission programs, as before).
+State `PAUSED` is published while held; `vision_face/gate` says why (`NAV`, `COMMAND`, `PAUSE`, `OPEN`). Params: `nav_gate`, `nav_release_delay_s`, `nav_start_grace_s`, `nav_max_hold_s`, `nav_status_stale_s`, `goal_topic`, `nav_status_topic`. A lost status never freezes the vision (max hold 600 s, silent status 5 s).
+Try it: `ros2 topic pub --once /vision_face/command std_msgs/msg/String "{data: 'NAV-GO:VISION-PAUSE'}"`.
+
+
+## vision orders + hand trigger (vision_face / vision_hand)
+
+Orders on `/vision/order` (std_msgs/String) in the vision_geo style of ~/robotX: trimmed, upper-cased, "starts with" matching.
+`RAISA-GO:VISION-FACE` (face servoing, default), `RAISA-GO:VISION-HAND` (hand classifier only, never drives), `RAISA-GO:VISION-PAUSE` or
+`MISSION-DONE` (frames not processed, output zeroed, state `PAUSED`), plain `RAISA-GO` (start from pause; ignored while running),
+short aliases `VISION:FACE|HAND|PAUSE`. `ACK:`, unknown modes and other robots' orders (`UAV-GO...`) are not orders.
+Outputs: `vision_face/mode` (latched), `vision_face/state` (`PAUSED`, `HAND_WAIT`, face states), `vision_face/trigger` (`HAND:Kertas`).
+
+Hand trigger: in HAND mode vision_face publishes JPEG frames on `vision_face/hand_frame`; `vision_hand/hand_node` (MediaPipe landmarks + the
+RandomForest in `~/Documents/project/handpose/hand_model.pkl`, classes Batu / Gunting / Kertas) answers with JSON on `vision_face/hand`;
+class **Kertas** (confidence >= 0.8, held 0.7 s, gaps <= 0.3 s, 3 s cooldown) fires ONE trigger and vision_face switches to FACE
+(`hand_trigger_to`). Parameters: `start_mode`, `order_topic`, `hand_target`, `hand_min_conf`, `hand_hold_s`, `hand_max_gap_s`, `hand_cooldown_s`, `hand_frame_hz`.
+Tests: `build/vision_face/test_vision_order`, `test_hand_trigger`; `script/test_vision_modes.sh` (end to end, private ROS domain, real hand_node);
+live webcam: `script/hand_live.sh [seconds] [/dev/videoN]` (pose-only, drives nothing).
+
+## Help mission (raise a hand -> kiosk menu -> delivery / guide)
+
+Panel (admin page) -> **START MISSION**: `mission_server` sends `RAISA-GO:VISION-HAND`; the kiosk shows "angkat tangan" and the robot stands still.
+`vision_hand` classifies the hand; `Kertas` (open palm) held 0.7 s makes `vision_face` publish `vision_face/trigger` = `HAND:Kertas` and switch itself to FACE.
+The mission then orders `RAISA-GO:VISION-FACE`, aligns to the person (stage APPROACH), shows the MENU (delivery / guide / cancel),
+lets the visitor pick the waypoints on the kiosk (buttons `mode:delivery|guide`, `wp:<n>`), orders `RAISA-GO:VISION-PAUSE` and runs the normal delivery / guide.
+**TERMINATE** (or BATAL on the kiosk) cancels at any stage: base stopped, vision paused. The command is `{"type":"help","waypoints":[...up to 12...]}` on `mission/command`.
+
+Start order on the robot: `zenoh_start.sh` (bridge) -> `hand_start.sh` -> `vision_face_start.sh --autonomous --yes -p start_mode:=PAUSE` -> `web_start.sh --kiosk`.
+Parameters (`interactive.*`): `vision_orders` (true), `help_wait_s` (600), `help_menu_s` (60). Local test without a robot: `script/test_help_e2e.sh`.

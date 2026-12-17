@@ -12,6 +12,7 @@ struct NavMonitorParams {
     double arrive_dist = 0.6;      // m
     double start_timeout = 8.0;    // s from begin() until res becomes "moving"
     double goal_timeout = 300.0;   // s from begin() until the goal must be done
+    double idle_confirm = 2.0;     // s the base must report "idle" without a break before that counts as finished: the bridge makes up an idle status when one poll of the base fails
 };
 
 class NavMonitor {
@@ -30,7 +31,7 @@ private:
     NavMonitorParams p_;
     bool active_ = false, moving_ = false;
     int res_ = 6, reason_ = 0;
-    double t0_ = 0, t_move_ = 0, last_dist_ = 99.0, dist_now_ = 0;
+    double t0_ = 0, t_move_ = 0, idle_since_ = -1.0, last_dist_ = 99.0, dist_now_ = 0;
 };
 
 #endif

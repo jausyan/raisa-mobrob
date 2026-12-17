@@ -11,7 +11,9 @@ RaisaController::RaisaController() : Node("raisa_controller") {
     this->cancel_pub = this->create_publisher<std_msgs::msg::Empty>("cancel", 10);
     this->vel_pub = this->create_publisher<geometry_msgs::msg::Twist>("cmd_vel", 10);
     this->vf_pause_pub = this->create_publisher<std_msgs::msg::Bool>("vision_face/pause", 10);
+    this->ui_pub = this->create_publisher<std_msgs::msg::String>("mission/ui", 10);
     this->say_pub = this->create_publisher<std_msgs::msg::String>("mission/say", 10);
+    this->vision_order_pub = this->create_publisher<std_msgs::msg::String>("/vision/order", 10);
     this->state_pub = this->create_publisher<std_msgs::msg::String>("mission/state", 10);
 
     this->pose_sub = this->create_subscription<geometry_msgs::msg::PoseStamped>("reeman/pose", 10, std::bind(&RaisaController::pose_cb, this, std::placeholders::_1));
@@ -23,6 +25,9 @@ RaisaController::RaisaController() : Node("raisa_controller") {
     this->vf_error_sub = this->create_subscription<geometry_msgs::msg::Vector3Stamped>("vision_face/error", 10, std::bind(&RaisaController::vf_error_cb, this, std::placeholders::_1));
     this->vf_detected_sub = this->create_subscription<std_msgs::msg::Bool>("vision_face/detected", 10, std::bind(&RaisaController::vf_detected_cb, this, std::placeholders::_1));
     this->vf_state_sub = this->create_subscription<std_msgs::msg::String>("vision_face/state", 10, std::bind(&RaisaController::vf_state_cb, this, std::placeholders::_1));
+    this->command_sub = this->create_subscription<std_msgs::msg::String>("mission/command", 10, std::bind(&RaisaController::command_cb, this, std::placeholders::_1));
+    this->button_sub = this->create_subscription<std_msgs::msg::String>("mission/button", 10, std::bind(&RaisaController::button_cb, this, std::placeholders::_1));
+    this->trigger_sub = this->create_subscription<std_msgs::msg::String>("vision_face/trigger", 10, std::bind(&RaisaController::trigger_cb, this, std::placeholders::_1));
     this->start_sub = this->create_subscription<std_msgs::msg::Empty>("mission/start", 10, std::bind(&RaisaController::start_cb, this, std::placeholders::_1));
     this->stop_sub = this->create_subscription<std_msgs::msg::Empty>("mission/stop", 10, std::bind(&RaisaController::stop_cb, this, std::placeholders::_1));
 }
@@ -84,6 +89,27 @@ void RaisaController::vf_state_cb(const std_msgs::msg::String::SharedPtr msg) {
     vf_state_rx = this->now();
     vf.have_state = true;
 }
+
+void RaisaController::command_cb(const std_msgs::msg::String::SharedPtr msg) { commands.push_back(msg->data); if (commands.size() > 4) commands.pop_front(); }
+void RaisaController::button_cb(const std_msgs::msg::String::SharedPtr msg) { buttons.push_back(msg->data); if (buttons.size() > 8) buttons.pop_front(); }
+
+std::optional<std::string> RaisaController::popCommand() {
+    if (commands.empty()) return std::nullopt;
+    std::string c = commands.front(); commands.pop_front(); return c;
+}
+std::optional<std::string> RaisaController::popButton() {
+    if (buttons.empty()) return std::nullopt;
+    std::string b = buttons.front(); buttons.pop_front(); return b;
+}
+void RaisaController::clearButtons() { buttons.clear(); }
+void RaisaController::trigger_cb(const std_msgs::msg::String::SharedPtr msg) { triggers.push_back(msg->data); if (triggers.size() > 8) triggers.pop_front(); }
+std::optional<std::string> RaisaController::popTrigger() {
+    if (triggers.empty()) return std::nullopt;
+    std::string t = triggers.front(); triggers.pop_front(); return t;
+}
+void RaisaController::clearTriggers() { triggers.clear(); }
+void RaisaController::publishVisionOrder(const std::string &text) { std_msgs::msg::String m; m.data = text; vision_order_pub->publish(m); }
+void RaisaController::publishUi(const std::string &json) { std_msgs::msg::String m; m.data = json; ui_pub->publish(m); }
 
 void RaisaController::start_cb(const std_msgs::msg::Empty::SharedPtr) { start_requested = true; }
 void RaisaController::stop_cb(const std_msgs::msg::Empty::SharedPtr) { stop_requested = true; }

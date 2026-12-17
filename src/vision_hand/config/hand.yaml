@@ -1,0 +1,10 @@
+hand_node:
+  ros__parameters:
+    model_path: "~/Documents/project/handpose/hand_model.pkl"   # RandomForest on 42 normalised MediaPipe landmarks (inference_simple.py)
+    class_names: ["Batu", "Gunting", "Kertas"]                    # index = the model's class id (0, 1, 2)
+    frame_topic: "vision_face/hand_frame"                         # JPEG frames, published by vision_face only in HAND mode
+    out_topic: "vision_face/hand"
+    max_hands: 2                                                    # several hands in view: the biggest one is classified
+    mirror: true                                                  # inference_simple.py flips the frame (selfie view) before MediaPipe
+    min_detection_confidence: 0.7
+    min_tracking_confidence: 0.5

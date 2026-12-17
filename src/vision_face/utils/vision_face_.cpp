@@ -155,6 +155,35 @@ VisionFaceNode::VisionFaceNode()
   error_pub_ = create_publisher<geometry_msgs::msg::Vector3Stamped>("vision_face/error", 10);
   detected_pub_ = create_publisher<std_msgs::msg::Bool>("vision_face/detected", 10);
   state_pub_ = create_publisher<std_msgs::msg::String>("vision_face/state", 10);
+  {
+    // orders (vision_geo style) + the hand classifier trigger, see vision_order_.hpp / hand_trigger_.hpp
+    auto mode_of = [](const std::string & s, VisionMode d) {
+      const VisionOrder o = parseVisionOrder("VISION:" + s);
+      return o.kind == VisionOrder::Kind::SET ? o.mode : d;
+    };
+    mode_ = mode_of(declare_parameter<std::string>("start_mode", "FACE"), VisionMode::FACE);
+    after_hand_trigger_ = mode_of(declare_parameter<std::string>("hand_trigger_to", "FACE"), VisionMode::FACE);
+    HandTriggerParams hp;
+    hp.target = declare_parameter<std::string>("hand_target", hp.target);
+    hp.min_conf = declare_parameter<double>("hand_min_conf", hp.min_conf);
+    hp.hold_s = declare_parameter<double>("hand_hold_s", hp.hold_s);
+    hp.max_gap_s = declare_parameter<double>("hand_max_gap_s", hp.max_gap_s);
+    hp.cooldown_s = declare_parameter<double>("hand_cooldown_s", hp.cooldown_s);
+    hand_trigger_ = HandTrigger(hp);
+    hand_frame_period_ = 1.0 / std::max(1.0, declare_parameter<double>("hand_frame_hz", 10.0));
+    hand_jpeg_quality_ = declare_parameter<int>("hand_jpeg_quality", 80);
+    mode_pub_ = create_publisher<std_msgs::msg::String>("vision_face/mode", rclcpp::QoS(1).transient_local());
+    trigger_pub_ = create_publisher<std_msgs::msg::String>("vision_face/trigger", 10);
+    hand_frame_pub_ = create_publisher<sensor_msgs::msg::CompressedImage>("vision_face/hand_frame", rclcpp::SensorDataQoS());
+    order_sub_ = create_subscription<std_msgs::msg::String>(declare_parameter<std::string>("order_topic", "/vision/order"), 10,
+      [this](const std_msgs::msg::String::SharedPtr m) { orderCallback(m->data); });
+    hand_sub_ = create_subscription<std_msgs::msg::String>("vision_face/hand", 10,
+      [this](const std_msgs::msg::String::SharedPtr m) { handCallback(m->data); });
+    std_msgs::msg::String ms; ms.data = visionModeName(mode_); mode_pub_->publish(ms);
+    mode_since_ = nowSec();
+    RCLCPP_INFO(get_logger(), "mode %s (orders on %s: RAISA-GO:VISION-FACE | -HAND | -PAUSE), hand trigger: class %s >= %.2f for %.1f s -> %s",
+      visionModeName(mode_), get_parameter("order_topic").as_string().c_str(), hp.target.c_str(), hp.min_conf, hp.hold_s, visionModeName(after_hand_trigger_));
+  }
   if (autonomous_) {
     if (base_cmd_) {
       turn_pub_ = create_publisher<geometry_msgs::msg::Vector3Stamped>("base_turn", 10);
@@ -170,12 +199,37 @@ VisionFaceNode::VisionFaceNode()
       const bool was_paused = paused_;
       paused_ = m->data;
       if (paused_ && !was_paused) {                              // only on the change: repeated pause messages must not touch a running navigation goal
-        if (base_cmd_) stopBase(); else sendVelocity(0.0, 0.0);
+        if (gate_.navHold(nowSec())) { /* the base is navigating: a stop command would interrupt it */ }
+        else if (base_cmd_) stopBase(); else sendVelocity(0.0, 0.0);
         RCLCPP_WARN(get_logger(), "paused: base stopped");
       } else if (!paused_ && was_paused) {
         RCLCPP_INFO(get_logger(), "resumed");
       }
     });
+    {
+      GateParams gp;
+      gp.nav_gate = declare_parameter<bool>("nav_gate", gp.nav_gate);
+      gp.release_delay_s = declare_parameter<double>("nav_release_delay_s", gp.release_delay_s);
+      gp.start_grace_s = declare_parameter<double>("nav_start_grace_s", gp.start_grace_s);
+      gp.max_hold_s = declare_parameter<double>("nav_max_hold_s", gp.max_hold_s);
+      gp.status_stale_s = declare_parameter<double>("nav_status_stale_s", gp.status_stale_s);
+      gate_ = VisionGate(gp);
+      // text command: "NAV-GO:VISION-PAUSE" holds the vision, "NAV-DONE:VISION-RESUME" lets it work again
+      command_sub_ = create_subscription<std_msgs::msg::String>("vision_face/command", 10, [this](const std_msgs::msg::String::SharedPtr m) {
+        const GateCmd c = VisionGate::parseCommand(m->data);
+        gate_.onCommand(c);
+        if (c != GateCmd::NONE) RCLCPP_WARN(get_logger(), "command '%s' -> %s", m->data.c_str(), c == GateCmd::PAUSE ? "VISION PAUSE" : "VISION RESUME");
+      });
+      // a goal sent to the base holds the vision at once; the nav status says when it is over
+      goal_sub_ = create_subscription<geometry_msgs::msg::PoseStamped>(
+        declare_parameter<std::string>("goal_topic", "goal_pose"), 10, [this](const geometry_msgs::msg::PoseStamped::SharedPtr) { gate_.onGoal(nowSec()); });
+      nav_status_sub_ = create_subscription<std_msgs::msg::String>(
+        declare_parameter<std::string>("nav_status_topic", "reeman/nav_status"), 10, [this](const std_msgs::msg::String::SharedPtr m) {
+          const int res = VisionGate::parseRes(m->data);
+          if (res >= 0) gate_.onNavStatus(res, nowSec());
+        });
+      gate_pub_ = create_publisher<std_msgs::msg::String>("vision_face/gate", 10);
+    }
     control_timer_ = create_wall_timer(std::chrono::duration<double>(1.0 / control_hz_), std::bind(&VisionFaceNode::controlLoop, this));
   }
 
@@ -379,6 +433,78 @@ void VisionFaceNode::publishLostPose()
   detected_pub_->publish(d);
 }
 
+void VisionFaceNode::setMode(VisionMode m, const std::string & why)
+{
+  if (m == mode_) return;
+  const VisionMode old = mode_;
+  mode_ = m;
+  mode_since_ = nowSec();
+  hand_trigger_.reset();
+  pose_.reset();
+  RCLCPP_WARN(get_logger(), "mode %s -> %s (%s)", visionModeName(old), visionModeName(m), why.c_str());
+  std_msgs::msg::String s;
+  s.data = visionModeName(m);
+  mode_pub_->publish(s);
+  if (old == VisionMode::FACE && autonomous_ && !gate_.navHold(nowSec())) {     // leaving the face servoing: the base must not keep a pulse
+    if (turn_pub_) stopBase(); else if (vel_pub_) sendVelocity(0.0, 0.0);
+  }
+}
+
+void VisionFaceNode::orderCallback(const std::string & text)
+{
+  const VisionOrder o = parseVisionOrder(text);
+  if (o.kind == VisionOrder::Kind::SET) setMode(o.mode, "order " + text);
+  else if (o.kind == VisionOrder::Kind::START && mode_ == VisionMode::PAUSE) setMode(VisionMode::FACE, "order " + text);   // running: ignored
+}
+
+void VisionFaceNode::handCallback(const std::string & text)
+{
+  if (mode_ != VisionMode::HAND) return;                       // the classifier only counts while we look for it
+  const HandReading r = parseHandJson(text);
+  if (r.ok) { last_hand_ = r; last_hand_time_ = nowSec(); }
+  if (!hand_trigger_.step(r, nowSec())) return;
+  RCLCPP_WARN(get_logger(), "HAND TRIGGER: %s (%.2f) held -> %s", r.label.c_str(), r.confidence, visionModeName(after_hand_trigger_));
+  std_msgs::msg::String t;
+  t.data = "HAND:" + r.label;
+  trigger_pub_->publish(t);
+  setMode(after_hand_trigger_, "hand trigger");
+}
+
+void VisionFaceNode::publishHandFrame(const cv::Mat & frame, double t)
+{
+  if (t - last_hand_frame_ < hand_frame_period_ || hand_frame_pub_->get_subscription_count() == 0) return;
+  last_hand_frame_ = t;
+  sensor_msgs::msg::CompressedImage m;
+  m.header.stamp = now();
+  m.format = "jpeg";
+  cv::imencode(".jpg", frame, m.data, {cv::IMWRITE_JPEG_QUALITY, hand_jpeg_quality_});
+  hand_frame_pub_->publish(m);
+}
+
+void VisionFaceNode::showModeFrame(const cv::Mat & frame, double t)
+{
+  if (!show_window_) return;
+  cv::Mat img = frame.clone();
+  if (mirrored_) cv::flip(img, img, 1);
+  const bool hand = mode_ == VisionMode::HAND;
+  const bool fresh = t - last_hand_time_ < 1.0;
+  std::string line1 = hand ? "HAND mode: show Kertas (open palm) to trigger" : "PAUSED (RAISA-GO:VISION-FACE to resume)";
+  std::string line2;
+  if (hand) {
+    if (!fresh) line2 = "no reading from vision_hand (is hand_node running, same ROS_DOMAIN_ID?)";
+    else if (!last_hand_.present) line2 = "no hand";
+    else {
+      char b[96];
+      std::snprintf(b, sizeof b, "%s %.0f%%  hold %.1f s", last_hand_.label.c_str(), last_hand_.confidence * 100.0, hand_trigger_.heldFor(t));
+      line2 = b;
+    }
+  }
+  if (!hand) img *= 0.4;
+  cv::putText(img, line1, {16, 34}, cv::FONT_HERSHEY_SIMPLEX, 0.8, {0, 255, 255}, 2);
+  if (!line2.empty()) cv::putText(img, line2, {16, 70}, cv::FONT_HERSHEY_SIMPLEX, 0.8, fresh ? cv::Scalar(0, 255, 0) : cv::Scalar(0, 0, 255), 2);
+  displayFrame(img);
+}
+
 void VisionFaceNode::publishState(const std::string & state)
 {
   if (state != last_state_) {
@@ -404,6 +530,26 @@ void VisionFaceNode::processFrame()
     if (!latest_frame_.empty() && fid != last_processed_id_) frame = latest_frame_.clone();
   }
   const double now_s = nowSec();
+  if (mode_ == VisionMode::PAUSE) {                            // nothing is detected, nothing is processed, the output reads "no face"
+    pose_.reset();
+    publishLostPose();
+    publishState("PAUSED");
+    if (!frame.empty()) { last_processed_id_ = fid; showModeFrame(frame, now_s); }
+    return;
+  }
+  if (mode_ == VisionMode::HAND) {                             // the face pipeline is off: frames go to the hand classifier (vision_hand)
+    pose_.reset();
+    publishLostPose();
+    publishState("HAND_WAIT");
+    hand_trigger_.expire(now_s);
+    if (!frame.empty()) { last_processed_id_ = fid; publishHandFrame(frame, now_s); showModeFrame(frame, now_s); }
+    if (now_s - mode_since_ < 10.0) {}                         // vision_hand needs a few seconds to load MediaPipe and the model: no complaints yet
+    else if (hand_frame_pub_->get_subscription_count() == 0)
+      RCLCPP_WARN_THROTTLE(get_logger(), *get_clock(), 5000, "HAND mode: nobody subscribes to vision_face/hand_frame, start vision_hand hand_node (same ROS_DOMAIN_ID)");
+    else if (now_s - last_hand_time_ > 3.0)
+      RCLCPP_WARN_THROTTLE(get_logger(), *get_clock(), 5000, "HAND mode: no reading on vision_face/hand for 3 s (hand_node subscribed but silent: see its log)");
+    return;
+  }
   if (frame.empty()) {
     if (fid == 0 || now_s - ftime > max_frame_age_s_) {        // no camera / stale stream: no face
       pose_.reset();
@@ -496,7 +642,16 @@ bool VisionFaceNode::stationaryAt(double t) const
 void VisionFaceNode::controlLoop()
 {
   const double t = nowSec();
-  if (paused_) {
+  const bool hold = paused_ || mode_ != VisionMode::FACE || gate_.paused(t);                   // paused by a mission, held by a command or while the base navigates
+  {
+    const std::string why = paused_ ? "PAUSE" : mode_ != VisionMode::FACE ? "MODE" : gate_.reason(t);
+    if (why != gate_reason_) {
+      gate_reason_ = why;
+      RCLCPP_INFO(get_logger(), "gate: %s", why.c_str());
+      std_msgs::msg::String g; g.data = why; gate_pub_->publish(g);
+    }
+  }
+  if (hold) {
     servo_.reset();
     fast_.reset();
     last_face_world_.reset();
@@ -505,7 +660,7 @@ void VisionFaceNode::controlLoop()
   // The face counts as visible for max_pose_age_s after its last detection. Its geometry comes from its fixed MAP position seen
   // from the CURRENT base pose, so a turn made since the picture was taken is already accounted for (the camera is ~0.3 s late).
   std::optional<FacePose> fresh;
-  if (!paused_ && pose_ && t - pose_time_ <= max_pose_age_s_) {
+  if (!hold && pose_ && t - pose_time_ <= max_pose_age_s_) {
     fresh = pose_;
     if (compensate_ && last_face_world_ && robot_ && t - face_world_time_ <= 3.0) {
       const auto r = toRobotFrame((*last_face_world_)[0], (*last_face_world_)[1], *robot_);
@@ -518,22 +673,22 @@ void VisionFaceNode::controlLoop()
       }
     }
   }
-  const auto rec = paused_ ? std::nullopt : recoveryTarget();
+  const auto rec = hold ? std::nullopt : recoveryTarget();
   const double face_z = fresh ? fresh->z : (rec ? std::hypot(rec->fwd, rec->left) : 0.0);
   const bool want_forward = fresh || rec;
   const bool still = !robot_ || stationaryAt(t);           // no base pose: rely on the settle time alone
   if (base_cmd_) {
     const FastCommand fc = fast_.step(fresh, t, want_forward ? forwardOk(t, face_z) : false, rec, still);
-    if (!paused_ && fc.kind == FastCommand::Kind::TURN) sendBaseTurn(fc.value, fc.speed);
-    else if (!paused_ && fc.kind == FastCommand::Kind::MOVE) sendBaseMove(fc.value, fc.speed);
-    publishState(paused_ ? "PAUSED" : fc.state);
+    if (!hold && fc.kind == FastCommand::Kind::TURN) sendBaseTurn(fc.value, fc.speed);
+    else if (!hold && fc.kind == FastCommand::Kind::MOVE) sendBaseMove(fc.value, fc.speed);
+    if (mode_ == VisionMode::FACE) publishState(hold ? "PAUSED" : fc.state);      // HAND / PAUSE: processFrame() owns the state
     return;
   }
   const ServoCommand cmd = servo_.step(fresh, t, want_forward ? forwardOk(t, face_z) : false, rec, still);
   const bool active = cmd.vx != 0.0 || cmd.vth != 0.0;
   if (active || moving_) sendVelocity(cmd.vx, cmd.vth);          // idle publishes nothing: teleop / other commands keep working
   moving_ = active;
-  publishState(paused_ ? "PAUSED" : cmd.state);
+  if (mode_ == VisionMode::FACE) publishState(hold ? "PAUSED" : cmd.state);
 }
 
 void VisionFaceNode::sendBaseTurn(double deg, double speed)

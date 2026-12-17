@@ -1,0 +1,12 @@
+# raisa_web: the web panel for the guide / delivery missions
+raisa_web:
+  ros__parameters:
+    port: 8300
+    bind: "127.0.0.1"           # localhost only. From another PC use an SSH tunnel (ssh -L 8300:127.0.0.1:8300 robot) or set bind 0.0.0.0 AND a pin
+    pin: ""                     # empty = admin actions only from localhost; or set RAISA_WEB_PIN in the environment. With a pin: header X-Pin from anywhere
+    data_file: "~/.local/share/raisa_web/waypoints.json"
+    kiosk_enabled: false        # true on the robot: opens our own kiosk window (own Chrome profile) while a mission runs, closes it after
+    kiosk_close_delay_s: 1.0
+    display: ":0"
+    ui_stale_s: 5.0             # no mission/ui for this long = mission_server is not running
+    patrol_check_url: "http://127.0.0.1:8080/api/patrol"   # raisa-agent patrol: refuse to start while it patrols ("" = do not check)

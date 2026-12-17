@@ -24,6 +24,9 @@ add_library(vision_face_lib STATIC
   utils/face_servo_.cpp utils/fast_servo_.cpp
   utils/pose_history_.cpp
   utils/face_detector_.cpp
+  utils/vision_gate_.cpp
+  utils/vision_order_.cpp
+  utils/hand_trigger_.cpp
 )
 target_include_directories(vision_face_lib PUBLIC include ${OpenCV_INCLUDE_DIRS})
 target_link_libraries(vision_face_lib ${OpenCV_LIBS})
@@ -41,7 +44,7 @@ install(DIRECTORY config DESTINATION share/${PROJECT_NAME})
 
 if(BUILD_TESTING)
   find_package(ament_cmake_gtest REQUIRED)
-  foreach(t face_tracker face_pose face_servo fast_servo face_detector pose_history)
+  foreach(t face_tracker face_pose face_servo fast_servo face_detector pose_history vision_gate vision_order hand_trigger)
     ament_add_gtest(test_${t} test/test_${t}.cpp)
     target_link_libraries(test_${t} vision_face_lib)
   endforeach()
