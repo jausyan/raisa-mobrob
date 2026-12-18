@@ -1,0 +1,31 @@
+[0.474s] Invoking command in '/home/raisa/raisa-mobrob/src/vision_face': PYTHONPATH=/home/raisa/raisa-mobrob/build/vision_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_face build --build-base /home/raisa/raisa-mobrob/build/vision_face/build install --record /home/raisa/raisa-mobrob/build/vision_face/install.log --single-version-externally-managed install_data
+[0.654s] running egg_info
+[0.655s] writing ../../build/vision_face/vision_face.egg-info/PKG-INFO
+[0.655s] writing dependency_links to ../../build/vision_face/vision_face.egg-info/dependency_links.txt
+[0.655s] writing entry points to ../../build/vision_face/vision_face.egg-info/entry_points.txt
+[0.655s] writing requirements to ../../build/vision_face/vision_face.egg-info/requires.txt
+[0.655s] writing top-level names to ../../build/vision_face/vision_face.egg-info/top_level.txt
+[0.657s] reading manifest file '../../build/vision_face/vision_face.egg-info/SOURCES.txt'
+[0.657s] writing manifest file '../../build/vision_face/vision_face.egg-info/SOURCES.txt'
+[0.658s] running build
+[0.658s] running build_py
+[0.658s] copying vision_face/params.py -> /home/raisa/raisa-mobrob/build/vision_face/build/lib/vision_face
+[0.658s] copying vision_face/vision_face_node.py -> /home/raisa/raisa-mobrob/build/vision_face/build/lib/vision_face
+[0.658s] copying vision_face/stream.py -> /home/raisa/raisa-mobrob/build/vision_face/build/lib/vision_face
+[0.658s] running install
+[0.659s] running install_lib
+[0.659s] copying /home/raisa/raisa-mobrob/build/vision_face/build/lib/vision_face/params.py -> /home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face
+[0.660s] copying /home/raisa/raisa-mobrob/build/vision_face/build/lib/vision_face/vision_face_node.py -> /home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face
+[0.660s] copying /home/raisa/raisa-mobrob/build/vision_face/build/lib/vision_face/stream.py -> /home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face
+[0.660s] byte-compiling /home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face/params.py to params.cpython-310.pyc
+[0.661s] byte-compiling /home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face/vision_face_node.py to vision_face_node.cpython-310.pyc
+[0.663s] byte-compiling /home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face/stream.py to stream.cpython-310.pyc
+[0.664s] running install_data
+[0.664s] copying config/vision_config.yaml -> /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/config
+[0.664s] running install_egg_info
+[0.666s] removing '/home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face-0.1.0-py3.10.egg-info' (and everything under it)
+[0.666s] Copying ../../build/vision_face/vision_face.egg-info to /home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face-0.1.0-py3.10.egg-info
+[0.667s] running install_scripts
+[0.682s] Installing vision_face_node script to /home/raisa/raisa-mobrob/install/vision_face/lib/vision_face
+[0.683s] writing list of installed files to '/home/raisa/raisa-mobrob/build/vision_face/install.log'
+[0.705s] Invoked command in '/home/raisa/raisa-mobrob/src/vision_face' returned '0': PYTHONPATH=/home/raisa/raisa-mobrob/build/vision_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_face build --build-base /home/raisa/raisa-mobrob/build/vision_face/build install --record /home/raisa/raisa-mobrob/build/vision_face/install.log --single-version-externally-managed install_data

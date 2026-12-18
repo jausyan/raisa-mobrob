@@ -1,0 +1,55 @@
+[0.000000] (-) TimerEvent: {}
+[0.002814] (-) JobUnselected: {'identifier': 'raisa_social_nav'}
+[0.002910] (-) JobUnselected: {'identifier': 'raisa_vision'}
+[0.002982] (-) JobUnselected: {'identifier': 'raisa_web'}
+[0.003124] (-) JobUnselected: {'identifier': 'reeman_bridge'}
+[0.003147] (-) JobUnselected: {'identifier': 'vision_face'}
+[0.003172] (raisa_control) JobQueued: {'identifier': 'raisa_control', 'dependencies': OrderedDict([('reeman_bridge', '/home/raisa/raisa-mobrob/install/reeman_bridge')])}
+[0.003203] (raisa_control) JobStarted: {'identifier': 'raisa_control'}
+[0.007447] (raisa_control) JobProgress: {'identifier': 'raisa_control', 'progress': 'cmake'}
+[0.007894] (raisa_control) JobProgress: {'identifier': 'raisa_control', 'progress': 'build'}
+[0.008402] (raisa_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/raisa/raisa-mobrob/build/raisa_control', '--', '-j4', '-l4'], 'cwd': '/home/raisa/raisa-mobrob/build/raisa_control', 'env': OrderedDict([('USER', 'raisa'), ('SSH_CLIENT', '192.168.77.218 43674 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '217'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('AMENT_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build/raisa_control'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.77.218 43674 192.168.200.52 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble')]), 'shell': False}
+[0.050911] (raisa_control) StdoutLine: {'line': b'[  7%] Built target gtest_main\n'}
+[0.052952] (raisa_control) StdoutLine: {'line': b'[ 14%] Built target gtest\n'}
+[0.057396] (raisa_control) StdoutLine: {'line': b'[ 40%] Built target raisa_control_lib\n'}
+[0.079226] (raisa_control) StdoutLine: {'line': b'[ 48%] Built target control\n'}
+[0.080877] (raisa_control) StdoutLine: {'line': b'[ 55%] Built target testing\n'}
+[0.098367] (raisa_control) StdoutLine: {'line': b'[ 62%] Built target test_vision\n'}
+[0.099451] (raisa_control) StdoutLine: {'line': b'[ 70%] Built target test_fusion\n'}
+[0.099906] (-) TimerEvent: {}
+[0.115656] (raisa_control) StdoutLine: {'line': b'[ 77%] Built target test_servo\n'}
+[0.119623] (raisa_control) StdoutLine: {'line': b'[ 85%] Built target test_center\n'}
+[0.143401] (raisa_control) StdoutLine: {'line': b'[ 92%] Built target test_gesture\n'}
+[0.153457] (raisa_control) StdoutLine: {'line': b'[100%] Built target gesture_mission\n'}
+[0.163706] (raisa_control) CommandEnded: {'returncode': 0}
+[0.164397] (raisa_control) JobProgress: {'identifier': 'raisa_control', 'progress': 'install'}
+[0.174935] (raisa_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/raisa/raisa-mobrob/build/raisa_control'], 'cwd': '/home/raisa/raisa-mobrob/build/raisa_control', 'env': OrderedDict([('USER', 'raisa'), ('SSH_CLIENT', '192.168.77.218 43674 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '217'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('AMENT_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build/raisa_control'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.77.218 43674 192.168.200.52 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble')]), 'shell': False}
+[0.183079] (raisa_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.183758] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/control\n'}
+[0.183853] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/testing\n'}
+[0.183907] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/gesture_mission\n'}
+[0.183965] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch\n'}
+[0.184027] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch/control.launch.py\n'}
+[0.184792] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch/gesture.launch.py\n'}
+[0.185320] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config\n'}
+[0.185454] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config/config.yaml\n'}
+[0.185621] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config/gesture.yaml\n'}
+[0.185766] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/package_run_dependencies/raisa_control\n'}
+[0.185848] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/parent_prefix_path/raisa_control\n'}
+[0.188098] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/ament_prefix_path.sh\n'}
+[0.188510] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/ament_prefix_path.dsv\n'}
+[0.188613] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/path.sh\n'}
+[0.188722] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/path.dsv\n'}
+[0.188946] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.bash\n'}
+[0.189010] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.sh\n'}
+[0.189077] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.zsh\n'}
+[0.189139] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.dsv\n'}
+[0.189200] (raisa_control) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/package.dsv\n'}
+[0.189262] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/packages/raisa_control\n'}
+[0.189324] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/cmake/raisa_controlConfig.cmake\n'}
+[0.189389] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/cmake/raisa_controlConfig-version.cmake\n'}
+[0.189453] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/package.xml\n'}
+[0.189515] (raisa_control) CommandEnded: {'returncode': 0}
+[0.200082] (raisa_control) JobEnded: {'identifier': 'raisa_control', 'rc': 0}
+[0.200448] (-) TimerEvent: {}
+[0.200504] (-) EventReactorShutdown: {}

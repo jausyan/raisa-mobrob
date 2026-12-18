@@ -1,0 +1,493 @@
+[0.000000] (-) TimerEvent: {}
+[0.002990] (-) JobUnselected: {'identifier': 'raisa_control'}
+[0.003087] (-) JobUnselected: {'identifier': 'raisa_social_nav'}
+[0.003103] (-) JobUnselected: {'identifier': 'raisa_vision'}
+[0.003115] (-) JobUnselected: {'identifier': 'reeman_bridge'}
+[0.003131] (vision_face) JobQueued: {'identifier': 'vision_face', 'dependencies': OrderedDict()}
+[0.003154] (vision_face) JobStarted: {'identifier': 'vision_face'}
+[0.009636] (vision_face) JobProgress: {'identifier': 'vision_face', 'progress': 'cmake'}
+[0.012914] (vision_face) Command: {'cmd': ['/usr/bin/cmake', '/home/raisa/raisa-mobrob/src/vision_face', '-DCMAKE_BUILD_TYPE=Release', '-DCMAKE_INSTALL_PREFIX=/home/raisa/raisa-mobrob/install_raw/vision_face'], 'cwd': '/home/raisa/raisa-mobrob/build_raw/vision_face', 'env': OrderedDict([('USER', 'raisa'), ('SSH_CLIENT', '192.168.200.159 48262 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '104'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build_raw/vision_face'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.200.159 48262 192.168.200.52 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.083640] (vision_face) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099455] (-) TimerEvent: {}
+[0.174348] (vision_face) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.183013] (vision_face) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199770] (-) TimerEvent: {}
+[0.271864] (vision_face) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.281421] (vision_face) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.282825] (vision_face) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.283075] (vision_face) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.287053] (vision_face) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.300434] (-) TimerEvent: {}
+[0.401685] (-) TimerEvent: {}
+[0.411987] (vision_face) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.421416] (vision_face) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.422321] (vision_face) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.422548] (vision_face) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.423199] (vision_face) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.502743] (-) TimerEvent: {}
+[0.602946] (-) TimerEvent: {}
+[0.608969] (vision_face) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.707611] (-) TimerEvent: {}
+[0.723018] (vision_face) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.758680] (vision_face) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.768846] (vision_face) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.776363] (vision_face) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.787234] (vision_face) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.802994] (vision_face) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.807605] (-) TimerEvent: {}
+[0.846475] (vision_face) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.848487] (vision_face) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.907714] (-) TimerEvent: {}
+[0.958885] (vision_face) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.987007] (vision_face) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.007850] (-) TimerEvent: {}
+[1.025653] (vision_face) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.039273] (vision_face) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.108015] (-) TimerEvent: {}
+[1.151023] (vision_face) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.151572] (vision_face) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.208182] (-) TimerEvent: {}
+[1.254546] (vision_face) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.255409] (vision_face) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.310930] (-) TimerEvent: {}
+[1.313768] (vision_face) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.331847] (vision_face) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.357336] (vision_face) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.5.4") found components: core imgproc imgcodecs highgui videoio calib3d objdetect \n'}
+[1.357533] (vision_face) StdoutLine: {'line': b'-- vision_face: OpenCV 4.5.4 (/usr/lib/x86_64-linux-gnu/cmake/opencv4)\n'}
+[1.359728] (vision_face) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[1.363380] (vision_face) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[1.411206] (-) TimerEvent: {}
+[1.476119] (vision_face) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.511285] (-) TimerEvent: {}
+[1.515127] (vision_face) StdoutLine: {'line': b'-- Generating done\n'}
+[1.524138] (vision_face) StdoutLine: {'line': b'-- Build files have been written to: /home/raisa/raisa-mobrob/build_raw/vision_face\n'}
+[1.537621] (vision_face) CommandEnded: {'returncode': 0}
+[1.538927] (vision_face) JobProgress: {'identifier': 'vision_face', 'progress': 'build'}
+[1.539844] (vision_face) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/raisa/raisa-mobrob/build_raw/vision_face', '--', '-j4', '-l4'], 'cwd': '/home/raisa/raisa-mobrob/build_raw/vision_face', 'env': OrderedDict([('USER', 'raisa'), ('SSH_CLIENT', '192.168.200.159 48262 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '104'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build_raw/vision_face'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.200.159 48262 192.168.200.52 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.610864] (vision_face) StdoutLine: {'line': b'[  4%] Building CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\n'}
+[1.611071] (vision_face) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/vision_face_lib.dir/utils/face_pose_.cpp.o\n'}
+[1.611905] (-) TimerEvent: {}
+[1.619027] (vision_face) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/vision_face_lib.dir/utils/face_tracker_.cpp.o\n'}
+[1.621088] (vision_face) StdoutLine: {'line': b'[ 17%] Building CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\n'}
+[1.713480] (-) TimerEvent: {}
+[1.815431] (-) TimerEvent: {}
+[1.918896] (-) TimerEvent: {}
+[2.019284] (-) TimerEvent: {}
+[2.121520] (-) TimerEvent: {}
+[2.221740] (-) TimerEvent: {}
+[2.324086] (-) TimerEvent: {}
+[2.425736] (-) TimerEvent: {}
+[2.525968] (-) TimerEvent: {}
+[2.626286] (-) TimerEvent: {}
+[2.726581] (-) TimerEvent: {}
+[2.829330] (-) TimerEvent: {}
+[2.929831] (-) TimerEvent: {}
+[3.033856] (-) TimerEvent: {}
+[3.135983] (-) TimerEvent: {}
+[3.237382] (-) TimerEvent: {}
+[3.338743] (-) TimerEvent: {}
+[3.439110] (-) TimerEvent: {}
+[3.541631] (-) TimerEvent: {}
+[3.641854] (-) TimerEvent: {}
+[3.742075] (-) TimerEvent: {}
+[3.844969] (-) TimerEvent: {}
+[3.947561] (-) TimerEvent: {}
+[4.048278] (-) TimerEvent: {}
+[4.149577] (-) TimerEvent: {}
+[4.251300] (-) TimerEvent: {}
+[4.353665] (-) TimerEvent: {}
+[4.454020] (-) TimerEvent: {}
+[4.556543] (-) TimerEvent: {}
+[4.656755] (-) TimerEvent: {}
+[4.691498] (vision_face) StdoutLine: {'line': b'[ 21%] Building CXX object CMakeFiles/vision_face_lib.dir/utils/pose_history_.cpp.o\n'}
+[4.709711] (vision_face) StdoutLine: {'line': b'[ 26%] Building CXX object CMakeFiles/vision_face_lib.dir/utils/face_servo_.cpp.o\n'}
+[4.756853] (-) TimerEvent: {}
+[4.857073] (-) TimerEvent: {}
+[4.957370] (-) TimerEvent: {}
+[5.059855] (-) TimerEvent: {}
+[5.160146] (-) TimerEvent: {}
+[5.265860] (-) TimerEvent: {}
+[5.361686] (vision_face) StdoutLine: {'line': b'[ 30%] Linking CXX static library libgtest_main.a\n'}
+[5.366341] (-) TimerEvent: {}
+[5.436837] (vision_face) StdoutLine: {'line': b'[ 30%] Built target gtest_main\n'}
+[5.448841] (vision_face) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/vision_face_lib.dir/utils/face_detector_.cpp.o\n'}
+[5.466457] (-) TimerEvent: {}
+[5.567143] (-) TimerEvent: {}
+[5.668070] (-) TimerEvent: {}
+[5.768282] (-) TimerEvent: {}
+[5.869980] (-) TimerEvent: {}
+[5.970192] (-) TimerEvent: {}
+[6.070405] (-) TimerEvent: {}
+[6.172415] (-) TimerEvent: {}
+[6.272633] (-) TimerEvent: {}
+[6.372847] (-) TimerEvent: {}
+[6.473068] (-) TimerEvent: {}
+[6.575987] (-) TimerEvent: {}
+[6.676203] (-) TimerEvent: {}
+[6.776552] (-) TimerEvent: {}
+[6.876798] (-) TimerEvent: {}
+[6.977102] (-) TimerEvent: {}
+[7.077413] (-) TimerEvent: {}
+[7.136837] (vision_face) StdoutLine: {'line': b'[ 39%] Linking CXX static library libvision_face_lib.a\n'}
+[7.161128] (vision_face) StdoutLine: {'line': b'[ 39%] Built target vision_face_lib\n'}
+[7.177524] (-) TimerEvent: {}
+[7.189571] (vision_face) StdoutLine: {'line': b'[ 43%] Building CXX object CMakeFiles/vision_face.dir/src/vision_face.cpp.o\n'}
+[7.189923] (vision_face) StdoutLine: {'line': b'[ 47%] Building CXX object CMakeFiles/vision_face.dir/utils/vision_face_.cpp.o\n'}
+[7.277636] (-) TimerEvent: {}
+[7.377933] (-) TimerEvent: {}
+[7.478958] (-) TimerEvent: {}
+[7.579174] (-) TimerEvent: {}
+[7.679988] (-) TimerEvent: {}
+[7.781046] (-) TimerEvent: {}
+[7.883826] (-) TimerEvent: {}
+[7.984059] (-) TimerEvent: {}
+[8.084299] (-) TimerEvent: {}
+[8.184742] (-) TimerEvent: {}
+[8.288313] (-) TimerEvent: {}
+[8.388523] (-) TimerEvent: {}
+[8.488729] (-) TimerEvent: {}
+[8.588975] (-) TimerEvent: {}
+[8.689178] (-) TimerEvent: {}
+[8.789498] (-) TimerEvent: {}
+[8.891621] (-) TimerEvent: {}
+[8.991856] (-) TimerEvent: {}
+[9.092077] (-) TimerEvent: {}
+[9.192630] (-) TimerEvent: {}
+[9.294608] (-) TimerEvent: {}
+[9.394844] (-) TimerEvent: {}
+[9.495063] (-) TimerEvent: {}
+[9.596347] (-) TimerEvent: {}
+[9.700125] (-) TimerEvent: {}
+[9.800852] (-) TimerEvent: {}
+[9.901074] (-) TimerEvent: {}
+[10.002111] (-) TimerEvent: {}
+[10.102318] (-) TimerEvent: {}
+[10.202533] (-) TimerEvent: {}
+[10.303428] (-) TimerEvent: {}
+[10.405216] (-) TimerEvent: {}
+[10.505431] (-) TimerEvent: {}
+[10.605643] (-) TimerEvent: {}
+[10.705949] (-) TimerEvent: {}
+[10.806878] (-) TimerEvent: {}
+[10.909850] (-) TimerEvent: {}
+[11.010082] (-) TimerEvent: {}
+[11.110307] (-) TimerEvent: {}
+[11.210539] (-) TimerEvent: {}
+[11.317877] (-) TimerEvent: {}
+[11.418137] (-) TimerEvent: {}
+[11.518458] (-) TimerEvent: {}
+[11.618798] (-) TimerEvent: {}
+[11.722006] (-) TimerEvent: {}
+[11.822238] (-) TimerEvent: {}
+[11.922484] (-) TimerEvent: {}
+[12.022725] (-) TimerEvent: {}
+[12.125871] (-) TimerEvent: {}
+[12.226988] (-) TimerEvent: {}
+[12.337738] (-) TimerEvent: {}
+[12.439867] (-) TimerEvent: {}
+[12.540103] (-) TimerEvent: {}
+[12.640328] (-) TimerEvent: {}
+[12.740549] (-) TimerEvent: {}
+[12.840857] (-) TimerEvent: {}
+[12.941989] (-) TimerEvent: {}
+[13.042231] (-) TimerEvent: {}
+[13.142472] (-) TimerEvent: {}
+[13.243855] (-) TimerEvent: {}
+[13.344097] (-) TimerEvent: {}
+[13.444337] (-) TimerEvent: {}
+[13.544555] (-) TimerEvent: {}
+[13.644806] (-) TimerEvent: {}
+[13.745060] (-) TimerEvent: {}
+[13.845299] (-) TimerEvent: {}
+[13.945534] (-) TimerEvent: {}
+[14.048002] (-) TimerEvent: {}
+[14.148242] (-) TimerEvent: {}
+[14.248471] (-) TimerEvent: {}
+[14.348694] (-) TimerEvent: {}
+[14.435359] (vision_face) StdoutLine: {'line': b'[ 52%] Linking CXX static library libgtest.a\n'}
+[14.448831] (-) TimerEvent: {}
+[14.465512] (vision_face) StdoutLine: {'line': b'[ 52%] Built target gtest\n'}
+[14.495706] (vision_face) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/test_face_pose.dir/test/test_face_pose.cpp.o\n'}
+[14.495960] (vision_face) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/test_face_servo.dir/test/test_face_servo.cpp.o\n'}
+[14.507349] (vision_face) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/test_face_tracker.dir/test/test_face_tracker.cpp.o\n'}
+[14.550232] (-) TimerEvent: {}
+[14.650450] (-) TimerEvent: {}
+[14.750670] (-) TimerEvent: {}
+[14.850901] (-) TimerEvent: {}
+[14.955378] (-) TimerEvent: {}
+[15.055649] (-) TimerEvent: {}
+[15.155923] (-) TimerEvent: {}
+[15.256164] (-) TimerEvent: {}
+[15.363164] (-) TimerEvent: {}
+[15.465579] (-) TimerEvent: {}
+[15.565819] (-) TimerEvent: {}
+[15.666959] (-) TimerEvent: {}
+[15.767179] (-) TimerEvent: {}
+[15.867396] (-) TimerEvent: {}
+[15.969858] (-) TimerEvent: {}
+[16.070102] (-) TimerEvent: {}
+[16.170323] (-) TimerEvent: {}
+[16.270649] (-) TimerEvent: {}
+[16.370969] (-) TimerEvent: {}
+[16.473014] (-) TimerEvent: {}
+[16.573234] (-) TimerEvent: {}
+[16.673461] (-) TimerEvent: {}
+[16.773762] (-) TimerEvent: {}
+[16.875869] (-) TimerEvent: {}
+[16.976093] (-) TimerEvent: {}
+[17.076317] (-) TimerEvent: {}
+[17.176728] (-) TimerEvent: {}
+[17.278030] (-) TimerEvent: {}
+[17.378270] (-) TimerEvent: {}
+[17.478876] (-) TimerEvent: {}
+[17.579634] (-) TimerEvent: {}
+[17.685916] (-) TimerEvent: {}
+[17.787796] (-) TimerEvent: {}
+[17.888048] (-) TimerEvent: {}
+[17.991525] (-) TimerEvent: {}
+[18.084588] (vision_face) StdoutLine: {'line': b'[ 69%] Linking CXX executable test_face_tracker\n'}
+[18.091644] (-) TimerEvent: {}
+[18.192008] (-) TimerEvent: {}
+[18.292245] (-) TimerEvent: {}
+[18.378796] (vision_face) StdoutLine: {'line': b'[ 69%] Built target test_face_tracker\n'}
+[18.392359] (-) TimerEvent: {}
+[18.430244] (vision_face) StdoutLine: {'line': b'[ 73%] Building CXX object CMakeFiles/test_face_detector.dir/test/test_face_detector.cpp.o\n'}
+[18.494856] (-) TimerEvent: {}
+[18.595074] (-) TimerEvent: {}
+[18.695613] (-) TimerEvent: {}
+[18.796301] (-) TimerEvent: {}
+[18.898861] (-) TimerEvent: {}
+[19.001865] (-) TimerEvent: {}
+[19.102083] (-) TimerEvent: {}
+[19.202374] (-) TimerEvent: {}
+[19.302592] (-) TimerEvent: {}
+[19.362905] (vision_face) StdoutLine: {'line': b'[ 78%] Linking CXX executable test_face_pose\n'}
+[19.402706] (-) TimerEvent: {}
+[19.502930] (-) TimerEvent: {}
+[19.568860] (vision_face) StdoutLine: {'line': b'[ 78%] Built target test_face_pose\n'}
+[19.603077] (-) TimerEvent: {}
+[19.619245] (vision_face) StdoutLine: {'line': b'[ 82%] Building CXX object CMakeFiles/test_pose_history.dir/test/test_pose_history.cpp.o\n'}
+[19.704851] (-) TimerEvent: {}
+[19.805110] (-) TimerEvent: {}
+[19.905382] (-) TimerEvent: {}
+[20.005601] (-) TimerEvent: {}
+[20.107857] (-) TimerEvent: {}
+[20.208093] (-) TimerEvent: {}
+[20.308318] (-) TimerEvent: {}
+[20.408544] (-) TimerEvent: {}
+[20.510831] (-) TimerEvent: {}
+[20.611387] (-) TimerEvent: {}
+[20.713573] (-) TimerEvent: {}
+[20.814653] (-) TimerEvent: {}
+[20.917873] (-) TimerEvent: {}
+[21.018857] (-) TimerEvent: {}
+[21.119088] (-) TimerEvent: {}
+[21.219314] (-) TimerEvent: {}
+[21.319536] (-) TimerEvent: {}
+[21.419841] (-) TimerEvent: {}
+[21.522001] (-) TimerEvent: {}
+[21.622231] (-) TimerEvent: {}
+[21.724203] (-) TimerEvent: {}
+[21.824439] (-) TimerEvent: {}
+[21.926916] (-) TimerEvent: {}
+[22.027139] (-) TimerEvent: {}
+[22.034659] (vision_face) StdoutLine: {'line': b'[ 86%] Linking CXX executable test_pose_history\n'}
+[22.052850] (vision_face) StdoutLine: {'line': b'[ 91%] Linking CXX executable test_face_detector\n'}
+[22.130856] (-) TimerEvent: {}
+[22.231062] (-) TimerEvent: {}
+[22.255059] (vision_face) StdoutLine: {'line': b'[ 91%] Built target test_pose_history\n'}
+[22.300308] (vision_face) StdoutLine: {'line': b'[ 91%] Built target test_face_detector\n'}
+[22.331800] (-) TimerEvent: {}
+[22.438231] (-) TimerEvent: {}
+[22.439712] (vision_face) StdoutLine: {'line': b'[ 95%] Linking CXX executable test_face_servo\n'}
+[22.538353] (-) TimerEvent: {}
+[22.557480] (vision_face) StdoutLine: {'line': b'[ 95%] Built target test_face_servo\n'}
+[22.638475] (-) TimerEvent: {}
+[22.738691] (-) TimerEvent: {}
+[22.838921] (-) TimerEvent: {}
+[22.939139] (-) TimerEvent: {}
+[23.039389] (-) TimerEvent: {}
+[23.139664] (-) TimerEvent: {}
+[23.239982] (-) TimerEvent: {}
+[23.340210] (-) TimerEvent: {}
+[23.440463] (-) TimerEvent: {}
+[23.540692] (-) TimerEvent: {}
+[23.640940] (-) TimerEvent: {}
+[23.741175] (-) TimerEvent: {}
+[23.841454] (-) TimerEvent: {}
+[23.941664] (-) TimerEvent: {}
+[24.042015] (-) TimerEvent: {}
+[24.142222] (-) TimerEvent: {}
+[24.242587] (-) TimerEvent: {}
+[24.342813] (-) TimerEvent: {}
+[24.443035] (-) TimerEvent: {}
+[24.543717] (-) TimerEvent: {}
+[24.644250] (-) TimerEvent: {}
+[24.744475] (-) TimerEvent: {}
+[24.844704] (-) TimerEvent: {}
+[24.944904] (-) TimerEvent: {}
+[25.045119] (-) TimerEvent: {}
+[25.145343] (-) TimerEvent: {}
+[25.245593] (-) TimerEvent: {}
+[25.345816] (-) TimerEvent: {}
+[25.446032] (-) TimerEvent: {}
+[25.546302] (-) TimerEvent: {}
+[25.646531] (-) TimerEvent: {}
+[25.746811] (-) TimerEvent: {}
+[25.847037] (-) TimerEvent: {}
+[25.947547] (-) TimerEvent: {}
+[26.047853] (-) TimerEvent: {}
+[26.148099] (-) TimerEvent: {}
+[26.248302] (-) TimerEvent: {}
+[26.348656] (-) TimerEvent: {}
+[26.448864] (-) TimerEvent: {}
+[26.549067] (-) TimerEvent: {}
+[26.649275] (-) TimerEvent: {}
+[26.749479] (-) TimerEvent: {}
+[26.849706] (-) TimerEvent: {}
+[26.949928] (-) TimerEvent: {}
+[27.050168] (-) TimerEvent: {}
+[27.150383] (-) TimerEvent: {}
+[27.250605] (-) TimerEvent: {}
+[27.350862] (-) TimerEvent: {}
+[27.451069] (-) TimerEvent: {}
+[27.551286] (-) TimerEvent: {}
+[27.651508] (-) TimerEvent: {}
+[27.751747] (-) TimerEvent: {}
+[27.851970] (-) TimerEvent: {}
+[27.952166] (-) TimerEvent: {}
+[28.052345] (-) TimerEvent: {}
+[28.152518] (-) TimerEvent: {}
+[28.253143] (-) TimerEvent: {}
+[28.353344] (-) TimerEvent: {}
+[28.453561] (-) TimerEvent: {}
+[28.553750] (-) TimerEvent: {}
+[28.653936] (-) TimerEvent: {}
+[28.754148] (-) TimerEvent: {}
+[28.854339] (-) TimerEvent: {}
+[28.954538] (-) TimerEvent: {}
+[29.054727] (-) TimerEvent: {}
+[29.154904] (-) TimerEvent: {}
+[29.255086] (-) TimerEvent: {}
+[29.355295] (-) TimerEvent: {}
+[29.455496] (-) TimerEvent: {}
+[29.555710] (-) TimerEvent: {}
+[29.655921] (-) TimerEvent: {}
+[29.756093] (-) TimerEvent: {}
+[29.856290] (-) TimerEvent: {}
+[29.956501] (-) TimerEvent: {}
+[30.056826] (-) TimerEvent: {}
+[30.157038] (-) TimerEvent: {}
+[30.257251] (-) TimerEvent: {}
+[30.357456] (-) TimerEvent: {}
+[30.457666] (-) TimerEvent: {}
+[30.557857] (-) TimerEvent: {}
+[30.658037] (-) TimerEvent: {}
+[30.758194] (-) TimerEvent: {}
+[30.858518] (-) TimerEvent: {}
+[30.958723] (-) TimerEvent: {}
+[31.058920] (-) TimerEvent: {}
+[31.159088] (-) TimerEvent: {}
+[31.259267] (-) TimerEvent: {}
+[31.359433] (-) TimerEvent: {}
+[31.459632] (-) TimerEvent: {}
+[31.559849] (-) TimerEvent: {}
+[31.660059] (-) TimerEvent: {}
+[31.760249] (-) TimerEvent: {}
+[31.860456] (-) TimerEvent: {}
+[31.960655] (-) TimerEvent: {}
+[32.061110] (-) TimerEvent: {}
+[32.162092] (-) TimerEvent: {}
+[32.262395] (-) TimerEvent: {}
+[32.362594] (-) TimerEvent: {}
+[32.462811] (-) TimerEvent: {}
+[32.563010] (-) TimerEvent: {}
+[32.663210] (-) TimerEvent: {}
+[32.763409] (-) TimerEvent: {}
+[32.863626] (-) TimerEvent: {}
+[32.964856] (-) TimerEvent: {}
+[33.065103] (-) TimerEvent: {}
+[33.165435] (-) TimerEvent: {}
+[33.265747] (-) TimerEvent: {}
+[33.366056] (-) TimerEvent: {}
+[33.466374] (-) TimerEvent: {}
+[33.568191] (-) TimerEvent: {}
+[33.668395] (-) TimerEvent: {}
+[33.768595] (-) TimerEvent: {}
+[33.868963] (-) TimerEvent: {}
+[33.969193] (-) TimerEvent: {}
+[34.069416] (-) TimerEvent: {}
+[34.169618] (-) TimerEvent: {}
+[34.269839] (-) TimerEvent: {}
+[34.370271] (-) TimerEvent: {}
+[34.470493] (-) TimerEvent: {}
+[34.570718] (-) TimerEvent: {}
+[34.670943] (-) TimerEvent: {}
+[34.771173] (-) TimerEvent: {}
+[34.871395] (-) TimerEvent: {}
+[34.971611] (-) TimerEvent: {}
+[35.071838] (-) TimerEvent: {}
+[35.172057] (-) TimerEvent: {}
+[35.272280] (-) TimerEvent: {}
+[35.372506] (-) TimerEvent: {}
+[35.472729] (-) TimerEvent: {}
+[35.572942] (-) TimerEvent: {}
+[35.673142] (-) TimerEvent: {}
+[35.773361] (-) TimerEvent: {}
+[35.873561] (-) TimerEvent: {}
+[35.973765] (-) TimerEvent: {}
+[36.073984] (-) TimerEvent: {}
+[36.174194] (-) TimerEvent: {}
+[36.274410] (-) TimerEvent: {}
+[36.374616] (-) TimerEvent: {}
+[36.474837] (-) TimerEvent: {}
+[36.575050] (-) TimerEvent: {}
+[36.675268] (-) TimerEvent: {}
+[36.775500] (-) TimerEvent: {}
+[36.875722] (-) TimerEvent: {}
+[36.975952] (-) TimerEvent: {}
+[37.076163] (-) TimerEvent: {}
+[37.176377] (-) TimerEvent: {}
+[37.276613] (-) TimerEvent: {}
+[37.376825] (-) TimerEvent: {}
+[37.477023] (-) TimerEvent: {}
+[37.577242] (-) TimerEvent: {}
+[37.677447] (-) TimerEvent: {}
+[37.777666] (-) TimerEvent: {}
+[37.877858] (-) TimerEvent: {}
+[37.978084] (-) TimerEvent: {}
+[38.078317] (-) TimerEvent: {}
+[38.143894] (vision_face) StdoutLine: {'line': b'[100%] Linking CXX executable vision_face\n'}
+[38.178436] (-) TimerEvent: {}
+[38.278650] (-) TimerEvent: {}
+[38.378840] (-) TimerEvent: {}
+[38.479065] (-) TimerEvent: {}
+[38.579314] (-) TimerEvent: {}
+[38.679535] (-) TimerEvent: {}
+[38.692907] (vision_face) StdoutLine: {'line': b'[100%] Built target vision_face\n'}
+[38.703586] (vision_face) CommandEnded: {'returncode': 0}
+[38.704115] (vision_face) JobProgress: {'identifier': 'vision_face', 'progress': 'install'}
+[38.713062] (vision_face) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/raisa/raisa-mobrob/build_raw/vision_face'], 'cwd': '/home/raisa/raisa-mobrob/build_raw/vision_face', 'env': OrderedDict([('USER', 'raisa'), ('SSH_CLIENT', '192.168.200.159 48262 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '104'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build_raw/vision_face'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.200.159 48262 192.168.200.52 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[38.719417] (vision_face) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[38.719720] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/lib/vision_face/vision_face\n'}
+[38.720945] (vision_face) StdoutLine: {'line': b'-- Set runtime path of "/home/raisa/raisa-mobrob/install_raw/vision_face/lib/vision_face/vision_face" to ""\n'}
+[38.721095] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/config\n'}
+[38.721314] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/config/vision_config.yaml\n'}
+[38.721384] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/ament_index/resource_index/package_run_dependencies/vision_face\n'}
+[38.721876] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/ament_index/resource_index/parent_prefix_path/vision_face\n'}
+[38.721980] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/environment/ament_prefix_path.sh\n'}
+[38.722055] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/environment/ament_prefix_path.dsv\n'}
+[38.722122] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/environment/path.sh\n'}
+[38.722192] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/environment/path.dsv\n'}
+[38.722259] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/local_setup.bash\n'}
+[38.722443] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/local_setup.sh\n'}
+[38.722559] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/local_setup.zsh\n'}
+[38.722646] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/local_setup.dsv\n'}
+[38.722862] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/package.dsv\n'}
+[38.722927] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/ament_index/resource_index/packages/vision_face\n'}
+[38.723035] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/cmake/vision_faceConfig.cmake\n'}
+[38.723167] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/cmake/vision_faceConfig-version.cmake\n'}
+[38.723257] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/package.xml\n'}
+[38.724450] (vision_face) CommandEnded: {'returncode': 0}
+[38.736475] (vision_face) JobEnded: {'identifier': 'vision_face', 'rc': 0}
+[38.736833] (-) EventReactorShutdown: {}

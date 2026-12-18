@@ -1,0 +1,300 @@
+[0.018s] Invoking command in '/home/raisa/raisa-mobrob/build/raisa_control': CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/vision_face /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.025s] UpdateCTestConfiguration  from :/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini
+[0.026s] Parse Config file:/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini
+[0.026s]    Site: raisa-humanoid
+[0.026s]    Build name: (empty)
+[0.026s]  Add coverage exclude regular expressions.
+[0.026s] Create new tag: 20261216-0957 - Experimental
+[0.026s] UpdateCTestConfiguration  from :/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini
+[0.026s] Parse Config file:/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini
+[0.026s] Test project /home/raisa/raisa-mobrob/build/raisa_control
+[0.026s] Constructing a list of tests
+[0.026s] Done constructing a list of tests
+[0.026s] Updating test list for fixtures
+[0.026s] Added 0 tests to meet fixture requirements
+[0.026s] Checking test dependency graph...
+[0.026s] Checking test dependency graph end
+[0.026s] test 1
+[0.026s]     Start 1: test_vision
+[0.027s] 
+[0.027s] 1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_vision.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_vision" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml"
+[0.027s] 1: Test timeout computed to be: 60
+[0.072s] 1: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+[0.072s] 1:  - /home/raisa/raisa-mobrob/build/raisa_control/test_vision --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml
+[0.073s] 1: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[0.074s] 1: [==========] Running 11 tests from 3 test suites.
+[0.074s] 1: [----------] Global test environment set-up.
+[0.074s] 1: [----------] 5 tests from vision
+[0.074s] 1: [ RUN      ] vision.parsesCentreAndTopLeftBoxes
+[0.074s] 1: [       OK ] vision.parsesCentreAndTopLeftBoxes (0 ms)
+[0.074s] 1: [ RUN      ] vision.rejectsGarbageAndEmptyBoxes
+[0.075s] 1: [       OK ] vision.rejectsGarbageAndEmptyBoxes (0 ms)
+[0.075s] 1: [ RUN      ] vision.bearingSignAndScale
+[0.075s] 1: [       OK ] vision.bearingSignAndScale (0 ms)
+[0.075s] 1: [ RUN      ] vision.rangeFromFaceSize
+[0.075s] 1: [       OK ] vision.rangeFromFaceSize (0 ms)
+[0.075s] 1: [ RUN      ] vision.picksLockedThenMostCentral
+[0.075s] 1: [       OK ] vision.picksLockedThenMostCentral (0 ms)
+[0.075s] 1: [----------] 5 tests from vision (0 ms total)
+[0.075s] 1: 
+[0.075s] 1: [----------] 3 tests from VisionFace
+[0.075s] 1: [ RUN      ] VisionFace.BearingSignMatchesYaw
+[0.075s] 1: [       OK ] VisionFace.BearingSignMatchesYaw (0 ms)
+[0.076s] 1: [ RUN      ] VisionFace.DrivesOnlyInAutonomousStates
+[0.076s] 1: [       OK ] VisionFace.DrivesOnlyInAutonomousStates (0 ms)
+[0.076s] 1: [ RUN      ] VisionFace.OnTargetNeedsStateAndFreshFace
+[0.076s] 1: [       OK ] VisionFace.OnTargetNeedsStateAndFreshFace (0 ms)
+[0.076s] 1: [----------] 3 tests from VisionFace (0 ms total)
+[0.076s] 1: 
+[0.076s] 1: [----------] 3 tests from VisionFaceCentered
+[0.076s] 1: [ RUN      ] VisionFaceCentered.OnlyTheHorizontalOffsetCounts
+[0.076s] 1: [       OK ] VisionFaceCentered.OnlyTheHorizontalOffsetCounts (0 ms)
+[0.076s] 1: [ RUN      ] VisionFaceCentered.DistanceMustBeAligned
+[0.076s] 1: [       OK ] VisionFaceCentered.DistanceMustBeAligned (0 ms)
+[0.077s] 1: [ RUN      ] VisionFaceCentered.NeedsAFreshFace
+[0.077s] 1: [       OK ] VisionFaceCentered.NeedsAFreshFace (0 ms)
+[0.077s] 1: [----------] 3 tests from VisionFaceCentered (0 ms total)
+[0.077s] 1: 
+[0.077s] 1: [----------] Global test environment tear-down
+[0.077s] 1: [==========] 11 tests from 3 test suites ran. (0 ms total)
+[0.077s] 1: [  PASSED  ] 11 tests.
+[0.077s] 1: -- run_test.py: return code 0
+[0.077s] 1: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml'
+[0.077s] 1: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml'
+[0.083s] 1/7 Test #1: test_vision ......................   Passed    0.06 sec
+[0.083s] test 2
+[0.083s]     Start 2: test_fusion
+[0.083s] 
+[0.083s] 2: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_fusion.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_fusion" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml"
+[0.083s] 2: Test timeout computed to be: 60
+[0.134s] 2: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+[0.134s] 2:  - /home/raisa/raisa-mobrob/build/raisa_control/test_fusion --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml
+[0.137s] 2: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[0.137s] 2: [==========] Running 3 tests from 1 test suite.
+[0.137s] 2: [----------] Global test environment set-up.
+[0.137s] 2: [----------] 3 tests from fusion
+[0.137s] 2: [ RUN      ] fusion.rangeAtBearingFindsNearestInWindow
+[0.137s] 2: [       OK ] fusion.rangeAtBearingFindsNearestInWindow (0 ms)
+[0.137s] 2: [ RUN      ] fusion.freeAheadConeAndBody
+[0.137s] 2: [       OK ] fusion.freeAheadConeAndBody (0 ms)
+[0.137s] 2: [ RUN      ] fusion.fuseRangeRejectsDisagreeingLidar
+[0.137s] 2: [       OK ] fusion.fuseRangeRejectsDisagreeingLidar (0 ms)
+[0.138s] 2: [----------] 3 tests from fusion (0 ms total)
+[0.138s] 2: 
+[0.138s] 2: [----------] Global test environment tear-down
+[0.138s] 2: [==========] 3 tests from 1 test suite ran. (0 ms total)
+[0.138s] 2: [  PASSED  ] 3 tests.
+[0.138s] 2: -- run_test.py: return code 0
+[0.139s] 2: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml'
+[0.139s] 2: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml'
+[0.147s] 2/7 Test #2: test_fusion ......................   Passed    0.06 sec
+[0.147s] test 3
+[0.147s]     Start 3: test_servo
+[0.147s] 
+[0.147s] 3: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_servo.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_servo" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml"
+[0.147s] 3: Test timeout computed to be: 60
+[0.194s] 3: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+[0.194s] 3:  - /home/raisa/raisa-mobrob/build/raisa_control/test_servo --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml
+[0.196s] 3: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[0.196s] 3: [==========] Running 6 tests from 1 test suite.
+[0.196s] 3: [----------] Global test environment set-up.
+[0.196s] 3: [----------] 6 tests from servo
+[0.196s] 3: [ RUN      ] servo.convergesToOneMetreAndHolds
+[0.196s] 3: [       OK ] servo.convergesToOneMetreAndHolds (0 ms)
+[0.196s] 3: [ RUN      ] servo.turnsBeforeDriving
+[0.197s] 3: [       OK ] servo.turnsBeforeDriving (0 ms)
+[0.197s] 3: [ RUN      ] servo.neverDrivesIntoSomethingClose
+[0.197s] 3: [       OK ] servo.neverDrivesIntoSomethingClose (0 ms)
+[0.197s] 3: [ RUN      ] servo.tooCloseDoesNotReverse
+[0.197s] 3: [       OK ] servo.tooCloseDoesNotReverse (0 ms)
+[0.197s] 3: [ RUN      ] servo.shortLossKeepsTurningLongLossStops
+[0.197s] 3: [       OK ] servo.shortLossKeepsTurningLongLossStops (0 ms)
+[0.197s] 3: [ RUN      ] servo.noRangeNoApproach
+[0.197s] 3: [       OK ] servo.noRangeNoApproach (0 ms)
+[0.197s] 3: [----------] 6 tests from servo (0 ms total)
+[0.197s] 3: 
+[0.197s] 3: [----------] Global test environment tear-down
+[0.197s] 3: [==========] 6 tests from 1 test suite ran. (0 ms total)
+[0.198s] 3: [  PASSED  ] 6 tests.
+[0.199s] 3: -- run_test.py: return code 0
+[0.199s] 3: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml'
+[0.199s] 3: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml'
+[0.205s] 3/7 Test #3: test_servo .......................   Passed    0.06 sec
+[0.205s] test 4
+[0.205s]     Start 4: test_center
+[0.205s] 
+[0.205s] 4: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_center.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_center" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml"
+[0.206s] 4: Test timeout computed to be: 60
+[0.250s] 4: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+[0.251s] 4:  - /home/raisa/raisa-mobrob/build/raisa_control/test_center --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml
+[0.253s] 4: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[0.253s] 4: [==========] Running 5 tests from 1 test suite.
+[0.253s] 4: [----------] Global test environment set-up.
+[0.253s] 4: [----------] 5 tests from CenterTest
+[0.257s] 4: [ RUN      ] CenterTest.EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself
+[3.270s] 4: [INFO] [1797415075.179430626] [raisa_controller]: centeringFace: source=vision_face, hold 0.5 s, timeout 5 s
+[3.270s] 4: [INFO] [1797415075.179803223] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[3.270s] 4: [INFO] [1797415075.179831427] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[3.773s] 4: [INFO] [1797415075.682813559] [raisa_controller]: CENTERING SUCCES !!
+[4.291s] 4: [       OK ] CenterTest.EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself (4034 ms)
+[4.291s] 4: [ RUN      ] CenterTest.DoneNeedsTheHorizontalOffsetAndTheDistanceNotTheStateString
+[7.298s] 4: [INFO] [1797415079.207880705] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+[7.299s] 4: [INFO] [1797415079.208195499] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[7.299s] 4: [INFO] [1797415079.208221911] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[8.506s] 4: [ERROR] [1797415080.415920587] [raisa_controller]: centeringFace: no face engaged in 1 s
+[11.532s] 4: [INFO] [1797415083.441690473] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+[11.532s] 4: [INFO] [1797415083.441982289] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[11.533s] 4: [INFO] [1797415083.442005045] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[12.739s] 4: [ERROR] [1797415084.648923379] [raisa_controller]: centeringFace: no face engaged in 1 s
+[15.768s] 4: [INFO] [1797415087.672832060] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 3 s
+[15.768s] 4: [INFO] [1797415087.673341319] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[15.768s] 4: [INFO] [1797415087.673414007] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[16.069s] 4: [INFO] [1797415087.978581011] [raisa_controller]: CENTERING SUCCES !!
+[16.099s] 4: [       OK ] CenterTest.DoneNeedsTheHorizontalOffsetAndTheDistanceNotTheStateString (11805 ms)
+[16.100s] 4: [ RUN      ] CenterTest.TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff
+[19.118s] 4: [INFO] [1797415091.026697171] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 2 s
+[19.118s] 4: [INFO] [1797415091.027757158] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[19.118s] 4: [INFO] [1797415091.027785147] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[20.629s] 4: [ERROR] [1797415092.538755121] [raisa_controller]: centeringFace: no face engaged in 2 s
+[20.682s] 4: [       OK ] CenterTest.TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff (4586 ms)
+[20.682s] 4: [ RUN      ] CenterTest.LostFaceDoesNotCountAsEngaged
+[23.689s] 4: [INFO] [1797415095.598537150] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+[23.689s] 4: [INFO] [1797415095.598828799] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[23.689s] 4: [INFO] [1797415095.598852166] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[24.899s] 4: [ERROR] [1797415096.808217616] [raisa_controller]: centeringFace: no face engaged in 1 s
+[24.916s] 4: [       OK ] CenterTest.LostFaceDoesNotCountAsEngaged (4233 ms)
+[24.916s] 4: [ RUN      ] CenterTest.NoVisionFaceAtAllTimesOut
+[24.923s] 4: [INFO] [1797415096.831330423] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+[24.923s] 4: [INFO] [1797415096.831501959] [raisa_controller]: centeringFace: no vision_face/state (is vision_face running?)
+[25.922s] 4: [ERROR] [1797415097.831591141] [raisa_controller]: centeringFace: no face engaged in 1 s
+[25.924s] 4: [       OK ] CenterTest.NoVisionFaceAtAllTimesOut (1009 ms)
+[25.925s] 4: [----------] 5 tests from CenterTest (25668 ms total)
+[25.925s] 4: 
+[25.925s] 4: [----------] Global test environment tear-down
+[25.925s] 4: [==========] 5 tests from 1 test suite ran. (25672 ms total)
+[25.925s] 4: [  PASSED  ] 5 tests.
+[26.027s] 4: -- run_test.py: return code 0
+[26.027s] 4: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml'
+[26.027s] 4: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml'
+[26.034s] 4/7 Test #4: test_center ......................   Passed   25.83 sec
+[26.034s] test 5
+[26.034s]     Start 5: test_gesture
+[26.034s] 
+[26.034s] 5: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_gesture.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_gesture.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_gesture" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_gesture.gtest.xml"
+[26.034s] 5: Test timeout computed to be: 60
+[26.079s] 5: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+[26.079s] 5:  - /home/raisa/raisa-mobrob/build/raisa_control/test_gesture --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_gesture.gtest.xml
+[26.080s] 5: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[26.080s] 5: [==========] Running 3 tests from 1 test suite.
+[26.080s] 5: [----------] Global test environment set-up.
+[26.081s] 5: [----------] 3 tests from GestureTest
+[26.081s] 5: [ RUN      ] GestureTest.ParseJson
+[26.081s] 5: [       OK ] GestureTest.ParseJson (0 ms)
+[26.081s] 5: [ RUN      ] GestureTest.TriggerHoldReleaseAndCooldown
+[26.081s] 5: [       OK ] GestureTest.TriggerHoldReleaseAndCooldown (0 ms)
+[26.081s] 5: [ RUN      ] GestureTest.ResolveAction
+[26.081s] 5: [       OK ] GestureTest.ResolveAction (0 ms)
+[26.081s] 5: [----------] 3 tests from GestureTest (0 ms total)
+[26.081s] 5: 
+[26.082s] 5: [----------] Global test environment tear-down
+[26.082s] 5: [==========] 3 tests from 1 test suite ran. (0 ms total)
+[26.082s] 5: [  PASSED  ] 3 tests.
+[26.082s] 5: -- run_test.py: return code 0
+[26.082s] 5: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_gesture.gtest.xml'
+[26.082s] 5: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_gesture.gtest.xml'
+[26.089s] 5/7 Test #5: test_gesture .....................   Passed    0.05 sec
+[26.089s] test 6
+[26.089s]     Start 6: test_mission
+[26.089s] 
+[26.089s] 6: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_mission.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_mission.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_mission" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_mission.gtest.xml"
+[26.089s] 6: Test timeout computed to be: 60
+[26.144s] 6: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+[26.144s] 6:  - /home/raisa/raisa-mobrob/build/raisa_control/test_mission --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_mission.gtest.xml
+[26.146s] 6: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[26.146s] 6: [==========] Running 4 tests from 2 test suites.
+[26.146s] 6: [----------] Global test environment set-up.
+[26.146s] 6: [----------] 3 tests from MissionCommand
+[26.146s] 6: [ RUN      ] MissionCommand.DeliveryParses
+[26.146s] 6: [       OK ] MissionCommand.DeliveryParses (0 ms)
+[26.146s] 6: [ RUN      ] MissionCommand.GuideAndOptionalHome
+[26.146s] 6: [       OK ] MissionCommand.GuideAndOptionalHome (0 ms)
+[26.146s] 6: [ RUN      ] MissionCommand.RefusesAnythingMalformed
+[26.147s] 6: [       OK ] MissionCommand.RefusesAnythingMalformed (0 ms)
+[26.147s] 6: [----------] 3 tests from MissionCommand (0 ms total)
+[26.147s] 6: 
+[26.147s] 6: [----------] 1 test from MissionUi
+[26.147s] 6: [ RUN      ] MissionUi.JsonShape
+[26.147s] 6: [       OK ] MissionUi.JsonShape (0 ms)
+[26.147s] 6: [----------] 1 test from MissionUi (0 ms total)
+[26.147s] 6: 
+[26.147s] 6: [----------] Global test environment tear-down
+[26.147s] 6: [==========] 4 tests from 2 test suites ran. (0 ms total)
+[26.148s] 6: [  PASSED  ] 4 tests.
+[26.148s] 6: -- run_test.py: return code 0
+[26.148s] 6: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_mission.gtest.xml'
+[26.148s] 6: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_mission.gtest.xml'
+[26.154s] 6/7 Test #6: test_mission .....................   Passed    0.07 sec
+[26.154s] test 7
+[26.154s]     Start 7: test_missions
+[26.154s] 
+[26.154s] 7: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_missions.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_missions.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_missions" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_missions.gtest.xml"
+[26.155s] 7: Test timeout computed to be: 60
+[26.202s] 7: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+[26.203s] 7:  - /home/raisa/raisa-mobrob/build/raisa_control/test_missions --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_missions.gtest.xml
+[26.206s] 7: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[26.206s] 7: [==========] Running 8 tests from 1 test suite.
+[26.206s] 7: [----------] Global test environment set-up.
+[26.206s] 7: [----------] 8 tests from MissionsTest
+[26.210s] 7: [ RUN      ] MissionsTest.DeliveryGoesSenderWaitsForKirimGoesReceiverWaitsForSelesai
+[28.222s] 7: [INFO] [1797415100.131336889] [raisa_controller]: moveTo (5.00, 1.00) heading 0.00
+[29.272s] 7: [INFO] [1797415101.181452710] [raisa_controller]: moveTo: arrived (5.00, 1.00)
+[29.322s] 7: [INFO] [1797415101.231520153] [raisa_controller]: moveTo (-4.00, 2.00) heading 1.50
+[30.372s] 7: [INFO] [1797415102.281473766] [raisa_controller]: moveTo: arrived (-4.00, 2.00)
+[30.441s] 7: [       OK ] MissionsTest.DeliveryGoesSenderWaitsForKirimGoesReceiverWaitsForSelesai (4231 ms)
+[30.442s] 7: [ RUN      ] MissionsTest.DeliveryNeverLeavesTheSenderWithoutTheButton
+[32.454s] 7: [INFO] [1797415104.362342276] [raisa_controller]: moveTo (5.00, 1.00) heading 0.00
+[33.503s] 7: [INFO] [1797415105.412503510] [raisa_controller]: moveTo: arrived (5.00, 1.00)
+[35.575s] 7: [       OK ] MissionsTest.DeliveryNeverLeavesTheSenderWithoutTheButton (5134 ms)
+[35.576s] 7: [ RUN      ] MissionsTest.CancelButtonAtTheSenderEndsTheMission
+[37.583s] 7: [INFO] [1797415109.492196546] [raisa_controller]: moveTo (5.00, 1.00) heading 0.00
+[38.633s] 7: [INFO] [1797415110.542225046] [raisa_controller]: moveTo: arrived (5.00, 1.00)
+[38.695s] 7: [       OK ] MissionsTest.CancelButtonAtTheSenderEndsTheMission (3120 ms)
+[38.695s] 7: [ RUN      ] MissionsTest.WrongButtonsAreIgnored
+[40.701s] 7: [INFO] [1797415112.611077504] [raisa_controller]: moveTo (5.00, 1.00) heading 0.00
+[41.751s] 7: [INFO] [1797415113.661168532] [raisa_controller]: moveTo: arrived (5.00, 1.00)
+[43.824s] 7: [       OK ] MissionsTest.WrongButtonsAreIgnored (5129 ms)
+[43.824s] 7: [ RUN      ] MissionsTest.DeliveryReturnsHomeWhenAsked
+[45.830s] 7: [INFO] [1797415117.739349512] [raisa_controller]: moveTo (5.00, 1.00) heading 0.00
+[46.880s] 7: [INFO] [1797415118.789494718] [raisa_controller]: moveTo: arrived (5.00, 1.00)
+[46.930s] 7: [INFO] [1797415118.839603142] [raisa_controller]: moveTo (-4.00, 2.00) heading 1.50
+[47.981s] 7: [INFO] [1797415119.889497197] [raisa_controller]: moveTo: arrived (-4.00, 2.00)
+[48.030s] 7: [INFO] [1797415119.939484651] [raisa_controller]: moveTo (0.00, 0.00) heading 0.00
+[49.080s] 7: [INFO] [1797415120.989454318] [raisa_controller]: moveTo: arrived (0.00, 0.00)
+[49.112s] 7: [       OK ] MissionsTest.DeliveryReturnsHomeWhenAsked (5287 ms)
+[49.113s] 7: [ RUN      ] MissionsTest.GuideWaitsForMulaiThenGoesAndAnnouncesArrival
+[51.170s] 7: [INFO] [1797415123.079222373] [raisa_controller]: moveTo (3.00, 3.00) heading 0.00
+[52.219s] 7: [INFO] [1797415124.129130945] [raisa_controller]: moveTo: arrived (3.00, 3.00)
+[53.288s] 7: [       OK ] MissionsTest.GuideWaitsForMulaiThenGoesAndAnnouncesArrival (4177 ms)
+[53.288s] 7: [ RUN      ] MissionsTest.GuideDoesNotMoveIfNobodyPressesMulai
+[56.811s] 7: [       OK ] MissionsTest.GuideDoesNotMoveIfNobodyPressesMulai (3523 ms)
+[56.811s] 7: [ RUN      ] MissionsTest.StopRequestCancelsWhileDriving
+[58.817s] 7: [INFO] [1797415130.726829720] [raisa_controller]: moveTo (5.00, 1.00) heading 0.00
+[60.867s] 7: [WARN] [1797415132.776995740] [raisa_controller]: moveTo: stop requested
+[60.886s] 7: [       OK ] MissionsTest.StopRequestCancelsWhileDriving (4075 ms)
+[60.886s] 7: [----------] 8 tests from MissionsTest (34676 ms total)
+[60.886s] 7: 
+[60.886s] 7: [----------] Global test environment tear-down
+[60.886s] 7: [==========] 8 tests from 1 test suite ran. (34680 ms total)
+[60.886s] 7: [  PASSED  ] 8 tests.
+[60.992s] 7: -- run_test.py: return code 0
+[60.993s] 7: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_missions.gtest.xml'
+[60.993s] 7: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_missions.gtest.xml'
+[61.016s] 7/7 Test #7: test_missions ....................   Passed   34.86 sec
+[61.016s] 
+[61.016s] 100% tests passed, 0 tests failed out of 7
+[61.016s] 
+[61.016s] Label Time Summary:
+[61.016s] gtest    =  60.99 sec*proc (7 tests)
+[61.016s] 
+[61.017s] Total Test time (real) =  60.99 sec
+[61.020s] Invoked command in '/home/raisa/raisa-mobrob/build/raisa_control' returned '0': CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/vision_face /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process

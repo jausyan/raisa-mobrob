@@ -1,0 +1,58 @@
+[0.000000] (-) TimerEvent: {}
+[0.000155] (-) JobUnselected: {'identifier': 'raisa_control'}
+[0.000212] (-) JobUnselected: {'identifier': 'raisa_social_nav'}
+[0.000234] (-) JobUnselected: {'identifier': 'raisa_vision'}
+[0.000251] (-) JobUnselected: {'identifier': 'raisa_web'}
+[0.000267] (-) JobUnselected: {'identifier': 'reeman_bridge'}
+[0.000282] (-) JobUnselected: {'identifier': 'vision_face'}
+[0.000313] (vision_hand) JobQueued: {'identifier': 'vision_hand', 'dependencies': OrderedDict()}
+[0.002049] (vision_hand) JobStarted: {'identifier': 'vision_hand'}
+[0.101561] (-) TimerEvent: {}
+[0.202506] (-) TimerEvent: {}
+[0.304660] (-) TimerEvent: {}
+[0.405066] (-) TimerEvent: {}
+[0.505776] (-) TimerEvent: {}
+[0.606223] (-) TimerEvent: {}
+[0.706549] (-) TimerEvent: {}
+[0.807423] (-) TimerEvent: {}
+[0.907759] (-) TimerEvent: {}
+[1.008564] (-) TimerEvent: {}
+[1.042681] (vision_hand) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/vision_hand', 'build', '--build-base', '/home/raisa/raisa-mobrob/build/vision_hand/build', 'install', '--record', '/home/raisa/raisa-mobrob/build/vision_hand/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/raisa/raisa-mobrob/src/vision_hand', 'env': {'ZENOH_DIR': '/home/raisa/zenoh-reeman', 'USER': 'raisa', 'SSH_CLIENT': '192.168.200.159 57008 22', 'LC_TIME': 'id_ID.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/raisa/raisa-mobrob/install/reeman_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/raisa', 'OLDPWD': '/home/raisa', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'id_ID.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/raisa/raisa-mobrob/install', 'ROBOT_DOMAIN': '42', 'ROS_DISTRO': 'humble', 'LOGNAME': 'raisa', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '87', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'id_ID.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'REEMAN_URL': 'http://192.168.200.76', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'id_ID.UTF-8', 'AMENT_PREFIX_PATH': '/home/raisa/raisa-mobrob/install/vision_hand:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/raisa_web:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'id_ID.UTF-8', 'LC_MEASUREMENT': 'id_ID.UTF-8', 'LC_IDENTIFICATION': 'id_ID.UTF-8', 'PWD': '/home/raisa/raisa-mobrob/build/vision_hand', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.200.159 57008 192.168.200.52 22', 'PYTHONPATH': '/home/raisa/raisa-mobrob/build/vision_hand/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages:/home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages:/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages:/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'id_ID.UTF-8', 'LC_PAPER': 'id_ID.UTF-8', 'RUN': '/home/raisa/raisa-mobrob/run', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge'}, 'shell': False}
+[1.108574] (-) TimerEvent: {}
+[1.208815] (-) TimerEvent: {}
+[1.283609] (vision_hand) StdoutLine: {'line': b'running egg_info\n'}
+[1.284651] (vision_hand) StdoutLine: {'line': b'writing ../../build/vision_hand/vision_hand.egg-info/PKG-INFO\n'}
+[1.284868] (vision_hand) StdoutLine: {'line': b'writing dependency_links to ../../build/vision_hand/vision_hand.egg-info/dependency_links.txt\n'}
+[1.285004] (vision_hand) StdoutLine: {'line': b'writing entry points to ../../build/vision_hand/vision_hand.egg-info/entry_points.txt\n'}
+[1.285139] (vision_hand) StdoutLine: {'line': b'writing requirements to ../../build/vision_hand/vision_hand.egg-info/requires.txt\n'}
+[1.285283] (vision_hand) StdoutLine: {'line': b'writing top-level names to ../../build/vision_hand/vision_hand.egg-info/top_level.txt\n'}
+[1.286620] (vision_hand) StdoutLine: {'line': b"reading manifest file '../../build/vision_hand/vision_hand.egg-info/SOURCES.txt'\n"}
+[1.287157] (vision_hand) StdoutLine: {'line': b"writing manifest file '../../build/vision_hand/vision_hand.egg-info/SOURCES.txt'\n"}
+[1.287323] (vision_hand) StdoutLine: {'line': b'running build\n'}
+[1.287386] (vision_hand) StdoutLine: {'line': b'running build_py\n'}
+[1.287529] (vision_hand) StdoutLine: {'line': b'copying vision_hand/__init__.py -> /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand\n'}
+[1.287653] (vision_hand) StdoutLine: {'line': b'copying vision_hand/node.py -> /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand\n'}
+[1.288922] (vision_hand) StdoutLine: {'line': b'copying vision_hand/forest.py -> /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand\n'}
+[1.289042] (vision_hand) StdoutLine: {'line': b'copying vision_hand/classifier.py -> /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand\n'}
+[1.289086] (vision_hand) StdoutLine: {'line': b'running install\n'}
+[1.289124] (vision_hand) StdoutLine: {'line': b'running install_lib\n'}
+[1.289160] (vision_hand) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand/__init__.py -> /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand\n'}
+[1.289198] (vision_hand) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand/node.py -> /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand\n'}
+[1.289238] (vision_hand) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand/forest.py -> /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand\n'}
+[1.289276] (vision_hand) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand/classifier.py -> /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand\n'}
+[1.289461] (vision_hand) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand/__init__.py to __init__.cpython-310.pyc\n'}
+[1.289678] (vision_hand) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand/node.py to node.cpython-310.pyc\n'}
+[1.290556] (vision_hand) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand/forest.py to forest.cpython-310.pyc\n'}
+[1.291061] (vision_hand) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand/classifier.py to classifier.cpython-310.pyc\n'}
+[1.291752] (vision_hand) StdoutLine: {'line': b'running install_data\n'}
+[1.291987] (vision_hand) StdoutLine: {'line': b'copying config/hand.yaml -> /home/raisa/raisa-mobrob/install/vision_hand/share/vision_hand/config\n'}
+[1.292213] (vision_hand) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.294386] (vision_hand) StdoutLine: {'line': b"removing '/home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand-0.1.0-py3.10.egg-info' (and everything under it)\n"}
+[1.294597] (vision_hand) StdoutLine: {'line': b'Copying ../../build/vision_hand/vision_hand.egg-info to /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand-0.1.0-py3.10.egg-info\n'}
+[1.295199] (vision_hand) StdoutLine: {'line': b'running install_scripts\n'}
+[1.308903] (-) TimerEvent: {}
+[1.319234] (vision_hand) StdoutLine: {'line': b'Installing hand_node script to /home/raisa/raisa-mobrob/install/vision_hand/lib/vision_hand\n'}
+[1.319615] (vision_hand) StdoutLine: {'line': b"writing list of installed files to '/home/raisa/raisa-mobrob/build/vision_hand/install.log'\n"}
+[1.353822] (vision_hand) CommandEnded: {'returncode': 0}
+[1.367342] (vision_hand) JobEnded: {'identifier': 'vision_hand', 'rc': 0}
+[1.367808] (-) EventReactorShutdown: {}

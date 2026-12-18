@@ -1,0 +1,6 @@
+Invoking command in '/home/raisa/raisa-mobrob/build/reeman_bridge': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/raisa/raisa-mobrob/src/reeman_bridge -DCMAKE_INSTALL_PREFIX=/home/raisa/raisa-mobrob/install/reeman_bridge
+Invoked command in '/home/raisa/raisa-mobrob/build/reeman_bridge' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/raisa/raisa-mobrob/src/reeman_bridge -DCMAKE_INSTALL_PREFIX=/home/raisa/raisa-mobrob/install/reeman_bridge
+Invoking command in '/home/raisa/raisa-mobrob/build/reeman_bridge': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/reeman_bridge -- -j4 -l4
+Invoked command in '/home/raisa/raisa-mobrob/build/reeman_bridge' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/reeman_bridge -- -j4 -l4
+Invoking command in '/home/raisa/raisa-mobrob/build/reeman_bridge': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/reeman_bridge
+Invoked command in '/home/raisa/raisa-mobrob/build/reeman_bridge' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/reeman_bridge

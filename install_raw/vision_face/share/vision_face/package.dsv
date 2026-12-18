@@ -1,0 +1,8 @@
+source;share/vision_face/hook/cmake_prefix_path.ps1
+source;share/vision_face/hook/cmake_prefix_path.dsv
+source;share/vision_face/hook/cmake_prefix_path.sh
+source;share/vision_face/local_setup.bash
+source;share/vision_face/local_setup.dsv
+source;share/vision_face/local_setup.ps1
+source;share/vision_face/local_setup.sh
+source;share/vision_face/local_setup.zsh

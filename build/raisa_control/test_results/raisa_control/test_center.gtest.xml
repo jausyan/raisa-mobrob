@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="5" failures="0" disabled="0" errors="0" time="25.676" timestamp="2026-12-18T16:05:29" name="AllTests">
+  <testsuite name="CenterTest" tests="5" failures="0" disabled="0" errors="0" time="25.672" timestamp="2026-12-18T16:05:29">
+    <testcase name="EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself" status="run" result="completed" time="4.037" timestamp="2026-12-18T16:05:29" classname="raisa_control.CenterTest" />
+    <testcase name="DoneNeedsTheHorizontalOffsetAndTheDistanceNotTheStateString" status="run" result="completed" time="11.829" timestamp="2026-12-18T16:05:33" classname="raisa_control.CenterTest" />
+    <testcase name="TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff" status="run" result="completed" time="4.553" timestamp="2026-12-18T16:05:44" classname="raisa_control.CenterTest" />
+    <testcase name="LostFaceDoesNotCountAsEngaged" status="run" result="completed" time="4.242" timestamp="2026-12-18T16:05:49" classname="raisa_control.CenterTest" />
+    <testcase name="NoVisionFaceAtAllTimesOut" status="run" result="completed" time="1.011" timestamp="2026-12-18T16:05:53" classname="raisa_control.CenterTest" />
+  </testsuite>
+</testsuites>

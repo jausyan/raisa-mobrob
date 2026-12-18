@@ -1,0 +1,40 @@
+[0.000000] (-) TimerEvent: {}
+[0.000103] (-) JobUnselected: {'identifier': 'raisa_control'}
+[0.000129] (-) JobUnselected: {'identifier': 'raisa_social_nav'}
+[0.000147] (-) JobUnselected: {'identifier': 'raisa_vision'}
+[0.000162] (-) JobUnselected: {'identifier': 'reeman_bridge'}
+[0.000180] (vision_face) JobQueued: {'identifier': 'vision_face', 'dependencies': OrderedDict()}
+[0.000514] (vision_face) JobStarted: {'identifier': 'vision_face'}
+[0.099759] (-) TimerEvent: {}
+[0.199954] (-) TimerEvent: {}
+[0.300208] (-) TimerEvent: {}
+[0.400396] (-) TimerEvent: {}
+[0.500624] (-) TimerEvent: {}
+[0.506794] (vision_face) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/vision_face', 'build', '--build-base', '/home/raisa/raisa-mobrob/build/vision_face/build', 'install', '--record', '/home/raisa/raisa-mobrob/build/vision_face/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/raisa/raisa-mobrob/src/vision_face', 'env': {'USER': 'raisa', 'SSH_CLIENT': '192.168.200.159 56584 22', 'LC_TIME': 'id_ID.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/raisa', 'OLDPWD': '/home/raisa', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'id_ID.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'raisa', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '60', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'id_ID.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'id_ID.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'id_ID.UTF-8', 'LC_MEASUREMENT': 'id_ID.UTF-8', 'LC_IDENTIFICATION': 'id_ID.UTF-8', 'PWD': '/home/raisa/raisa-mobrob/build/vision_face', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.200.159 56584 192.168.200.52 22', 'PYTHONPATH': '/home/raisa/raisa-mobrob/build/vision_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'id_ID.UTF-8', 'LC_PAPER': 'id_ID.UTF-8', 'COLCON': '1'}, 'shell': False}
+[0.600711] (-) TimerEvent: {}
+[0.693191] (vision_face) StdoutLine: {'line': b'running egg_info\n'}
+[0.693837] (vision_face) StdoutLine: {'line': b'writing ../../build/vision_face/vision_face.egg-info/PKG-INFO\n'}
+[0.694021] (vision_face) StdoutLine: {'line': b'writing dependency_links to ../../build/vision_face/vision_face.egg-info/dependency_links.txt\n'}
+[0.694247] (vision_face) StdoutLine: {'line': b'writing entry points to ../../build/vision_face/vision_face.egg-info/entry_points.txt\n'}
+[0.694466] (vision_face) StdoutLine: {'line': b'writing requirements to ../../build/vision_face/vision_face.egg-info/requires.txt\n'}
+[0.695655] (vision_face) StdoutLine: {'line': b'writing top-level names to ../../build/vision_face/vision_face.egg-info/top_level.txt\n'}
+[0.695857] (vision_face) StdoutLine: {'line': b"reading manifest file '../../build/vision_face/vision_face.egg-info/SOURCES.txt'\n"}
+[0.696560] (vision_face) StdoutLine: {'line': b"writing manifest file '../../build/vision_face/vision_face.egg-info/SOURCES.txt'\n"}
+[0.696700] (vision_face) StdoutLine: {'line': b'running build\n'}
+[0.696756] (vision_face) StdoutLine: {'line': b'running build_py\n'}
+[0.696981] (vision_face) StdoutLine: {'line': b'copying vision_face/stream.py -> /home/raisa/raisa-mobrob/build/vision_face/build/lib/vision_face\n'}
+[0.697302] (vision_face) StdoutLine: {'line': b'running install\n'}
+[0.697653] (vision_face) StdoutLine: {'line': b'running install_lib\n'}
+[0.698397] (vision_face) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/vision_face/build/lib/vision_face/stream.py -> /home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face\n'}
+[0.699009] (vision_face) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face/stream.py to stream.cpython-310.pyc\n'}
+[0.700231] (vision_face) StdoutLine: {'line': b'running install_data\n'}
+[0.700428] (vision_face) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.700770] (-) TimerEvent: {}
+[0.701853] (vision_face) StdoutLine: {'line': b"removing '/home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face-0.1.0-py3.10.egg-info' (and everything under it)\n"}
+[0.702115] (vision_face) StdoutLine: {'line': b'Copying ../../build/vision_face/vision_face.egg-info to /home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages/vision_face-0.1.0-py3.10.egg-info\n'}
+[0.702886] (vision_face) StdoutLine: {'line': b'running install_scripts\n'}
+[0.718484] (vision_face) StdoutLine: {'line': b'Installing vision_face_node script to /home/raisa/raisa-mobrob/install/vision_face/lib/vision_face\n'}
+[0.718891] (vision_face) StdoutLine: {'line': b"writing list of installed files to '/home/raisa/raisa-mobrob/build/vision_face/install.log'\n"}
+[0.739252] (vision_face) CommandEnded: {'returncode': 0}
+[0.747481] (vision_face) JobEnded: {'identifier': 'vision_face', 'rc': 0}
+[0.747883] (-) EventReactorShutdown: {}

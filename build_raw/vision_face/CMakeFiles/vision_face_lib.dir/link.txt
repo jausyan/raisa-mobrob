@@ -1,0 +1,2 @@
+/usr/bin/ar qc libvision_face_lib.a CMakeFiles/vision_face_lib.dir/utils/face_tracker_.cpp.o CMakeFiles/vision_face_lib.dir/utils/face_pose_.cpp.o CMakeFiles/vision_face_lib.dir/utils/face_servo_.cpp.o CMakeFiles/vision_face_lib.dir/utils/fast_servo_.cpp.o CMakeFiles/vision_face_lib.dir/utils/pose_history_.cpp.o CMakeFiles/vision_face_lib.dir/utils/face_detector_.cpp.o CMakeFiles/vision_face_lib.dir/utils/vision_gate_.cpp.o
+/usr/bin/ranlib libvision_face_lib.a

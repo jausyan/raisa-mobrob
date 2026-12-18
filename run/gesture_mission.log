@@ -1,0 +1,330 @@
+[INFO] [1797417646.601555309] [raisa_controller]: gesture_mission ARMED: waiting for gestures on vision/gesture...
+[INFO] [1797417670.103077470] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=5.3 deg, lidar_range=0.77 m, step=0.00 m
+[INFO] [1797417670.103207139] [raisa_controller]: moveTo (1.82, -2.29) heading -0.54
+[INFO] [1797417670.103254630] [raisa_controller]: moveTo: already at (1.82, -2.29)
+[INFO] [1797417670.103269569] [raisa_controller]: approach: refining alignment with vision_face
+[INFO] [1797417670.103281152] [raisa_controller]: centeringFace: source=vision_face, hold 2.0 s, timeout 20 s
+[INFO] [1797417670.103546558] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797417674.401921367] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.50 m
+[ERROR] [1797417690.201902442] [raisa_controller]: centeringFace: no face engaged in 20 s
+[INFO] [1797417704.301762300] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797417707.701784275] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797417713.901868024] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=8.2 deg, lidar_range=2.11 m, step=1.21 m
+[INFO] [1797417713.902016901] [raisa_controller]: moveTo (2.88, -2.86) heading -0.49
+[ERROR] [1797417714.001904323] [raisa_controller]: moveTo: goal rejected: emergency stop is pressed
+[WARN] [1797417714.002114838] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797417724.201795882] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=4.5 deg, lidar_range=2.76 m, step=1.86 m
+[INFO] [1797417724.201895663] [raisa_controller]: moveTo (3.40, -3.27) heading -0.56
+[ERROR] [1797417724.801972139] [raisa_controller]: moveTo: goal rejected: cannot read base state (base unreachable)
+[WARN] [1797417724.802040040] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797417728.501794330] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-0.5 deg, lidar_range=2.59 m, step=1.69 m
+[INFO] [1797417728.501934015] [raisa_controller]: moveTo (3.17, -3.31) heading -0.65
+[ERROR] [1797417729.101868278] [raisa_controller]: moveTo: goal rejected: cannot read base state (base unreachable)
+[WARN] [1797417729.101955714] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797417729.701753265] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797417733.401929589] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-9.4 deg, lidar_range=0.91 m, step=0.00 m
+[INFO] [1797417733.402023618] [raisa_controller]: moveTo (1.82, -2.29) heading -0.80
+[INFO] [1797417733.402042971] [raisa_controller]: moveTo: already at (1.82, -2.29)
+[INFO] [1797417733.402054639] [raisa_controller]: approach: refining alignment with vision_face
+[INFO] [1797417733.402066511] [raisa_controller]: centeringFace: source=vision_face, hold 2.0 s, timeout 20 s
+[INFO] [1797417733.402332953] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797417735.401872822] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.48 m
+[ERROR] [1797417753.501771648] [raisa_controller]: centeringFace: no face engaged in 20 s
+[INFO] [1797417758.602011712] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-3.0 deg, lidar_range=1.21 m, step=0.31 m
+[INFO] [1797417758.602198468] [raisa_controller]: moveTo (1.96, -2.57) heading -1.09
+[ERROR] [1797417759.201911343] [raisa_controller]: moveTo: goal rejected: cannot read base state (base unreachable)
+[WARN] [1797417759.202037089] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797417772.301801141] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=30.5 deg, lidar_range=1.46 m, step=0.56 m
+[INFO] [1797417772.301895301] [raisa_controller]: moveTo (2.31, -2.57) heading -0.51
+[INFO] [1797417795.201859566] [raisa_controller]: moveTo: arrived (2.31, -2.57)
+[INFO] [1797417795.201952374] [raisa_controller]: approach: refining alignment with vision_face
+[INFO] [1797417795.201967469] [raisa_controller]: centeringFace: source=vision_face, hold 2.0 s, timeout 20 s
+[INFO] [1797417795.202168486] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797417796.101832553] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.50 m
+[ERROR] [1797417815.301765983] [raisa_controller]: centeringFace: no face engaged in 20 s
+[INFO] [1797417820.201834857] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=28.9 deg, lidar_range=1.91 m, step=1.01 m
+[INFO] [1797417820.201927641] [raisa_controller]: moveTo (2.91, -1.75) heading 0.89
+[INFO] [1797417834.901869631] [raisa_controller]: moveTo: arrived (2.91, -1.75)
+[INFO] [1797417834.901988141] [raisa_controller]: approach: refining alignment with vision_face
+[INFO] [1797417834.902004766] [raisa_controller]: centeringFace: source=vision_face, hold 2.0 s, timeout 20 s
+[INFO] [1797417834.902191311] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797417841.301877019] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.50 m
+[ERROR] [1797417855.001894680] [raisa_controller]: centeringFace: no face engaged in 20 s
+[INFO] [1797417865.001765181] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=21.8 deg, lidar_range=1.21 m, step=0.31 m
+[INFO] [1797417865.001863735] [raisa_controller]: moveTo (2.73, -1.51) heading 2.07
+[ERROR] [1797417865.601768506] [raisa_controller]: moveTo: goal rejected: cannot read base state (base unreachable)
+[WARN] [1797417865.601851267] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797417871.201761548] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797417885.101793215] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=5.6 deg, lidar_range=2.66 m, step=1.76 m
+[INFO] [1797417885.101885684] [raisa_controller]: moveTo (2.50, -0.07) heading 1.79
+[INFO] [1797417901.201897222] [raisa_controller]: moveTo: arrived (2.50, -0.07)
+[INFO] [1797417901.201994161] [raisa_controller]: approach: refining alignment with vision_face
+[INFO] [1797417901.202007724] [raisa_controller]: centeringFace: source=vision_face, hold 2.0 s, timeout 20 s
+[INFO] [1797417901.202252091] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797417901.501868838] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.51 m
+[INFO] [1797417901.501970354] [raisa_controller]: centeringFace: engaged at 0.45 m
+[INFO] [1797417903.501910397] [raisa_controller]: CENTERING SUCCES !!
+[INFO] [1797417934.901792454] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797417960.801867304] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797417963.901808923] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797417967.501814522] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797417971.201838390] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797417978.701823525] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797417985.301801395] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797418004.601901334] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797418007.701838447] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797418012.601824138] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797418015.602775494] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797418030.801873468] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797418068.701861500] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=26.5 deg, lidar_range=0.95 m, step=0.00 m
+[INFO] [1797418068.702010569] [raisa_controller]: moveTo (3.24, -0.88) heading -0.38
+[INFO] [1797418071.601937024] [raisa_controller]: moveTo: arrived (3.24, -0.88)
+[INFO] [1797418071.602049181] [raisa_controller]: approach: refining alignment with vision_face
+[INFO] [1797418071.602061063] [raisa_controller]: centeringFace: source=vision_face, hold 2.0 s, timeout 20 s
+[INFO] [1797418071.602221720] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797418071.602265632] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.50 m
+[INFO] [1797418074.201972226] [raisa_controller]: centeringFace: engaged at 0.43 m
+[INFO] [1797418087.101878407] [raisa_controller]: centeringFace: engaged at 0.44 m
+[INFO] [1797418088.901866693] [raisa_controller]: centeringFace: engaged at 0.41 m
+[ERROR] [1797418091.701850174] [raisa_controller]: centeringFace: no face engaged in 20 s
+[INFO] [1797418125.301792854] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797418190.601777932] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797418443.901789894] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=4.8 deg, lidar_range=2.17 m, step=1.27 m
+[INFO] [1797418443.901881138] [raisa_controller]: moveTo (-3.40, -0.46) heading 2.67
+[ERROR] [1797418444.201769455] [raisa_controller]: moveTo: goal rejected: emergency stop is pressed
+[WARN] [1797418444.201857914] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797418561.101781963] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=1.7 deg, lidar_range=1.72 m, step=0.82 m
+[INFO] [1797418561.101881362] [raisa_controller]: moveTo (-2.97, -0.63) heading 2.61
+[ERROR] [1797418561.201824644] [raisa_controller]: moveTo: goal rejected: emergency stop is pressed
+[WARN] [1797418561.201905919] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797418684.701777253] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-2.2 deg, lidar_range=1.23 m, step=0.33 m
+[INFO] [1797418684.701909081] [raisa_controller]: moveTo (-2.54, -0.85) heading 2.55
+[ERROR] [1797418684.801821049] [raisa_controller]: moveTo: goal rejected: emergency stop is pressed
+[WARN] [1797418684.801901493] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797419031.301767540] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797419088.601833631] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797419140.804739932] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797419145.601904144] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797419155.701853965] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797419339.801910048] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-28.6 deg, lidar_range=3.59 m, step=2.00 m
+[INFO] [1797419339.802017159] [raisa_controller]: moveTo (-3.15, 0.77) heading 2.03
+[ERROR] [1797419339.901750059] [raisa_controller]: moveTo: goal rejected: emergency stop is pressed
+[WARN] [1797419339.901815438] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797419501.701854554] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-25.0 deg, lidar_range=1.51 m, step=0.61 m
+[INFO] [1797419501.701966376] [raisa_controller]: moveTo (-2.56, -0.49) heading 2.10
+[ERROR] [1797419501.801876124] [raisa_controller]: moveTo: goal rejected: emergency stop is pressed
+[WARN] [1797419501.801953856] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797419505.101787310] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-27.3 deg, lidar_range=1.54 m, step=0.64 m
+[INFO] [1797419505.101864242] [raisa_controller]: moveTo (-2.55, -0.45) heading 2.06
+[ERROR] [1797419505.201957426] [raisa_controller]: moveTo: goal rejected: emergency stop is pressed
+[WARN] [1797419505.202032810] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797419506.701764924] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797419510.001830220] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-27.4 deg, lidar_range=1.54 m, step=0.64 m
+[INFO] [1797419510.001919055] [raisa_controller]: moveTo (-2.55, -0.44) heading 2.05
+[ERROR] [1797419510.101799032] [raisa_controller]: moveTo: goal rejected: emergency stop is pressed
+[WARN] [1797419510.101872786] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797419510.901819579] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797419814.501825584] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797420149.601862672] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-29.1 deg, lidar_range=1.06 m, step=0.00 m
+[INFO] [1797420149.601956197] [raisa_controller]: moveTo (-0.21, -0.62) heading 2.30
+[INFO] [1797420152.901856988] [raisa_controller]: moveTo: arrived (-0.21, -0.62)
+[INFO] [1797420152.901943699] [raisa_controller]: approach: refining alignment with vision_face
+[INFO] [1797420152.901956496] [raisa_controller]: centeringFace: source=vision_face, hold 2.0 s, timeout 20 s
+[INFO] [1797420152.902127453] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420152.902156127] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.50 m
+[INFO] [1797420153.301930166] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420159.101957263] [raisa_controller]: centeringFace: centred (-0.7 deg) and at distance (0.59 m, +4 cm from face_dist)
+[INFO] [1797420159.401890085] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420159.501870878] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420159.501936969] [raisa_controller]: centeringFace: centred (1.6 deg) and at distance (0.51 m, +1 cm from face_dist)
+[INFO] [1797420159.601818732] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420159.701957317] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420159.702089401] [raisa_controller]: centeringFace: centred (2.4 deg) and at distance (0.48 m, -2 cm from face_dist)
+[INFO] [1797420159.801888531] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420160.101971456] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420160.201840632] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420160.301965614] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420160.401926760] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420160.501842718] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420160.801850420] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420160.901858521] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420161.001859168] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420161.101875377] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420161.301860137] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420161.501954188] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420161.601858119] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420161.801866363] [raisa_controller]: CENTERING SUCCES !!
+[INFO] [1797420227.801800486] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-4.1 deg, lidar_range=1.79 m, step=0.89 m
+[INFO] [1797420227.801904868] [raisa_controller]: moveTo (2.50, -2.66) heading -0.76
+[ERROR] [1797420229.401797722] [raisa_controller]: moveTo: cancelled / blocked, 0.700000 m from the goal
+[WARN] [1797420229.401974564] [raisa_controller]: approach: moveTo did not complete
+[INFO] [1797420250.501875398] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797420278.801847405] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797420279.401798224] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-3.4 deg, lidar_range=2.44 m, step=1.54 m
+[INFO] [1797420279.401896739] [raisa_controller]: moveTo (-0.15, -0.57) heading 2.62
+[INFO] [1797420294.801911924] [raisa_controller]: moveTo: arrived (-0.15, -0.57)
+[INFO] [1797420294.802080281] [raisa_controller]: approach: refining alignment with vision_face
+[INFO] [1797420294.802098268] [raisa_controller]: centeringFace: source=vision_face, hold 2.0 s, timeout 20 s
+[INFO] [1797420294.802578429] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420295.301857219] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420295.901935845] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420295.902024467] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.50 m
+[INFO] [1797420296.201918962] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420298.801906110] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420299.101858816] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420300.802081558] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420300.901956188] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420301.101879804] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420301.301858226] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420310.201958354] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420310.802180830] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420310.901942965] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420311.001842043] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420311.104605895] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420311.304506657] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420311.703342363] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420311.801869732] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420312.601880628] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420313.102737945] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420313.201957116] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420313.401840339] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420313.801866743] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420313.901855726] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[ERROR] [1797420314.901923380] [raisa_controller]: centeringFace: no face engaged in 20 s
+[INFO] [1797420456.901799358] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797420535.401809808] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797420536.701995160] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=2.8 deg, lidar_range=2.00 m, step=1.10 m
+[INFO] [1797420536.702100607] [raisa_controller]: moveTo (0.04, -0.55) heading 2.99
+[INFO] [1797420557.301810400] [raisa_controller]: moveTo: arrived (0.04, -0.55)
+[INFO] [1797420557.301908134] [raisa_controller]: approach: refining alignment with vision_face
+[INFO] [1797420557.301920225] [raisa_controller]: centeringFace: source=vision_face, hold 2.0 s, timeout 20 s
+[INFO] [1797420557.302078115] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420557.901873876] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.50 m
+[INFO] [1797420558.701909666] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420558.901846993] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420559.001926966] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420559.101954610] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420559.201843901] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420559.301936105] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420560.001852593] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420560.101884351] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420560.401808443] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420560.501926401] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420560.601905661] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420560.701946690] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420561.401864124] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420561.501961113] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420561.601836956] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420562.601874016] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420563.801825915] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420563.901944475] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420564.001876646] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420564.301938427] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420564.401875504] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420564.501955123] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420564.601875697] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420564.701930679] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420564.801902779] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420564.901936553] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420565.001867463] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420565.301846811] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420565.401857405] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420565.601902074] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420566.001826291] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420566.102827378] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420566.202740553] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420566.304292697] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420566.501964718] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420566.602174053] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420566.712817092] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420566.905743789] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420567.001776824] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420567.101872257] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420567.301946620] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420567.401901131] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420567.601819780] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420567.701948847] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420568.201908242] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420568.401961385] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420568.601841873] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420568.801882295] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420569.201810923] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420569.401870535] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420569.701864797] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420569.901964154] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420570.801928543] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420570.901952492] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420571.001886487] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420571.501861133] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420571.601820094] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420571.901941051] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420572.001874343] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420572.301987556] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420572.401966307] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420572.701950978] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420572.801822294] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420572.901904012] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420573.001858700] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420573.101955643] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420573.201918475] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420573.301950956] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420573.501920170] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420573.601826134] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420573.701858663] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420573.901938095] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420574.001880695] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420574.501937564] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420574.701976012] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420574.901927446] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420575.001916446] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420575.301974906] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420575.601855567] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420575.801827415] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420576.001800310] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420576.101870331] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[ERROR] [1797420577.401868314] [raisa_controller]: centeringFace: no face engaged in 20 s
+[INFO] [1797420673.401794100] [raisa_controller]: TASK approach (gesture='open_palm'): bearing=-8.9 deg, lidar_range=1.12 m, step=0.00 m
+[INFO] [1797420673.401890476] [raisa_controller]: moveTo (0.89, 0.37) heading 2.45
+[INFO] [1797420673.401911059] [raisa_controller]: moveTo: already at (0.89, 0.37)
+[INFO] [1797420673.401923033] [raisa_controller]: approach: refining alignment with vision_face
+[INFO] [1797420673.401932853] [raisa_controller]: centeringFace: source=vision_face, hold 2.0 s, timeout 20 s
+[INFO] [1797420673.402097361] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420674.301976841] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420674.401785055] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420674.502114039] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420674.702792505] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420675.104813797] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420675.801828890] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420676.101998901] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420676.201786484] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420676.401887879] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.51 m
+[INFO] [1797420678.201937385] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420678.401859134] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420678.602351345] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420679.001832205] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420679.101866740] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420679.301861967] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420680.001859996] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420680.601853772] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420681.001830287] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420681.201857608] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420681.401832088] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420681.801842210] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420681.901826838] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420682.001823716] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420682.101855630] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420682.301847195] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420682.501913850] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420682.901837804] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420683.401859405] [raisa_controller]: centeringFace: engaged at 0.61 m
+[INFO] [1797420683.801978493] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420684.401827861] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420684.501871577] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420684.801936823] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420684.901821925] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797420685.001828854] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797420685.401887788] [raisa_controller]: CENTERING SUCCES !!
+[INFO] [1797420793.001901117] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797420875.801770262] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797420878.901844408] [raisa_controller]: TASK stop (gesture='fist')
+[INFO] [1797420957.412401455] [rclcpp]: signal_handler(signum=15)

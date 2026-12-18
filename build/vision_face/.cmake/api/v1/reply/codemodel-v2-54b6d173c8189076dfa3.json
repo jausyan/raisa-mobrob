@@ -1,0 +1,220 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-22281de74633e1317367.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14
+					]
+				},
+				{
+					"build" : "gtest",
+					"jsonFile" : "directory-gtest-Release-a2408fe1a73b92c5e636.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "/opt/ros/humble/src/gtest_vendor",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "vision_face",
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "gtest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "gtest::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest-Release-280d94c3530d7ea1db3f.json",
+					"name" : "gtest",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gtest_main::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest_main-Release-2536707fd19e617bf2a2.json",
+					"name" : "gtest_main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_face_detector::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_face_detector-Release-ce0503c68f2a127cd335.json",
+					"name" : "test_face_detector",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_face_pose::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_face_pose-Release-27afa81ab0e7fadccc49.json",
+					"name" : "test_face_pose",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_face_servo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_face_servo-Release-272885627ba58f2474d5.json",
+					"name" : "test_face_servo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_face_tracker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_face_tracker-Release-755b7c48688eee00265e.json",
+					"name" : "test_face_tracker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_fast_servo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_fast_servo-Release-42bdba20ad0404478082.json",
+					"name" : "test_fast_servo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_hand_trigger::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_hand_trigger-Release-aabbb774fa9d047a2b18.json",
+					"name" : "test_hand_trigger",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_pose_history::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_pose_history-Release-5a6dfa583bf7cce21fd6.json",
+					"name" : "test_pose_history",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_vision_gate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_vision_gate-Release-f4bc92b2b9557273231f.json",
+					"name" : "test_vision_gate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_vision_order::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_vision_order-Release-eb9eddc06609702973c1.json",
+					"name" : "test_vision_order",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-55c4f8e80a5831b20784.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vision_face::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vision_face-Release-89cc927b2fb840b76a40.json",
+					"name" : "vision_face",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vision_face_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vision_face_lib-Release-64eadc419260c2f6c196.json",
+					"name" : "vision_face_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vision_face_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vision_face_uninstall-Release-e475945a3ad0afc1d94d.json",
+					"name" : "vision_face_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/raisa/raisa-mobrob/build/vision_face",
+		"source" : "/home/raisa/raisa-mobrob/src/vision_face"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

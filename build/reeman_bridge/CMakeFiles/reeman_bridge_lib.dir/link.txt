@@ -1,0 +1,2 @@
+/usr/bin/ar qc libreeman_bridge_lib.a CMakeFiles/reeman_bridge_lib.dir/utils/math_.cpp.o CMakeFiles/reeman_bridge_lib.dir/utils/http_.cpp.o CMakeFiles/reeman_bridge_lib.dir/utils/codec_.cpp.o CMakeFiles/reeman_bridge_lib.dir/utils/reeman_.cpp.o CMakeFiles/reeman_bridge_lib.dir/utils/map_.cpp.o CMakeFiles/reeman_bridge_lib.dir/utils/markers_.cpp.o CMakeFiles/reeman_bridge_lib.dir/utils/social_.cpp.o CMakeFiles/reeman_bridge_lib.dir/utils/nav_monitor_.cpp.o CMakeFiles/reeman_bridge_lib.dir/utils/waypoint_queue_.cpp.o
+/usr/bin/ranlib libreeman_bridge_lib.a

@@ -1,0 +1,29 @@
+[ 26%] Built target vision_face_lib
+[ 34%] Built target gtest_main
+[ 42%] Built target gtest
+[ 50%] Built target test_face_servo
+[ 61%] Built target vision_face
+[ 69%] Built target test_face_tracker
+[ 76%] Built target test_face_pose
+[ 84%] Built target test_fast_servo
+[ 92%] Built target test_face_detector
+[100%] Built target test_pose_history
+-- Install configuration: "Release"
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/lib/vision_face/vision_face
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/config
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/config/vision_config.yaml
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/package_run_dependencies/vision_face
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/parent_prefix_path/vision_face
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/ament_prefix_path.sh
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/path.sh
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/path.dsv
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.bash
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.sh
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.zsh
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.dsv
+-- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.dsv
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/packages/vision_face
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/cmake/vision_faceConfig.cmake
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/cmake/vision_faceConfig-version.cmake
+-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.xml

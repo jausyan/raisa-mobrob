@@ -1,0 +1,43 @@
+[0.530s] Invoking command in '/home/raisa/raisa-mobrob/src/raisa_vision': PYTHONPATH=/home/raisa/raisa-mobrob/build/raisa_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/raisa_vision build --build-base /home/raisa/raisa-mobrob/build/raisa_vision/build install --record /home/raisa/raisa-mobrob/build/raisa_vision/install.log --single-version-externally-managed install_data
+[0.736s] running egg_info
+[0.737s] writing ../../build/raisa_vision/raisa_vision.egg-info/PKG-INFO
+[0.737s] writing dependency_links to ../../build/raisa_vision/raisa_vision.egg-info/dependency_links.txt
+[0.738s] writing entry points to ../../build/raisa_vision/raisa_vision.egg-info/entry_points.txt
+[0.738s] writing requirements to ../../build/raisa_vision/raisa_vision.egg-info/requires.txt
+[0.738s] writing top-level names to ../../build/raisa_vision/raisa_vision.egg-info/top_level.txt
+[0.739s] reading manifest file '../../build/raisa_vision/raisa_vision.egg-info/SOURCES.txt'
+[0.740s] writing manifest file '../../build/raisa_vision/raisa_vision.egg-info/SOURCES.txt'
+[0.740s] running build
+[0.740s] running build_py
+[0.740s] copying raisa_vision/calibrate_camera.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+[0.740s] copying raisa_vision/__init__.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+[0.740s] copying raisa_vision/gst_streamer.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+[0.740s] copying raisa_vision/face_pose_node.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+[0.741s] copying raisa_vision/tracker.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+[0.741s] copying raisa_vision/pnp.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+[0.741s] running install
+[0.741s] running install_lib
+[0.742s] copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/calibrate_camera.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+[0.742s] copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/__init__.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+[0.742s] copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/gst_streamer.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+[0.742s] copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/face_pose_node.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+[0.742s] copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/tracker.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+[0.742s] copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/pnp.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+[0.742s] byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/calibrate_camera.py to calibrate_camera.cpython-310.pyc
+[0.744s] byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/__init__.py to __init__.cpython-310.pyc
+[0.744s] byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/gst_streamer.py to gst_streamer.cpython-310.pyc
+[0.745s] byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/face_pose_node.py to face_pose_node.cpython-310.pyc
+[0.747s] byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/tracker.py to tracker.cpython-310.pyc
+[0.748s] byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/pnp.py to pnp.cpython-310.pyc
+[0.749s] running install_data
+[0.749s] copying resource/raisa_vision -> /home/raisa/raisa-mobrob/install/raisa_vision/share/ament_index/resource_index/packages
+[0.749s] copying package.xml -> /home/raisa/raisa-mobrob/install/raisa_vision/share/raisa_vision
+[0.749s] copying launch/face_pose.launch.py -> /home/raisa/raisa-mobrob/install/raisa_vision/share/raisa_vision/launch
+[0.749s] running install_egg_info
+[0.751s] removing '/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision-0.1.0-py3.10.egg-info' (and everything under it)
+[0.751s] Copying ../../build/raisa_vision/raisa_vision.egg-info to /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision-0.1.0-py3.10.egg-info
+[0.751s] running install_scripts
+[0.770s] Installing calibrate_camera script to /home/raisa/raisa-mobrob/install/raisa_vision/lib/raisa_vision
+[0.770s] Installing face_pose_node script to /home/raisa/raisa-mobrob/install/raisa_vision/lib/raisa_vision
+[0.770s] writing list of installed files to '/home/raisa/raisa-mobrob/build/raisa_vision/install.log'
+[0.795s] Invoked command in '/home/raisa/raisa-mobrob/src/raisa_vision' returned '0': PYTHONPATH=/home/raisa/raisa-mobrob/build/raisa_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/raisa_vision build --build-base /home/raisa/raisa-mobrob/build/raisa_vision/build install --record /home/raisa/raisa-mobrob/build/raisa_vision/install.log --single-version-externally-managed install_data

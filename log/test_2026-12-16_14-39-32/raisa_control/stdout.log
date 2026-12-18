@@ -1,0 +1,159 @@
+UpdateCTestConfiguration  from :/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini
+Parse Config file:/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini
+   Site: raisa-humanoid
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20261216-0739 - Experimental
+UpdateCTestConfiguration  from :/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini
+Parse Config file:/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini
+Test project /home/raisa/raisa-mobrob/build/raisa_control
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: test_vision
+
+1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_vision.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_vision" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml"
+1: Test timeout computed to be: 60
+1: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+1:  - /home/raisa/raisa-mobrob/build/raisa_control/test_vision --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml
+1: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+1: [==========] Running 8 tests from 2 test suites.
+1: [----------] Global test environment set-up.
+1: [----------] 5 tests from vision
+1: [ RUN      ] vision.parsesCentreAndTopLeftBoxes
+1: [       OK ] vision.parsesCentreAndTopLeftBoxes (1 ms)
+1: [ RUN      ] vision.rejectsGarbageAndEmptyBoxes
+1: [       OK ] vision.rejectsGarbageAndEmptyBoxes (0 ms)
+1: [ RUN      ] vision.bearingSignAndScale
+1: [       OK ] vision.bearingSignAndScale (0 ms)
+1: [ RUN      ] vision.rangeFromFaceSize
+1: [       OK ] vision.rangeFromFaceSize (0 ms)
+1: [ RUN      ] vision.picksLockedThenMostCentral
+1: [       OK ] vision.picksLockedThenMostCentral (0 ms)
+1: [----------] 5 tests from vision (1 ms total)
+1: 
+1: [----------] 3 tests from VisionFace
+1: [ RUN      ] VisionFace.BearingSignMatchesYaw
+1: [       OK ] VisionFace.BearingSignMatchesYaw (0 ms)
+1: [ RUN      ] VisionFace.DrivesOnlyInAutonomousStates
+1: [       OK ] VisionFace.DrivesOnlyInAutonomousStates (0 ms)
+1: [ RUN      ] VisionFace.OnTargetNeedsStateAndFreshFace
+1: [       OK ] VisionFace.OnTargetNeedsStateAndFreshFace (0 ms)
+1: [----------] 3 tests from VisionFace (0 ms total)
+1: 
+1: [----------] Global test environment tear-down
+1: [==========] 8 tests from 2 test suites ran. (1 ms total)
+1: [  PASSED  ] 8 tests.
+1: -- run_test.py: return code 0
+1: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml'
+1: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml'
+1/4 Test #1: test_vision ......................   Passed    0.10 sec
+test 2
+    Start 2: test_fusion
+
+2: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_fusion.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_fusion" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml"
+2: Test timeout computed to be: 60
+2: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+2:  - /home/raisa/raisa-mobrob/build/raisa_control/test_fusion --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml
+2: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+2: [==========] Running 3 tests from 1 test suite.
+2: [----------] Global test environment set-up.
+2: [----------] 3 tests from fusion
+2: [ RUN      ] fusion.rangeAtBearingFindsNearestInWindow
+2: [       OK ] fusion.rangeAtBearingFindsNearestInWindow (0 ms)
+2: [ RUN      ] fusion.freeAheadConeAndBody
+2: [       OK ] fusion.freeAheadConeAndBody (0 ms)
+2: [ RUN      ] fusion.fuseRangeRejectsDisagreeingLidar
+2: [       OK ] fusion.fuseRangeRejectsDisagreeingLidar (0 ms)
+2: [----------] 3 tests from fusion (0 ms total)
+2: 
+2: [----------] Global test environment tear-down
+2: [==========] 3 tests from 1 test suite ran. (1 ms total)
+2: [  PASSED  ] 3 tests.
+2: -- run_test.py: return code 0
+2: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml'
+2: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml'
+2/4 Test #2: test_fusion ......................   Passed    0.09 sec
+test 3
+    Start 3: test_servo
+
+3: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_servo.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_servo" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml"
+3: Test timeout computed to be: 60
+3: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+3:  - /home/raisa/raisa-mobrob/build/raisa_control/test_servo --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml
+3: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+3: [==========] Running 6 tests from 1 test suite.
+3: [----------] Global test environment set-up.
+3: [----------] 6 tests from servo
+3: [ RUN      ] servo.convergesToOneMetreAndHolds
+3: [       OK ] servo.convergesToOneMetreAndHolds (1 ms)
+3: [ RUN      ] servo.turnsBeforeDriving
+3: [       OK ] servo.turnsBeforeDriving (0 ms)
+3: [ RUN      ] servo.neverDrivesIntoSomethingClose
+3: [       OK ] servo.neverDrivesIntoSomethingClose (0 ms)
+3: [ RUN      ] servo.tooCloseDoesNotReverse
+3: [       OK ] servo.tooCloseDoesNotReverse (0 ms)
+3: [ RUN      ] servo.shortLossKeepsTurningLongLossStops
+3: [       OK ] servo.shortLossKeepsTurningLongLossStops (0 ms)
+3: [ RUN      ] servo.noRangeNoApproach
+3: [       OK ] servo.noRangeNoApproach (0 ms)
+3: [----------] 6 tests from servo (1 ms total)
+3: 
+3: [----------] Global test environment tear-down
+3: [==========] 6 tests from 1 test suite ran. (1 ms total)
+3: [  PASSED  ] 6 tests.
+3: -- run_test.py: return code 0
+3: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml'
+3: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml'
+3/4 Test #3: test_servo .......................   Passed    0.09 sec
+test 4
+    Start 4: test_center
+
+4: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_center.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_center" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml"
+4: Test timeout computed to be: 60
+4: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+4:  - /home/raisa/raisa-mobrob/build/raisa_control/test_center --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml
+4: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+4: [==========] Running 4 tests from 1 test suite.
+4: [----------] Global test environment set-up.
+4: [----------] 4 tests from CenterTest
+4: [ RUN      ] CenterTest.EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself
+4: [INFO] [1797406776.519665519] [raisa_controller]: centeringFace: source=vision_face, hold 0.5 s, timeout 5 s
+4: [INFO] [1797406776.520108369] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+4: [INFO] [1797406776.570655326] [raisa_controller]: centeringFace: engaged at 0.52 m (vision_face ON_TARGET)
+4: [       OK ] CenterTest.EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself (4129 ms)
+4: [ RUN      ] CenterTest.TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff
+4: [INFO] [1797406780.667411153] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 2 s
+4: [INFO] [1797406780.667740023] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+4: [ERROR] [1797406782.186104036] [raisa_controller]: centeringFace: no face engaged in 2 s
+4: [       OK ] CenterTest.TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff (4610 ms)
+4: [ RUN      ] CenterTest.LostFaceDoesNotCountAsEngaged
+4: [INFO] [1797406785.254578979] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+4: [INFO] [1797406785.254871746] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+4: [ERROR] [1797406786.462608112] [raisa_controller]: centeringFace: no face engaged in 1 s
+4: [       OK ] CenterTest.LostFaceDoesNotCountAsEngaged (4238 ms)
+4: [ RUN      ] CenterTest.NoVisionFaceAtAllTimesOut
+4: [INFO] [1797406786.490157875] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+4: [INFO] [1797406786.490444188] [raisa_controller]: centeringFace: no vision_face/state (is vision_face running?)
+4: [ERROR] [1797406787.490411771] [raisa_controller]: centeringFace: no face engaged in 1 s
+4: [       OK ] CenterTest.NoVisionFaceAtAllTimesOut (1010 ms)
+4: [----------] 4 tests from CenterTest (13997 ms total)
+4: 
+4: [----------] Global test environment tear-down
+4: [==========] 4 tests from 1 test suite ran. (14002 ms total)
+4: [  PASSED  ] 4 tests.
+4: -- run_test.py: return code 0
+4: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml'
+4: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml'
+4/4 Test #4: test_center ......................   Passed   14.18 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Label Time Summary:
+gtest    =  14.45 sec*proc (4 tests)
+
+Total Test time (real) =  14.46 sec

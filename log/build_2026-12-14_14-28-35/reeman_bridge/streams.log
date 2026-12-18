@@ -1,0 +1,101 @@
+[0.010s] Invoking command in '/home/raisa/raisa-mobrob/build/reeman_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/reeman_bridge -- -j4 -l4
+[0.032s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.150s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.187s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.190s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.200s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.214s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.229s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.290s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.298s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.431s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.535s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.554s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.579s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.603s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[0.615s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.748s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.839s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[0.842s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.921s] -- Configuring done
+[0.963s] -- Generating done
+[0.985s] -- Build files have been written to: /home/raisa/raisa-mobrob/build/reeman_bridge
+[1.017s] [  6%] Building CXX object CMakeFiles/reeman_bridge_lib.dir/utils/math_.cpp.o
+[1.017s] [  6%] Building CXX object CMakeFiles/reeman_bridge_lib.dir/utils/http_.cpp.o
+[1.017s] [  9%] Building CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[1.021s] [ 12%] Building CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[2.139s] [ 15%] Building CXX object CMakeFiles/reeman_bridge_lib.dir/utils/codec_.cpp.o
+[2.610s] [ 18%] Building CXX object CMakeFiles/reeman_bridge_lib.dir/utils/reeman_.cpp.o
+[2.946s] [ 21%] Linking CXX static library libgtest_main.a
+[3.009s] [ 21%] Built target gtest_main
+[3.024s] [ 25%] Building CXX object CMakeFiles/reeman_bridge_lib.dir/utils/map_.cpp.o
+[5.067s] [ 28%] Building CXX object CMakeFiles/reeman_bridge_lib.dir/utils/markers_.cpp.o
+[5.867s] [ 31%] Building CXX object CMakeFiles/reeman_bridge_lib.dir/utils/social_.cpp.o
+[6.721s] [ 34%] Linking CXX static library libgtest.a
+[6.792s] [ 34%] Built target gtest
+[6.807s] [ 37%] Building CXX object CMakeFiles/reeman_bridge_lib.dir/utils/nav_monitor_.cpp.o
+[7.009s] [ 40%] Building CXX object CMakeFiles/reeman_bridge_lib.dir/utils/waypoint_queue_.cpp.o
+[7.782s] [ 43%] Linking CXX static library libreeman_bridge_lib.a
+[7.836s] [ 43%] Built target reeman_bridge_lib
+[7.859s] [ 46%] Building CXX object CMakeFiles/reeman_bridge_node.dir/src/bridge/reeman_bridge_node.cpp.o
+[7.862s] [ 50%] Building CXX object CMakeFiles/social_supervisor_node.dir/src/mission/social_supervisor_node.cpp.o
+[7.862s] [ 53%] Building CXX object CMakeFiles/rviz_waypoints_node.dir/src/mission/rviz_waypoints_node.cpp.o
+[7.862s] [ 56%] Building CXX object CMakeFiles/waypoint_runner_node.dir/src/mission/waypoint_runner_node.cpp.o
+[26.687s] [ 59%] Linking CXX executable waypoint_runner_node
+[28.585s] [ 59%] Built target waypoint_runner_node
+[37.195s] [ 62%] Linking CXX executable social_supervisor_node
+[38.770s] [ 62%] Built target social_supervisor_node
+[40.488s] [ 65%] Linking CXX executable rviz_waypoints_node
+[42.019s] [ 65%] Built target rviz_waypoints_node
+[46.534s] [ 68%] Linking CXX executable reeman_bridge_node
+[48.423s] [ 68%] Built target reeman_bridge_node
+[48.439s] [ 71%] Building CXX object CMakeFiles/test_social.dir/test/test_social.cpp.o
+[49.543s] [ 75%] Linking CXX executable test_social
+[49.789s] [ 75%] Built target test_social
+[49.805s] [ 78%] Building CXX object CMakeFiles/test_nav_monitor.dir/test/test_nav_monitor.cpp.o
+[50.736s] [ 81%] Linking CXX executable test_nav_monitor
+[50.952s] [ 81%] Built target test_nav_monitor
+[50.976s] [ 84%] Building CXX object CMakeFiles/test_waypoint_queue.dir/test/test_waypoint_queue.cpp.o
+[51.943s] [ 87%] Linking CXX executable test_waypoint_queue
+[52.168s] [ 87%] Built target test_waypoint_queue
+[52.194s] [ 90%] Building CXX object CMakeFiles/test_map.dir/test/test_map.cpp.o
+[53.990s] [ 93%] Linking CXX executable test_map
+[54.257s] [ 93%] Built target test_map
+[54.291s] [ 96%] Building CXX object CMakeFiles/test_codec.dir/test/test_codec.cpp.o
+[55.457s] [100%] Linking CXX executable test_codec
+[55.666s] [100%] Built target test_codec
+[55.675s] Invoked command in '/home/raisa/raisa-mobrob/build/reeman_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/reeman_bridge -- -j4 -l4
+[55.683s] Invoking command in '/home/raisa/raisa-mobrob/build/reeman_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/reeman_bridge
+[55.688s] -- Install configuration: ""
+[55.689s] -- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/reeman_bridge_node
+[55.697s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/reeman_bridge_node" to ""
+[55.697s] -- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/rviz_waypoints_node
+[55.704s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/rviz_waypoints_node" to ""
+[55.704s] -- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/waypoint_runner_node
+[55.706s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/waypoint_runner_node" to ""
+[55.707s] -- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/social_supervisor_node
+[55.712s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/social_supervisor_node" to ""
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/mock_reeman.py
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/launch
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/launch/bringup.launch.py
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/launch/waypoints.launch.py
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/config
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/config/params.yaml
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/rviz
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/rviz/reeman.rviz
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/ament_index/resource_index/package_run_dependencies/reeman_bridge
+[55.712s] -- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/share/ament_index/resource_index/parent_prefix_path/reeman_bridge
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/environment/ament_prefix_path.sh
+[55.712s] -- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/environment/ament_prefix_path.dsv
+[55.712s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/environment/path.sh
+[55.712s] -- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/environment/path.dsv
+[55.713s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/local_setup.bash
+[55.713s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/local_setup.sh
+[55.713s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/local_setup.zsh
+[55.713s] -- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/local_setup.dsv
+[55.713s] -- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.dsv
+[55.713s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/ament_index/resource_index/packages/reeman_bridge
+[55.713s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/cmake/reeman_bridgeConfig.cmake
+[55.713s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/cmake/reeman_bridgeConfig-version.cmake
+[55.713s] -- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.xml
+[55.714s] Invoked command in '/home/raisa/raisa-mobrob/build/reeman_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/reeman_bridge

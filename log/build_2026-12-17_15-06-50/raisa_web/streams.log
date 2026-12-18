@@ -1,0 +1,25 @@
+[0.819s] Invoking command in '/home/raisa/raisa-mobrob/src/raisa_web': PYTHONPATH=/home/raisa/raisa-mobrob/build/raisa_web/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/raisa_web build --build-base /home/raisa/raisa-mobrob/build/raisa_web/build install --record /home/raisa/raisa-mobrob/build/raisa_web/install.log --single-version-externally-managed install_data
+[1.059s] running egg_info
+[1.062s] writing ../../build/raisa_web/raisa_web.egg-info/PKG-INFO
+[1.062s] writing dependency_links to ../../build/raisa_web/raisa_web.egg-info/dependency_links.txt
+[1.062s] writing entry points to ../../build/raisa_web/raisa_web.egg-info/entry_points.txt
+[1.062s] writing requirements to ../../build/raisa_web/raisa_web.egg-info/requires.txt
+[1.062s] writing top-level names to ../../build/raisa_web/raisa_web.egg-info/top_level.txt
+[1.064s] reading manifest file '../../build/raisa_web/raisa_web.egg-info/SOURCES.txt'
+[1.065s] writing manifest file '../../build/raisa_web/raisa_web.egg-info/SOURCES.txt'
+[1.065s] running build
+[1.065s] running build_py
+[1.065s] copying raisa_web/node.py -> /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web
+[1.067s] running install
+[1.067s] running install_lib
+[1.067s] copying /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web/node.py -> /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web
+[1.067s] byte-compiling /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web/node.py to node.cpython-310.pyc
+[1.070s] running install_data
+[1.070s] copying raisa_web/web/admin.html -> /home/raisa/raisa-mobrob/install/raisa_web/share/raisa_web/web
+[1.072s] running install_egg_info
+[1.072s] removing '/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web-0.1.0-py3.10.egg-info' (and everything under it)
+[1.073s] Copying ../../build/raisa_web/raisa_web.egg-info to /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web-0.1.0-py3.10.egg-info
+[1.073s] running install_scripts
+[1.094s] Installing raisa_web script to /home/raisa/raisa-mobrob/install/raisa_web/lib/raisa_web
+[1.094s] writing list of installed files to '/home/raisa/raisa-mobrob/build/raisa_web/install.log'
+[1.157s] Invoked command in '/home/raisa/raisa-mobrob/src/raisa_web' returned '0': PYTHONPATH=/home/raisa/raisa-mobrob/build/raisa_web/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/raisa_web build --build-base /home/raisa/raisa-mobrob/build/raisa_web/build install --record /home/raisa/raisa-mobrob/build/raisa_web/install.log --single-version-externally-managed install_data

@@ -1,0 +1,32 @@
+reeman_bridge:
+  ros__parameters:
+    map_frame: map
+    base_frame: base_link
+    laser_frame: map      # units = metres VERIFIED; alignment of laser vs map NOT confirmed (see README)
+    pose_scale: 1.0       # VERIFIED: pose/laser/waypoints/map are all in metres
+    publish_tf: true
+    max_vx: 0.4           # clamp for /cmd_vel pass-through (teleop while mapping)
+    max_vth: 0.6
+    nav_max_speed: 0.4    # sent via /cmd/max_speed before every goal (0.3..1.0)
+    require_estop_released: true
+    check_goal_on_map: true
+    goal_clearance: 0.25
+    # firmware paths as used by the running ~/riman and /opt/raisa code (PDF says /robot/...)
+    nav_status_path: /reeman/nav_status
+    mode_path: /reeman/get_mode
+    waypoints_path: /reeman/position
+social_supervisor:
+  ros__parameters:
+    d_stop: 1.0
+    d_slow: 2.5
+    d_resume: 1.5
+    resume_delay: 1.5
+    v_max: 0.7            # /etc/raisa/robot.yaml nav_max_speed
+    v_min: 0.3
+    fov_deg: 70.0
+rviz_waypoints:
+  ros__parameters:
+    arrive_dist: 0.6
+    dwell_s: 2.0
+    goal_timeout_s: 300.0
+    loop: false

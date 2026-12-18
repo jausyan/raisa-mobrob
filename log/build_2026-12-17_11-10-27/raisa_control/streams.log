@@ -1,0 +1,71 @@
+[0.007s] Invoking command in '/home/raisa/raisa-mobrob/build/raisa_control': CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/vision_hand:/home/raisa/raisa-mobrob/install/raisa_web:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/raisa_control
+[0.074s] [  5%] Built target gtest_main
+[0.097s] [  8%] Building CXX object CMakeFiles/raisa_control_lib.dir/src/testing/raisa_controller.cpp.o
+[0.126s] [ 14%] Built target gtest
+[0.138s] [ 17%] Building CXX object CMakeFiles/raisa_control_lib.dir/utils/control_.cpp.o
+[3.137s] [ 20%] Building CXX object CMakeFiles/raisa_control_lib.dir/utils/mission_.cpp.o
+[5.389s] [ 22%] Building CXX object CMakeFiles/raisa_control_lib.dir/utils/missions_.cpp.o
+[21.071s] [ 25%] Linking CXX static library libraisa_control_lib.a
+[21.548s] [ 37%] Built target raisa_control_lib
+[21.567s] [ 42%] Building CXX object CMakeFiles/control.dir/src/mission/control.cpp.o
+[21.567s] [ 42%] Building CXX object CMakeFiles/testing.dir/src/mission/testing.cpp.o
+[24.718s] [ 45%] Linking CXX executable control
+[24.742s] [ 48%] Linking CXX executable testing
+[27.310s] [ 48%] Built target control
+[27.338s] [ 51%] Building CXX object CMakeFiles/mission_server.dir/src/mission/mission_server.cpp.o
+[27.415s] [ 51%] Built target testing
+[27.436s] [ 54%] Building CXX object CMakeFiles/gesture_mission.dir/src/mission/gesture_mission.cpp.o
+[30.331s] [ 57%] Linking CXX executable mission_server
+[30.508s] [ 60%] Linking CXX executable gesture_mission
+[32.917s] [ 60%] Built target mission_server
+[32.939s] [ 62%] Linking CXX executable test_vision
+[32.986s] [ 62%] Built target gesture_mission
+[33.003s] [ 65%] Linking CXX executable test_fusion
+[33.243s] [ 68%] Built target test_vision
+[33.261s] [ 71%] Linking CXX executable test_servo
+[33.264s] [ 74%] Built target test_fusion
+[33.285s] [ 77%] Building CXX object CMakeFiles/test_center.dir/test/test_center.cpp.o
+[33.510s] [ 80%] Built target test_servo
+[33.531s] [ 82%] Linking CXX executable test_gesture
+[33.808s] [ 85%] Built target test_gesture
+[33.826s] [ 88%] Building CXX object CMakeFiles/test_mission.dir/test/test_mission.cpp.o
+[37.180s] [ 91%] Linking CXX executable test_mission
+[37.508s] [ 91%] Built target test_mission
+[37.532s] [ 94%] Building CXX object CMakeFiles/test_missions.dir/test/test_missions.cpp.o
+[47.922s] [ 97%] Linking CXX executable test_center
+[50.474s] [ 97%] Built target test_center
+[56.151s] [100%] Linking CXX executable test_missions
+[58.556s] [100%] Built target test_missions
+[58.564s] Invoked command in '/home/raisa/raisa-mobrob/build/raisa_control' returned '0': CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/vision_hand:/home/raisa/raisa-mobrob/install/raisa_web:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/raisa_control
+[58.571s] Invoking command in '/home/raisa/raisa-mobrob/build/raisa_control': CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/vision_hand:/home/raisa/raisa-mobrob/install/raisa_web:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/raisa_control
+[58.577s] -- Install configuration: ""
+[58.578s] -- Installing: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/control
+[58.591s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/control" to ""
+[58.591s] -- Installing: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/testing
+[58.604s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/testing" to ""
+[58.604s] -- Installing: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/mission_server
+[58.620s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/mission_server" to ""
+[58.620s] -- Installing: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/gesture_mission
+[58.629s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/gesture_mission" to ""
+[58.629s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch/control.launch.py
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch/gesture.launch.py
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config/config.yaml
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config/gesture.yaml
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/package_run_dependencies/raisa_control
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/parent_prefix_path/raisa_control
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/ament_prefix_path.sh
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/ament_prefix_path.dsv
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/path.sh
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/path.dsv
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.bash
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.sh
+[58.630s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.zsh
+[58.631s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.dsv
+[58.631s] -- Installing: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/package.dsv
+[58.631s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/packages/raisa_control
+[58.631s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/cmake/raisa_controlConfig.cmake
+[58.631s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/cmake/raisa_controlConfig-version.cmake
+[58.631s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/package.xml
+[58.633s] Invoked command in '/home/raisa/raisa-mobrob/build/raisa_control' returned '0': CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/vision_hand:/home/raisa/raisa-mobrob/install/raisa_web:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/raisa_control

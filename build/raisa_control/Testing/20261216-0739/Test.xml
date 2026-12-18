@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20261216-0739-Experimental"
+	Name="raisa-humanoid"
+	Generator="ctest-3.22.1"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="11.4.0"
+	OSName="Linux"
+	Hostname="raisa-humanoid"
+	OSRelease="6.8.0-138-generic"
+	OSVersion="#138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC "
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="140"
+	ProcessorCacheSize="6144"
+	NumberOfLogicalCPU="4"
+	NumberOfPhysicalCPU="2"
+	TotalVirtualMemory="2047"
+	TotalPhysicalMemory="15610"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="3800.04"
+	>
+	<Testing>
+		<StartDateTime>Dec 16 14:39 WIB</StartDateTime>
+		<StartTestTime>1797406773</StartTestTime>
+		<TestList>
+			<Test>./test_vision</Test>
+			<Test>./test_fusion</Test>
+			<Test>./test_servo</Test>
+			<Test>./test_center</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>test_vision</Name>
+			<Path>.</Path>
+			<FullName>./test_vision</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_vision.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_vision" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.101478</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_vision.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_vision" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+ - /home/raisa/raisa-mobrob/build/raisa_control/test_vision --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 8 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 5 tests from vision
+[ RUN      ] vision.parsesCentreAndTopLeftBoxes
+[       OK ] vision.parsesCentreAndTopLeftBoxes (1 ms)
+[ RUN      ] vision.rejectsGarbageAndEmptyBoxes
+[       OK ] vision.rejectsGarbageAndEmptyBoxes (0 ms)
+[ RUN      ] vision.bearingSignAndScale
+[       OK ] vision.bearingSignAndScale (0 ms)
+[ RUN      ] vision.rangeFromFaceSize
+[       OK ] vision.rangeFromFaceSize (0 ms)
+[ RUN      ] vision.picksLockedThenMostCentral
+[       OK ] vision.picksLockedThenMostCentral (0 ms)
+[----------] 5 tests from vision (1 ms total)
+
+[----------] 3 tests from VisionFace
+[ RUN      ] VisionFace.BearingSignMatchesYaw
+[       OK ] VisionFace.BearingSignMatchesYaw (0 ms)
+[ RUN      ] VisionFace.DrivesOnlyInAutonomousStates
+[       OK ] VisionFace.DrivesOnlyInAutonomousStates (0 ms)
+[ RUN      ] VisionFace.OnTargetNeedsStateAndFreshFace
+[       OK ] VisionFace.OnTargetNeedsStateAndFreshFace (0 ms)
+[----------] 3 tests from VisionFace (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 2 test suites ran. (1 ms total)
+[  PASSED  ] 8 tests.
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml'
+-- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>gtest</Label>
+			</Labels>
+		</Test>
+		<Test Status="passed">
+			<Name>test_fusion</Name>
+			<Path>.</Path>
+			<FullName>./test_fusion</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_fusion.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_fusion" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.0895192</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_fusion.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_fusion" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+ - /home/raisa/raisa-mobrob/build/raisa_control/test_fusion --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from fusion
+[ RUN      ] fusion.rangeAtBearingFindsNearestInWindow
+[       OK ] fusion.rangeAtBearingFindsNearestInWindow (0 ms)
+[ RUN      ] fusion.freeAheadConeAndBody
+[       OK ] fusion.freeAheadConeAndBody (0 ms)
+[ RUN      ] fusion.fuseRangeRejectsDisagreeingLidar
+[       OK ] fusion.fuseRangeRejectsDisagreeingLidar (0 ms)
+[----------] 3 tests from fusion (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 3 tests.
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml'
+-- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>gtest</Label>
+			</Labels>
+		</Test>
+		<Test Status="passed">
+			<Name>test_servo</Name>
+			<Path>.</Path>
+			<FullName>./test_servo</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_servo.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_servo" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.0872515</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_servo.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_servo" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+ - /home/raisa/raisa-mobrob/build/raisa_control/test_servo --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from servo
+[ RUN      ] servo.convergesToOneMetreAndHolds
+[       OK ] servo.convergesToOneMetreAndHolds (1 ms)
+[ RUN      ] servo.turnsBeforeDriving
+[       OK ] servo.turnsBeforeDriving (0 ms)
+[ RUN      ] servo.neverDrivesIntoSomethingClose
+[       OK ] servo.neverDrivesIntoSomethingClose (0 ms)
+[ RUN      ] servo.tooCloseDoesNotReverse
+[       OK ] servo.tooCloseDoesNotReverse (0 ms)
+[ RUN      ] servo.shortLossKeepsTurningLongLossStops
+[       OK ] servo.shortLossKeepsTurningLongLossStops (0 ms)
+[ RUN      ] servo.noRangeNoApproach
+[       OK ] servo.noRangeNoApproach (0 ms)
+[----------] 6 tests from servo (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 6 tests.
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml'
+-- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>gtest</Label>
+			</Labels>
+		</Test>
+		<Test Status="passed">
+			<Name>test_center</Name>
+			<Path>.</Path>
+			<FullName>./test_center</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_center.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_center" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>14.176</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_center.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_center" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+ - /home/raisa/raisa-mobrob/build/raisa_control/test_center --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from CenterTest
+[ RUN      ] CenterTest.EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself
+[INFO] [1797406776.519665519] [raisa_controller]: centeringFace: source=vision_face, hold 0.5 s, timeout 5 s
+[INFO] [1797406776.520108369] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797406776.570655326] [raisa_controller]: centeringFace: engaged at 0.52 m (vision_face ON_TARGET)
+[       OK ] CenterTest.EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself (4129 ms)
+[ RUN      ] CenterTest.TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff
+[INFO] [1797406780.667411153] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 2 s
+[INFO] [1797406780.667740023] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[ERROR] [1797406782.186104036] [raisa_controller]: centeringFace: no face engaged in 2 s
+[       OK ] CenterTest.TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff (4610 ms)
+[ RUN      ] CenterTest.LostFaceDoesNotCountAsEngaged
+[INFO] [1797406785.254578979] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+[INFO] [1797406785.254871746] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[ERROR] [1797406786.462608112] [raisa_controller]: centeringFace: no face engaged in 1 s
+[       OK ] CenterTest.LostFaceDoesNotCountAsEngaged (4238 ms)
+[ RUN      ] CenterTest.NoVisionFaceAtAllTimesOut
+[INFO] [1797406786.490157875] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+[INFO] [1797406786.490444188] [raisa_controller]: centeringFace: no vision_face/state (is vision_face running?)
+[ERROR] [1797406787.490411771] [raisa_controller]: centeringFace: no face engaged in 1 s
+[       OK ] CenterTest.NoVisionFaceAtAllTimesOut (1010 ms)
+[----------] 4 tests from CenterTest (13997 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (14002 ms total)
+[  PASSED  ] 4 tests.
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml'
+-- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>gtest</Label>
+			</Labels>
+		</Test>
+		<EndDateTime>Dec 16 14:39 WIB</EndDateTime>
+		<EndTestTime>1797406787</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

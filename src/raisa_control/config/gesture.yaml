@@ -1,0 +1,44 @@
+/**:
+  ros__parameters:
+    mission:
+      autostart: false              # false = wait for /mission/start (safety on shared base)
+      home_x: 0.0
+      home_y: 0.0
+      home_yaw: 0.0
+
+    gesture:
+      fresh_s: 1.0                  # vision/gesture older than this counts as stale
+      cooldown_s: 0.5               # short pause after finishing a step before following again
+      require_release: false        # false = keep following continuously while hand remains raised
+
+    approach:
+      turn_threshold_deg: 5.0       # rotate if person is farther off-center than this
+      stop_dist_m: 0.85             # desired stop distance in front of the person
+      move_margin_m: 0.15           # start stepping if lidar distance > stop_dist_m + move_margin_m
+      max_step_m: 3.5               # max forward distance per approach goal
+      max_lidar_range_m: 8.0        # search lidar up to this distance along hand bearing
+      fallback_step_m: 1.0          # cautious step if hand is visible beyond lidar range
+      lidar_tol_deg: 15.0           # angular tolerance when querying lidar range at hand bearing
+      use_centering_face: true      # refine final approach with vision_face if face is visible
+      centering_only_if_detected: true  # skip 20s wait if face is not currently visible (e.g. far away)
+      face_timeout_s: 5.0
+      engage_hold_s: 1.5
+
+    nav:
+      arrive_dist: 0.6
+      start_timeout_s: 8.0
+      goal_timeout_s: 300.0
+
+    face:
+      source: vision_face
+      vf_state_fresh_s: 1.0
+      vf_pose_fresh_s: 0.5
+      servo_mode: goal
+      allow_cmd_vel: false
+
+    actions:                        # map gesture names -> tasks (approach | stop | home | none)
+      open_palm: "approach"
+      fist: "stop"
+      point: "none"
+      victory: "none"
+

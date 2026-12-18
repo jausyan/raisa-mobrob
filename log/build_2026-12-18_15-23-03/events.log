@@ -1,0 +1,41 @@
+[0.000000] (-) TimerEvent: {}
+[0.000056] (-) JobUnselected: {'identifier': 'raisa_control'}
+[0.000076] (-) JobUnselected: {'identifier': 'raisa_social_nav'}
+[0.000088] (-) JobUnselected: {'identifier': 'raisa_vision'}
+[0.000140] (-) JobUnselected: {'identifier': 'reeman_bridge'}
+[0.000150] (-) JobUnselected: {'identifier': 'vision_face'}
+[0.000163] (-) JobUnselected: {'identifier': 'vision_hand'}
+[0.000173] (-) JobUnselected: {'identifier': 'vision_person'}
+[0.000187] (raisa_web) JobQueued: {'identifier': 'raisa_web', 'dependencies': OrderedDict()}
+[0.000431] (raisa_web) JobStarted: {'identifier': 'raisa_web'}
+[0.099860] (-) TimerEvent: {}
+[0.200043] (-) TimerEvent: {}
+[0.300221] (-) TimerEvent: {}
+[0.400428] (-) TimerEvent: {}
+[0.496198] (raisa_web) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/raisa_web', 'build', '--build-base', '/home/raisa/raisa-mobrob/build/raisa_web/build', 'install', '--record', '/home/raisa/raisa-mobrob/build/raisa_web/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/raisa/raisa-mobrob/src/raisa_web', 'env': {'USER': 'raisa', 'SSH_CLIENT': '192.168.200.186 57750 22', 'LC_TIME': 'id_ID.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/raisa', 'OLDPWD': '/home/raisa', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'id_ID.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'raisa', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '43', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'id_ID.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'id_ID.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'id_ID.UTF-8', 'LC_MEASUREMENT': 'id_ID.UTF-8', 'LC_IDENTIFICATION': 'id_ID.UTF-8', 'PWD': '/home/raisa/raisa-mobrob/build/raisa_web', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.200.186 57750 192.168.200.52 22', 'PYTHONPATH': '/home/raisa/raisa-mobrob/build/raisa_web/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'id_ID.UTF-8', 'LC_PAPER': 'id_ID.UTF-8', 'COLCON': '1'}, 'shell': False}
+[0.500497] (-) TimerEvent: {}
+[0.600642] (-) TimerEvent: {}
+[0.689369] (raisa_web) StdoutLine: {'line': b'running egg_info\n'}
+[0.690276] (raisa_web) StdoutLine: {'line': b'writing ../../build/raisa_web/raisa_web.egg-info/PKG-INFO\n'}
+[0.690636] (raisa_web) StdoutLine: {'line': b'writing dependency_links to ../../build/raisa_web/raisa_web.egg-info/dependency_links.txt\n'}
+[0.690831] (raisa_web) StdoutLine: {'line': b'writing entry points to ../../build/raisa_web/raisa_web.egg-info/entry_points.txt\n'}
+[0.692604] (raisa_web) StdoutLine: {'line': b'writing requirements to ../../build/raisa_web/raisa_web.egg-info/requires.txt\n'}
+[0.692722] (raisa_web) StdoutLine: {'line': b'writing top-level names to ../../build/raisa_web/raisa_web.egg-info/top_level.txt\n'}
+[0.692764] (raisa_web) StdoutLine: {'line': b"reading manifest file '../../build/raisa_web/raisa_web.egg-info/SOURCES.txt'\n"}
+[0.693142] (raisa_web) StdoutLine: {'line': b"writing manifest file '../../build/raisa_web/raisa_web.egg-info/SOURCES.txt'\n"}
+[0.693292] (raisa_web) StdoutLine: {'line': b'running build\n'}
+[0.693350] (raisa_web) StdoutLine: {'line': b'running build_py\n'}
+[0.693666] (raisa_web) StdoutLine: {'line': b'running install\n'}
+[0.693937] (raisa_web) StdoutLine: {'line': b'running install_lib\n'}
+[0.694995] (raisa_web) StdoutLine: {'line': b'running install_data\n'}
+[0.695173] (raisa_web) StdoutLine: {'line': b'copying raisa_web/web/kiosk.html -> /home/raisa/raisa-mobrob/install/raisa_web/share/raisa_web/web\n'}
+[0.695297] (raisa_web) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.696802] (raisa_web) StdoutLine: {'line': b"removing '/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web-0.1.0-py3.10.egg-info' (and everything under it)\n"}
+[0.697040] (raisa_web) StdoutLine: {'line': b'Copying ../../build/raisa_web/raisa_web.egg-info to /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web-0.1.0-py3.10.egg-info\n'}
+[0.697537] (raisa_web) StdoutLine: {'line': b'running install_scripts\n'}
+[0.700703] (-) TimerEvent: {}
+[0.712126] (raisa_web) StdoutLine: {'line': b'Installing raisa_web script to /home/raisa/raisa-mobrob/install/raisa_web/lib/raisa_web\n'}
+[0.712489] (raisa_web) StdoutLine: {'line': b"writing list of installed files to '/home/raisa/raisa-mobrob/build/raisa_web/install.log'\n"}
+[0.743178] (raisa_web) CommandEnded: {'returncode': 0}
+[0.751101] (raisa_web) JobEnded: {'identifier': 'raisa_web', 'rc': 0}
+[0.751474] (-) EventReactorShutdown: {}

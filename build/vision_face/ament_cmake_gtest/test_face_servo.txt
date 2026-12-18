@@ -1,0 +1,63 @@
+-- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/vision_face':
+ - /home/raisa/raisa-mobrob/build/vision_face/test_face_servo --gtest_output=xml:/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_face_servo.gtest.xml
+
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 20 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 13 tests from Servo
+[ RUN      ] Servo.PulseLengthFollowsTheMeasuredModelAndIsClamped
+[       OK ] Servo.PulseLengthFollowsTheMeasuredModelAndIsClamped (0 ms)
+[ RUN      ] Servo.TurnsTowardTheFaceWithTheRightSign
+[       OK ] Servo.TurnsTowardTheFaceWithTheRightSign (0 ms)
+[ RUN      ] Servo.ApulseRunsToItsEndThenStopsAndSettles
+[       OK ] Servo.ApulseRunsToItsEndThenStopsAndSettles (0 ms)
+[ RUN      ] Servo.NoNewPulseWhileTheBaseIsStillMoving
+[       OK ] Servo.NoNewPulseWhileTheBaseIsStillMoving (0 ms)
+[ RUN      ] Servo.InsideTheDeadbandNothingMoves
+[       OK ] Servo.InsideTheDeadbandNothingMoves (0 ms)
+[ RUN      ] Servo.ClosedLoopWithTheMeasuredBaseConvergesWithoutReversals
+[       OK ] Servo.ClosedLoopWithTheMeasuredBaseConvergesWithoutReversals (1 ms)
+[ RUN      ] Servo.ForwardCanBeSwitchedOff
+[       OK ] Servo.ForwardCanBeSwitchedOff (0 ms)
+[ RUN      ] Servo.ForwardPulseLengthFollowsTheMeasuredModel
+[       OK ] Servo.ForwardPulseLengthFollowsTheMeasuredModel (0 ms)
+[ RUN      ] Servo.ClosedLoopApproachReachesFaceDistWithoutOvershoot
+[       OK ] Servo.ClosedLoopApproachReachesFaceDistWithoutOvershoot (1 ms)
+[ RUN      ] Servo.ForwardPulseWhenEnabledAlignedAndClear
+[       OK ] Servo.ForwardPulseWhenEnabledAlignedAndClear (0 ms)
+[ RUN      ] Servo.ShortLossDoesNothingLongLossRecoversThenGivesUp
+[       OK ] Servo.ShortLossDoesNothingLongLossRecoversThenGivesUp (0 ms)
+[ RUN      ] Servo.RecoveryOffMeansLost
+[       OK ] Servo.RecoveryOffMeansLost (0 ms)
+[ RUN      ] Servo.SearchBeforeAnyFaceIsIdle
+[       OK ] Servo.SearchBeforeAnyFaceIsIdle (0 ms)
+[----------] 13 tests from Servo (2 ms total)
+
+[----------] 2 tests from Guard
+[ RUN      ] Guard.NearestInCone
+[       OK ] Guard.NearestInCone (0 ms)
+[ RUN      ] Guard.ForwardAllowedRules
+[       OK ] Guard.ForwardAllowedRules (0 ms)
+[----------] 2 tests from Guard (0 ms total)
+
+[----------] 5 tests from ServoRaw
+[ RUN      ] ServoRaw.SpeedRampsUpIsCappedAndProportionalNearTheTarget
+[       OK ] ServoRaw.SpeedRampsUpIsCappedAndProportionalNearTheTarget (0 ms)
+[ RUN      ] ServoRaw.NeverDrivesBackwardsAndHonoursTheGuard
+[       OK ] ServoRaw.NeverDrivesBackwardsAndHonoursTheGuard (0 ms)
+[ RUN      ] ServoRaw.StopsAtOnceBeforeTurningAndOnlyTurnsOnceTheBaseHasStopped
+[       OK ] ServoRaw.StopsAtOnceBeforeTurningAndOnlyTurnsOnceTheBaseHasStopped (0 ms)
+[ RUN      ] ServoRaw.ReachingTheTargetOrAGuardBlockZeroesTheSpeedImmediately
+[       OK ] ServoRaw.ReachingTheTargetOrAGuardBlockZeroesTheSpeedImmediately (0 ms)
+[ RUN      ] ServoRaw.WaitsForTheSettleTimeAfterATurnBeforeDriving
+[       OK ] ServoRaw.WaitsForTheSettleTimeAfterATurnBeforeDriving (0 ms)
+[----------] 5 tests from ServoRaw (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 20 tests from 3 test suites ran. (2 ms total)
+[  PASSED  ] 20 tests.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_face_servo.gtest.xml'
+-- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_face_servo.gtest.xml'

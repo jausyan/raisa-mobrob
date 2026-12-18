@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="raisa_control" tests="1" failures="0" time="0.000" errors="1" skipped="0">
+  <testcase classname="raisa_control" name="test_missions.gtest.missing_result" time="0.000">
+    <error message="The test did not generate a result file."/>
+  </testcase>
+</testsuite>

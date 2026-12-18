@@ -1,0 +1,59 @@
+# Mission for raisa_control/control. Waypoints are in the Reeman MAP frame (metres, yaw in radians):
+# read them from RViz (Publish Point) or /reeman/waypoints. The values below are PLACEHOLDERS (the mock room).
+control:
+  ros__parameters:
+    autostart: false                 # the base is shared and moves: start with  ros2 topic pub --once /mission/start std_msgs/msg/Empty
+    loop: false
+    on_fail: abort                   # abort | skip  (what a failed step does)
+
+    # ---- waypoints (same length arrays) ----
+    wp_names: ["A", "B", "C"]
+    wp_x:     [1.0, 3.0, 5.0]
+    wp_y:     [1.0, 1.0, 1.0]
+    wp_yaw:   [0.0, 0.0, 3.14]
+
+    # ---- mission sequence: MOVE <name> | MOVE x y z | CENTER_FACE | WAIT s | SAY text ----
+    sequence:
+      - "SAY starting patrol"
+      - "MOVE A"
+      - "CENTER_FACE"
+      - "WAIT 2"
+      - "MOVE B"
+      - "MOVE C"
+
+    # ---- step limits ----
+    engage_hold_s: 3.0               # stay engaged this long, then the step is done
+    face_timeout_s: 30.0             # CENTER_FACE gives up after this
+    move_timeout_s: 300.0
+    ack_timeout: 8.0
+    arrive_dist: 0.6
+    start_timeout_s: 8.0
+
+    # ---- centeringFace ----
+    servo_mode: goal                 # goal = look-and-move with nav goals (default); cmd_vel = continuous /cmd/speed
+    allow_cmd_vel: false             # cmd_vel mode stays disabled until true (untested on the real base)
+    min_conf: 0.5
+    face_fresh_s: 0.5
+    use_lidar_range: true
+    range_tol_deg: 6.0
+    range_rel_tol: 0.4               # lidar range must agree with the face-size range within max(abs, rel*range), else face size is used
+    range_abs_tol: 0.5
+    cone_deg: 20.0
+    goal_period: 2.0
+    min_goal_turn_deg: 5.0
+    max_goal_step: 1.0
+    servo:
+      kp_yaw: 1.2
+      deadband_deg: 3.0
+      max_vth: 0.35
+      kp_dist: 0.5
+      max_vx: 0.25
+      target_dist: 1.0
+      dist_tol: 0.1
+      drive_cone_deg: 10.0
+      min_free: 0.6
+      lost_timeout: 0.5
+      filter_alpha: 0.5
+    camera:
+      hfov_deg: 70.0                 # calibrate
+      face_height_m: 0.22

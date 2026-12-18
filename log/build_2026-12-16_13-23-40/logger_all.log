@@ -1,0 +1,279 @@
+[0.078s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'vision_face', 'reeman_bridge']
+[0.078s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['vision_face', 'reeman_bridge'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f569336d8a0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f569336d3c0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f569336d3c0>>, mixin_verb=('build',))
+[0.219s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.220s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.220s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.220s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.220s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.220s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.220s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/raisa/raisa-mobrob'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extension 'ignore_ament_install'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extensions ['colcon_pkg']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extension 'colcon_pkg'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extensions ['colcon_meta']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extension 'colcon_meta'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extensions ['ros']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extension 'ros'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extensions ['cmake', 'python']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extension 'cmake'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extension 'python'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extensions ['python_setup_py']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(run) by extension 'python_setup_py'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extension 'ignore_ament_install'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extensions ['colcon_pkg']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extension 'colcon_pkg'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extensions ['colcon_meta']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extension 'colcon_meta'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extension 'python'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extensions ['python_setup_py']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(script) by extension 'python_setup_py'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_control) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_control) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_control) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_control) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_control) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_control) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_control) by extension 'colcon_meta'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_control) by extensions ['ros']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_control) by extension 'ros'
+[0.232s] DEBUG:colcon.colcon_core.package_identification:Package 'src/raisa_control' with type 'ros.ament_cmake' and name 'raisa_control'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_social_nav) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_social_nav) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_social_nav) by extension 'ignore_ament_install'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_social_nav) by extensions ['colcon_pkg']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_social_nav) by extension 'colcon_pkg'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_social_nav) by extensions ['colcon_meta']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_social_nav) by extension 'colcon_meta'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_social_nav) by extensions ['ros']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_social_nav) by extension 'ros'
+[0.234s] DEBUG:colcon.colcon_core.package_identification:Package 'src/raisa_social_nav' with type 'ros.ament_cmake' and name 'raisa_social_nav'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_vision) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_vision) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_vision) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_vision) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_vision) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_vision) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_vision) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/raisa_vision) by extension 'ros'
+[0.234s] DEBUG:colcon.colcon_core.package_identification:Package 'src/raisa_vision' with type 'ros.ament_python' and name 'raisa_vision'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/reeman_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/reeman_bridge) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/reeman_bridge) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/reeman_bridge) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/reeman_bridge) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/reeman_bridge) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/reeman_bridge) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/reeman_bridge) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/reeman_bridge) by extension 'ros'
+[0.235s] DEBUG:colcon.colcon_core.package_identification:Package 'src/reeman_bridge' with type 'ros.ament_cmake' and name 'reeman_bridge'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_face) by extensions ['ignore', 'ignore_ament_install']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_face) by extension 'ignore'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_face) by extension 'ignore_ament_install'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_face) by extensions ['colcon_pkg']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_face) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_face) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_face) by extension 'colcon_meta'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_face) by extensions ['ros']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_face) by extension 'ros'
+[0.236s] DEBUG:colcon.colcon_core.package_identification:Package 'src/vision_face' with type 'ros.ament_cmake' and name 'vision_face'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extensions ['ignore', 'ignore_ament_install']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extension 'ignore'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extension 'ignore_ament_install'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extensions ['colcon_pkg']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extension 'colcon_pkg'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extensions ['colcon_meta']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extension 'colcon_meta'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extensions ['ros']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extension 'ros'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extensions ['cmake', 'python']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extension 'cmake'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extension 'python'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extensions ['python_setup_py']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(zenoh) by extension 'python_setup_py'
+[0.237s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.237s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.237s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.237s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.237s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.262s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'raisa_social_nav' in 'src/raisa_social_nav'
+[0.262s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'raisa_vision' in 'src/raisa_vision'
+[0.262s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'raisa_control' in 'src/raisa_control'
+[0.263s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.263s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.264s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 280 installed packages in /opt/ros/humble
+[0.265s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'reeman_bridge' build argument 'cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'reeman_bridge' build argument 'cmake_target' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'reeman_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'reeman_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'reeman_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'reeman_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'reeman_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'reeman_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'reeman_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.291s] DEBUG:colcon.colcon_core.verb:Building package 'reeman_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raisa/raisa-mobrob/build/reeman_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raisa/raisa-mobrob/install/reeman_bridge', 'merge_install': False, 'path': '/home/raisa/raisa-mobrob/src/reeman_bridge', 'symlink_install': False, 'test_result_base': None}
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'vision_face' build argument 'cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'vision_face' build argument 'cmake_target' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'vision_face' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'vision_face' build argument 'cmake_clean_cache' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'vision_face' build argument 'cmake_clean_first' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'vision_face' build argument 'cmake_force_configure' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'vision_face' build argument 'ament_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'vision_face' build argument 'catkin_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'vision_face' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.291s] DEBUG:colcon.colcon_core.verb:Building package 'vision_face' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raisa/raisa-mobrob/build/vision_face', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raisa/raisa-mobrob/install/vision_face', 'merge_install': False, 'path': '/home/raisa/raisa-mobrob/src/vision_face', 'symlink_install': False, 'test_result_base': None}
+[0.291s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.292s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.292s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/raisa/raisa-mobrob/src/reeman_bridge' with build type 'ament_cmake'
+[0.292s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/raisa/raisa-mobrob/src/reeman_bridge'
+[0.294s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.294s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.294s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.296s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/raisa/raisa-mobrob/src/vision_face' with build type 'ament_cmake'
+[0.296s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/raisa/raisa-mobrob/src/vision_face'
+[0.296s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.296s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.301s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raisa/raisa-mobrob/build/reeman_bridge': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/reeman_bridge -- -j4 -l4
+[0.303s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raisa/raisa-mobrob/build/vision_face': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/vision_face -- -j4 -l4
+[25.186s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raisa/raisa-mobrob/build/reeman_bridge' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/reeman_bridge -- -j4 -l4
+[25.194s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raisa/raisa-mobrob/build/reeman_bridge': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/reeman_bridge
+[25.214s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(reeman_bridge)
+[25.216s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge' for CMake module files
+[25.218s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raisa/raisa-mobrob/build/reeman_bridge' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/reeman_bridge
+[25.218s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge' for CMake config files
+[25.218s] Level 1:colcon.colcon_core.shell:create_environment_hook('reeman_bridge', 'cmake_prefix_path')
+[25.218s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/hook/cmake_prefix_path.ps1'
+[25.219s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/hook/cmake_prefix_path.dsv'
+[25.219s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/hook/cmake_prefix_path.sh'
+[25.220s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge/lib'
+[25.220s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge/bin'
+[25.220s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge/lib/pkgconfig/reeman_bridge.pc'
+[25.221s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge/lib/python3.10/site-packages'
+[25.221s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge/bin'
+[25.221s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.ps1'
+[25.222s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.dsv'
+[25.222s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.sh'
+[25.223s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.bash'
+[25.223s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.zsh'
+[25.224s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raisa/raisa-mobrob/install/reeman_bridge/share/colcon-core/packages/reeman_bridge)
+[25.225s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(reeman_bridge)
+[25.225s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge' for CMake module files
+[25.226s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge' for CMake config files
+[25.226s] Level 1:colcon.colcon_core.shell:create_environment_hook('reeman_bridge', 'cmake_prefix_path')
+[25.226s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/hook/cmake_prefix_path.ps1'
+[25.227s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/hook/cmake_prefix_path.dsv'
+[25.227s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/hook/cmake_prefix_path.sh'
+[25.228s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge/lib'
+[25.228s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge/bin'
+[25.228s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge/lib/pkgconfig/reeman_bridge.pc'
+[25.229s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge/lib/python3.10/site-packages'
+[25.229s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/reeman_bridge/bin'
+[25.230s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.ps1'
+[25.231s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.dsv'
+[25.231s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.sh'
+[25.232s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.bash'
+[25.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.zsh'
+[25.233s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raisa/raisa-mobrob/install/reeman_bridge/share/colcon-core/packages/reeman_bridge)
+[27.712s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raisa/raisa-mobrob/build/vision_face' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/vision_face -- -j4 -l4
+[27.713s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raisa/raisa-mobrob/build/vision_face': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/vision_face
+[27.723s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vision_face)
+[27.723s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face' for CMake module files
+[27.723s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raisa/raisa-mobrob/build/vision_face' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/vision_face
+[27.724s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face' for CMake config files
+[27.724s] Level 1:colcon.colcon_core.shell:create_environment_hook('vision_face', 'cmake_prefix_path')
+[27.724s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/hook/cmake_prefix_path.ps1'
+[27.724s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/hook/cmake_prefix_path.dsv'
+[27.725s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/hook/cmake_prefix_path.sh'
+[27.725s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face/lib'
+[27.725s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face/bin'
+[27.725s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face/lib/pkgconfig/vision_face.pc'
+[27.726s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages'
+[27.726s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face/bin'
+[27.726s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.ps1'
+[27.727s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.dsv'
+[27.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.sh'
+[27.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.bash'
+[27.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.zsh'
+[27.728s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raisa/raisa-mobrob/install/vision_face/share/colcon-core/packages/vision_face)
+[27.728s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vision_face)
+[27.728s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face' for CMake module files
+[27.729s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face' for CMake config files
+[27.729s] Level 1:colcon.colcon_core.shell:create_environment_hook('vision_face', 'cmake_prefix_path')
+[27.729s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/hook/cmake_prefix_path.ps1'
+[27.729s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/hook/cmake_prefix_path.dsv'
+[27.729s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/hook/cmake_prefix_path.sh'
+[27.730s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face/lib'
+[27.730s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face/bin'
+[27.730s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face/lib/pkgconfig/vision_face.pc'
+[27.730s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face/lib/python3.10/site-packages'
+[27.730s] Level 1:colcon.colcon_core.environment:checking '/home/raisa/raisa-mobrob/install/vision_face/bin'
+[27.730s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.ps1'
+[27.731s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.dsv'
+[27.731s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.sh'
+[27.731s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.bash'
+[27.731s] INFO:colcon.colcon_core.shell:Creating package script '/home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.zsh'
+[27.732s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raisa/raisa-mobrob/install/vision_face/share/colcon-core/packages/vision_face)
+[27.732s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[27.732s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[27.732s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[27.732s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[27.737s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[27.737s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[27.737s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[27.742s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[27.743s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/raisa/raisa-mobrob/install/local_setup.ps1'
+[27.744s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/raisa/raisa-mobrob/install/_local_setup_util_ps1.py'
+[27.745s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/raisa/raisa-mobrob/install/setup.ps1'
+[27.746s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/raisa/raisa-mobrob/install/local_setup.sh'
+[27.746s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/raisa/raisa-mobrob/install/_local_setup_util_sh.py'
+[27.747s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/raisa/raisa-mobrob/install/setup.sh'
+[27.749s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/raisa/raisa-mobrob/install/local_setup.bash'
+[27.749s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/raisa/raisa-mobrob/install/setup.bash'
+[27.750s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/raisa/raisa-mobrob/install/local_setup.zsh'
+[27.750s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/raisa/raisa-mobrob/install/setup.zsh'

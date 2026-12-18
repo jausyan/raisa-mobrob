@@ -1,0 +1,3 @@
+[console_scripts]
+person_fusion_node = vision_person.node:main
+

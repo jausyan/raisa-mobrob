@@ -1,0 +1,17 @@
+/home/raisa/raisa-mobrob/install_raw/vision_face/lib/vision_face/vision_face
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/config/vision_config.yaml
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/ament_index/resource_index/package_run_dependencies/vision_face
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/ament_index/resource_index/parent_prefix_path/vision_face
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/environment/ament_prefix_path.sh
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/environment/ament_prefix_path.dsv
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/environment/path.sh
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/environment/path.dsv
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/local_setup.bash
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/local_setup.sh
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/local_setup.zsh
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/local_setup.dsv
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/package.dsv
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/ament_index/resource_index/packages/vision_face
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/cmake/vision_faceConfig.cmake
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/cmake/vision_faceConfig-version.cmake
+/home/raisa/raisa-mobrob/install_raw/vision_face/share/vision_face/package.xml

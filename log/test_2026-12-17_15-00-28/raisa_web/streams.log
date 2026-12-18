@@ -1,0 +1,7 @@
+[0.431s] Invoking command in '/home/raisa/raisa-mobrob/src/raisa_web': AMENT_PREFIX_PATH=/home/raisa/raisa-mobrob/install/raisa_web:${AMENT_PREFIX_PATH} PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -m unittest -v
+[0.457s] 
+[0.457s] ----------------------------------------------------------------------
+[0.457s] Ran 0 tests in 0.000s
+[0.457s] 
+[0.457s] OK
+[0.462s] Invoked command in '/home/raisa/raisa-mobrob/src/raisa_web' returned '0': AMENT_PREFIX_PATH=/home/raisa/raisa-mobrob/install/raisa_web:${AMENT_PREFIX_PATH} PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -m unittest -v

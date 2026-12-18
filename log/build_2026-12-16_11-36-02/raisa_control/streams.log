@@ -1,0 +1,36 @@
+[0.009s] Invoking command in '/home/raisa/raisa-mobrob/build/raisa_control': AMENT_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/raisa_control -- -j4 -l4
+[0.050s] [ 11%] Built target gtest_main
+[0.050s] [ 22%] Built target gtest
+[0.056s] [ 55%] Built target raisa_control_lib
+[0.069s] [35m[1mConsolidate compiler generated dependencies of target control[0m
+[0.079s] [ 66%] Built target test_vision
+[0.079s] [ 77%] Built target test_servo
+[0.086s] [ 88%] Built target test_fusion
+[0.094s] [ 94%] [32mBuilding CXX object CMakeFiles/control.dir/src/mission/control.cpp.o[0m
+[2.568s] [100%] [32m[1mLinking CXX executable control[0m
+[3.727s] [100%] Built target control
+[3.735s] Invoked command in '/home/raisa/raisa-mobrob/build/raisa_control' returned '0': AMENT_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/raisa_control -- -j4 -l4
+[3.743s] Invoking command in '/home/raisa/raisa-mobrob/build/raisa_control': AMENT_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/raisa_control
+[3.748s] -- Install configuration: ""
+[3.748s] -- Installing: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/control
+[3.755s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/control" to ""
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch/control.launch.py
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config
+[3.755s] -- Installing: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config/config.yaml
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/package_run_dependencies/raisa_control
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/parent_prefix_path/raisa_control
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/ament_prefix_path.sh
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/ament_prefix_path.dsv
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/path.sh
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/path.dsv
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.bash
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.sh
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.zsh
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.dsv
+[3.755s] -- Installing: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/package.dsv
+[3.755s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/packages/raisa_control
+[3.756s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/cmake/raisa_controlConfig.cmake
+[3.756s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/cmake/raisa_controlConfig-version.cmake
+[3.756s] -- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/package.xml
+[3.757s] Invoked command in '/home/raisa/raisa-mobrob/build/raisa_control' returned '0': AMENT_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/raisa_control

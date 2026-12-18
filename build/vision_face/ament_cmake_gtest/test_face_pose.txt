@@ -1,0 +1,32 @@
+-- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/vision_face':
+ - /home/raisa/raisa-mobrob/build/vision_face/test_face_pose --gtest_output=xml:/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_face_pose.gtest.xml
+
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 6 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 5 tests from Pose
+[ RUN      ] Pose.RecoversKnownPositions
+[       OK ] Pose.RecoversKnownPositions (1 ms)
+[ RUN      ] Pose.BearingSignIsRosYaw
+[       OK ] Pose.BearingSignIsRosYaw (0 ms)
+[ RUN      ] Pose.RejectsAbsurdDepth
+[       OK ] Pose.RejectsAbsurdDepth (0 ms)
+[ RUN      ] Pose.OtherResolutionScalesTheMatrix
+[       OK ] Pose.OtherResolutionScalesTheMatrix (0 ms)
+[ RUN      ] Pose.CrosshairShiftIsZeroWithoutOffsetAndSignedWithIt
+[       OK ] Pose.CrosshairShiftIsZeroWithoutOffsetAndSignedWithIt (0 ms)
+[----------] 5 tests from Pose (1 ms total)
+
+[----------] 1 test from Smoother
+[ RUN      ] Smoother.FirstPoseIsKeptThenFiltered
+[       OK ] Smoother.FirstPoseIsKeptThenFiltered (0 ms)
+[----------] 1 test from Smoother (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 2 test suites ran. (1 ms total)
+[  PASSED  ] 6 tests.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_face_pose.gtest.xml'
+-- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_face_pose.gtest.xml'

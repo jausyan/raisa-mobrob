@@ -1,0 +1,45 @@
+[0.815s] Invoking command in '/home/raisa/raisa-mobrob/src/vision_person': PYTHONPATH=/home/raisa/raisa-mobrob/build/vision_person/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_person build --build-base /home/raisa/raisa-mobrob/build/vision_person/build install --record /home/raisa/raisa-mobrob/build/vision_person/install.log --single-version-externally-managed install_data
+[1.050s] running egg_info
+[1.051s] creating ../../build/vision_person/vision_person.egg-info
+[1.051s] writing ../../build/vision_person/vision_person.egg-info/PKG-INFO
+[1.053s] writing dependency_links to ../../build/vision_person/vision_person.egg-info/dependency_links.txt
+[1.053s] writing entry points to ../../build/vision_person/vision_person.egg-info/entry_points.txt
+[1.054s] writing requirements to ../../build/vision_person/vision_person.egg-info/requires.txt
+[1.054s] writing top-level names to ../../build/vision_person/vision_person.egg-info/top_level.txt
+[1.054s] writing manifest file '../../build/vision_person/vision_person.egg-info/SOURCES.txt'
+[1.054s] reading manifest file '../../build/vision_person/vision_person.egg-info/SOURCES.txt'
+[1.056s] writing manifest file '../../build/vision_person/vision_person.egg-info/SOURCES.txt'
+[1.056s] running build
+[1.056s] running build_py
+[1.056s] creating /home/raisa/raisa-mobrob/build/vision_person/build
+[1.056s] creating /home/raisa/raisa-mobrob/build/vision_person/build/lib
+[1.057s] creating /home/raisa/raisa-mobrob/build/vision_person/build/lib/vision_person
+[1.057s] copying vision_person/detector.py -> /home/raisa/raisa-mobrob/build/vision_person/build/lib/vision_person
+[1.057s] copying vision_person/__init__.py -> /home/raisa/raisa-mobrob/build/vision_person/build/lib/vision_person
+[1.057s] copying vision_person/node.py -> /home/raisa/raisa-mobrob/build/vision_person/build/lib/vision_person
+[1.057s] copying vision_person/fusion.py -> /home/raisa/raisa-mobrob/build/vision_person/build/lib/vision_person
+[1.057s] running install
+[1.057s] running install_lib
+[1.057s] creating /home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages/vision_person
+[1.058s] copying /home/raisa/raisa-mobrob/build/vision_person/build/lib/vision_person/detector.py -> /home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages/vision_person
+[1.059s] copying /home/raisa/raisa-mobrob/build/vision_person/build/lib/vision_person/__init__.py -> /home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages/vision_person
+[1.059s] copying /home/raisa/raisa-mobrob/build/vision_person/build/lib/vision_person/node.py -> /home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages/vision_person
+[1.059s] copying /home/raisa/raisa-mobrob/build/vision_person/build/lib/vision_person/fusion.py -> /home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages/vision_person
+[1.059s] byte-compiling /home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages/vision_person/detector.py to detector.cpython-310.pyc
+[1.060s] byte-compiling /home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages/vision_person/__init__.py to __init__.cpython-310.pyc
+[1.060s] byte-compiling /home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages/vision_person/node.py to node.cpython-310.pyc
+[1.064s] byte-compiling /home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages/vision_person/fusion.py to fusion.cpython-310.pyc
+[1.068s] running install_data
+[1.068s] creating /home/raisa/raisa-mobrob/install/vision_person/share/ament_index
+[1.068s] creating /home/raisa/raisa-mobrob/install/vision_person/share/ament_index/resource_index
+[1.068s] creating /home/raisa/raisa-mobrob/install/vision_person/share/ament_index/resource_index/packages
+[1.068s] copying resource/vision_person -> /home/raisa/raisa-mobrob/install/vision_person/share/ament_index/resource_index/packages
+[1.068s] copying package.xml -> /home/raisa/raisa-mobrob/install/vision_person/share/vision_person
+[1.068s] creating /home/raisa/raisa-mobrob/install/vision_person/share/vision_person/config
+[1.068s] copying config/person_fusion.yaml -> /home/raisa/raisa-mobrob/install/vision_person/share/vision_person/config
+[1.068s] running install_egg_info
+[1.069s] Copying ../../build/vision_person/vision_person.egg-info to /home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages/vision_person-0.1.0-py3.10.egg-info
+[1.070s] running install_scripts
+[1.090s] Installing person_fusion_node script to /home/raisa/raisa-mobrob/install/vision_person/lib/vision_person
+[1.091s] writing list of installed files to '/home/raisa/raisa-mobrob/build/vision_person/install.log'
+[1.166s] Invoked command in '/home/raisa/raisa-mobrob/src/vision_person' returned '0': PYTHONPATH=/home/raisa/raisa-mobrob/build/vision_person/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/vision_person/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_person build --build-base /home/raisa/raisa-mobrob/build/vision_person/build install --record /home/raisa/raisa-mobrob/build/vision_person/install.log --single-version-externally-managed install_data

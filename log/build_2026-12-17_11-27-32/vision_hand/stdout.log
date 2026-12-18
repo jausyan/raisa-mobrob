@@ -1,0 +1,32 @@
+running egg_info
+writing ../../build/vision_hand/vision_hand.egg-info/PKG-INFO
+writing dependency_links to ../../build/vision_hand/vision_hand.egg-info/dependency_links.txt
+writing entry points to ../../build/vision_hand/vision_hand.egg-info/entry_points.txt
+writing requirements to ../../build/vision_hand/vision_hand.egg-info/requires.txt
+writing top-level names to ../../build/vision_hand/vision_hand.egg-info/top_level.txt
+reading manifest file '../../build/vision_hand/vision_hand.egg-info/SOURCES.txt'
+writing manifest file '../../build/vision_hand/vision_hand.egg-info/SOURCES.txt'
+running build
+running build_py
+copying vision_hand/__init__.py -> /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand
+copying vision_hand/node.py -> /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand
+copying vision_hand/forest.py -> /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand
+copying vision_hand/classifier.py -> /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand
+running install
+running install_lib
+copying /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand/__init__.py -> /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand
+copying /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand/node.py -> /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand
+copying /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand/forest.py -> /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand
+copying /home/raisa/raisa-mobrob/build/vision_hand/build/lib/vision_hand/classifier.py -> /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand
+byte-compiling /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand/node.py to node.cpython-310.pyc
+byte-compiling /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand/forest.py to forest.cpython-310.pyc
+byte-compiling /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand/classifier.py to classifier.cpython-310.pyc
+running install_data
+copying config/hand.yaml -> /home/raisa/raisa-mobrob/install/vision_hand/share/vision_hand/config
+running install_egg_info
+removing '/home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand-0.1.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/vision_hand/vision_hand.egg-info to /home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages/vision_hand-0.1.0-py3.10.egg-info
+running install_scripts
+Installing hand_node script to /home/raisa/raisa-mobrob/install/vision_hand/lib/vision_hand
+writing list of installed files to '/home/raisa/raisa-mobrob/build/vision_hand/install.log'

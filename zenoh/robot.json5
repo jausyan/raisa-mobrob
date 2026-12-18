@@ -1,0 +1,15 @@
+// zenoh-bridge-ros2dds on the ROBOT (NUC), ROS domain 42.
+// Listens on LOOPBACK only: reach it through an SSH tunnel (zenoh/local_up.sh) so SSH is the authentication.
+// Commands accepted from the network: RViz goal / clicked points / cancel. Nothing else.
+{
+  listen: { endpoints: ["tcp/127.0.0.1:7447"] },
+  scouting: { multicast: { enabled: false } },
+  plugins: { ros2dds: {
+    domain: 42,
+    allow: {
+      publishers: ["/reeman/.*", "/wp/.*", "/tf", "/tf_static", "/social/.*"],
+      subscribers: ["/rviz_goal", "/clicked_point", "/wp/cancel"],
+      service_servers: [], service_clients: [], action_servers: [], action_clients: [],
+    },
+  } },
+}

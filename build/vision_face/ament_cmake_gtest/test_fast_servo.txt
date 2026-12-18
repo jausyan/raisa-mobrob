@@ -1,0 +1,38 @@
+-- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/vision_face':
+ - /home/raisa/raisa-mobrob/build/vision_face/test_fast_servo --gtest_output=xml:/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_fast_servo.gtest.xml
+
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 9 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from Interpolate
+[ RUN      ] Interpolate.TableAndExtrapolation
+[       OK ] Interpolate.TableAndExtrapolation (0 ms)
+[----------] 1 test from Interpolate (0 ms total)
+
+[----------] 8 tests from Fast
+[ RUN      ] Fast.TurnSubtractsTheMeasuredOvershootAndPicksSpeedBySize
+[       OK ] Fast.TurnSubtractsTheMeasuredOvershootAndPicksSpeedBySize (0 ms)
+[ RUN      ] Fast.InsideTheDeadbandAtFaceDistNothingHappens
+[       OK ] Fast.InsideTheDeadbandAtFaceDistNothingHappens (0 ms)
+[ RUN      ] Fast.MoveSubtractsOvershootAndIsCapped
+[       OK ] Fast.MoveSubtractsOvershootAndIsCapped (0 ms)
+[ RUN      ] Fast.NeverMovesBackwardsAndHonoursTheGuard
+[       OK ] Fast.NeverMovesBackwardsAndHonoursTheGuard (0 ms)
+[ RUN      ] Fast.OneCommandThenWaitsUntilTheBaseIsDoneAndStill
+[       OK ] Fast.OneCommandThenWaitsUntilTheBaseIsDoneAndStill (0 ms)
+[ RUN      ] Fast.TurnsBeforeItMoves
+[       OK ] Fast.TurnsBeforeItMoves (0 ms)
+[ RUN      ] Fast.ShortLossHoldsLongLossRecoversThenGivesUp
+[       OK ] Fast.ShortLossHoldsLongLossRecoversThenGivesUp (0 ms)
+[ RUN      ] Fast.ClosedLoopReachesTheFaceFastWithoutHunting
+[       OK ] Fast.ClosedLoopReachesTheFaceFastWithoutHunting (1 ms)
+[----------] 8 tests from Fast (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 2 test suites ran. (1 ms total)
+[  PASSED  ] 9 tests.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_fast_servo.gtest.xml'
+-- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_fast_servo.gtest.xml'

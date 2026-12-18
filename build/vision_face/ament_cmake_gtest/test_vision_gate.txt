@@ -1,0 +1,33 @@
+-- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/vision_face':
+ - /home/raisa/raisa-mobrob/build/vision_face/test_vision_gate --gtest_output=xml:/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_vision_gate.gtest.xml
+
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from VisionGate
+[ RUN      ] VisionGate.ParsesCommandsInAnyFormat
+[       OK ] VisionGate.ParsesCommandsInAnyFormat (0 ms)
+[ RUN      ] VisionGate.ParsesTheNavStatusRes
+[       OK ] VisionGate.ParsesTheNavStatusRes (0 ms)
+[ RUN      ] VisionGate.HoldsWhileNavigatingAndReleasesAfterTheDelay
+[       OK ] VisionGate.HoldsWhileNavigatingAndReleasesAfterTheDelay (0 ms)
+[ RUN      ] VisionGate.AnOldFinishedStatusRightAfterANewGoalIsIgnored
+[       OK ] VisionGate.AnOldFinishedStatusRightAfterANewGoalIsIgnored (0 ms)
+[ RUN      ] VisionGate.NavigationStartedElsewhereHoldsToo
+[       OK ] VisionGate.NavigationStartedElsewhereHoldsToo (0 ms)
+[ RUN      ] VisionGate.ALostStatusNeverFreezesTheVisionForEver
+[       OK ] VisionGate.ALostStatusNeverFreezesTheVisionForEver (0 ms)
+[ RUN      ] VisionGate.CommandHoldsUntilResumeWhateverTheNavigationDoes
+[       OK ] VisionGate.CommandHoldsUntilResumeWhateverTheNavigationDoes (0 ms)
+[ RUN      ] VisionGate.NavGateCanBeSwitchedOff
+[       OK ] VisionGate.NavGateCanBeSwitchedOff (0 ms)
+[----------] 8 tests from VisionGate (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 8 tests.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_vision_gate.gtest.xml'
+-- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/vision_face/test_results/vision_face/test_vision_gate.gtest.xml'

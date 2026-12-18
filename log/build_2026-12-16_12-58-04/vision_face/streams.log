@@ -1,0 +1,45 @@
+[0.011s] Invoking command in '/home/raisa/raisa-mobrob/build/vision_face': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/vision_face -- -j4 -l4
+[0.051s] [  5%] Building CXX object CMakeFiles/vision_face_lib.dir/utils/face_servo_.cpp.o
+[0.051s] [ 10%] Building CXX object CMakeFiles/vision_face_lib.dir/utils/face_pose_.cpp.o
+[0.051s] [ 20%] Built target gtest
+[0.056s] [ 30%] Built target gtest_main
+[1.037s] [ 35%] Linking CXX static library libvision_face_lib.a
+[1.057s] [ 45%] Built target vision_face_lib
+[1.084s] Consolidate compiler generated dependencies of target vision_face
+[1.088s] [ 50%] Linking CXX executable test_face_tracker
+[1.090s] [ 55%] Building CXX object CMakeFiles/test_face_servo.dir/test/test_face_servo.cpp.o
+[1.091s] [ 60%] Building CXX object CMakeFiles/test_face_pose.dir/test/test_face_pose.cpp.o
+[1.109s] [ 65%] Building CXX object CMakeFiles/vision_face.dir/src/vision_face.cpp.o
+[1.276s] [ 70%] Built target test_face_tracker
+[1.286s] [ 75%] Building CXX object CMakeFiles/vision_face.dir/utils/vision_face_.cpp.o
+[4.594s] [ 80%] Linking CXX executable test_face_pose
+[4.822s] [ 80%] Built target test_face_pose
+[4.898s] [ 85%] Linking CXX executable test_face_detector
+[5.165s] [ 90%] Built target test_face_detector
+[6.371s] [ 95%] Linking CXX executable test_face_servo
+[6.516s] [ 95%] Built target test_face_servo
+[27.395s] [100%] Linking CXX executable vision_face
+[27.931s] [100%] Built target vision_face
+[27.945s] Invoked command in '/home/raisa/raisa-mobrob/build/vision_face' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/vision_face -- -j4 -l4
+[27.952s] Invoking command in '/home/raisa/raisa-mobrob/build/vision_face': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/vision_face
+[27.957s] -- Install configuration: "Release"
+[27.958s] -- Installing: /home/raisa/raisa-mobrob/install/vision_face/lib/vision_face/vision_face
+[27.959s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/vision_face/lib/vision_face/vision_face" to ""
+[27.959s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/config
+[27.959s] -- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/config/vision_config.yaml
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/package_run_dependencies/vision_face
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/parent_prefix_path/vision_face
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/ament_prefix_path.sh
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/ament_prefix_path.dsv
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/path.sh
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/path.dsv
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.bash
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.sh
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.zsh
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.dsv
+[27.960s] -- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.dsv
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/packages/vision_face
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/cmake/vision_faceConfig.cmake
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/cmake/vision_faceConfig-version.cmake
+[27.960s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.xml
+[27.961s] Invoked command in '/home/raisa/raisa-mobrob/build/vision_face' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/vision_face

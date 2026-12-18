@@ -1,0 +1,22 @@
+[0.010s] Invoking command in '/home/raisa/raisa-mobrob/build/raisa_control': AMENT_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/raisa_control -- -j4 -l4
+[0.052s] [35m[1mConsolidate compiler generated dependencies of target raisa_control_lib[0m
+[0.066s] [ 11%] Built target gtest
+[0.068s] [ 22%] Built target gtest_main
+[0.076s] [ 55%] Built target raisa_control_lib
+[0.108s] [35m[1mConsolidate compiler generated dependencies of target control[0m
+[0.122s] [ 77%] Built target test_fusion
+[0.122s] [ 77%] Built target test_servo
+[0.122s] [ 88%] Built target test_vision
+[0.129s] [ 94%] [32mBuilding CXX object CMakeFiles/control.dir/src/mission/control.cpp.o[0m
+[2.123s] [01m[K/home/raisa/raisa-mobrob/src/raisa_control/src/mission/control.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[2.123s] [01m[K/home/raisa/raisa-mobrob/src/raisa_control/src/mission/control.cpp:111:57:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[KstopRobot[m[K’
+[2.123s]   111 |     moveTo(node, rate, wp_x[0], wp_y[0], wp_yaw[0], nav)
+[2.123s]       |                                                         [01;31m[K^[m[K
+[2.123s]       |                                                         [32m[K;[m[K
+[2.123s] ......
+[2.123s]   161 |     [32m[KstopRobot[m[K(node);
+[2.123s]       |     [32m[K~~~~~~~~~[m[K                                            
+[2.503s] gmake[2]: *** [CMakeFiles/control.dir/build.make:76: CMakeFiles/control.dir/src/mission/control.cpp.o] Error 1
+[2.503s] gmake[1]: *** [CMakeFiles/Makefile2:189: CMakeFiles/control.dir/all] Error 2
+[2.503s] gmake: *** [Makefile:146: all] Error 2
+[2.505s] Invoked command in '/home/raisa/raisa-mobrob/build/raisa_control' returned '2': AMENT_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/raisa/raisa-mobrob/install/reeman_bridge/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/raisa_control -- -j4 -l4

@@ -1,0 +1,6 @@
+[console_scripts]
+calibrate_camera = raisa_vision.calibrate_camera:main
+face_pose_node = raisa_vision.face_pose_node:main
+gesture_node = raisa_vision.gesture_node:main
+speech_node = raisa_vision.speech_node:main
+

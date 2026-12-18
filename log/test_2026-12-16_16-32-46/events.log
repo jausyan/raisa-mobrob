@@ -1,0 +1,492 @@
+[0.000000] (-) TimerEvent: {}
+[0.000095] (raisa_vision) JobQueued: {'identifier': 'raisa_vision', 'dependencies': OrderedDict([('raisa_vision', '/home/raisa/raisa-mobrob/install/raisa_vision')])}
+[0.000327] (raisa_control) JobQueued: {'identifier': 'raisa_control', 'dependencies': OrderedDict([('reeman_bridge', '/home/raisa/raisa-mobrob/install/reeman_bridge'), ('raisa_control', '/home/raisa/raisa-mobrob/install/raisa_control')])}
+[0.000646] (raisa_vision) JobStarted: {'identifier': 'raisa_vision'}
+[0.008671] (raisa_control) JobStarted: {'identifier': 'raisa_control'}
+[0.099189] (-) TimerEvent: {}
+[0.199583] (-) TimerEvent: {}
+[0.300169] (-) TimerEvent: {}
+[0.366032] (raisa_vision) Command: {'cmd': ['/usr/bin/python3', '-m', 'unittest', '-v'], 'cwd': '/home/raisa/raisa-mobrob/src/raisa_vision', 'env': {'USER': 'raisa', 'SSH_CLIENT': '192.168.200.186 55855 22', 'LC_TIME': 'id_ID.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/raisa/raisa-mobrob/install/reeman_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/raisa', 'OLDPWD': '/home/raisa', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'id_ID.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/raisa/raisa-mobrob/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'raisa', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '209', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'id_ID.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'id_ID.UTF-8', 'AMENT_PREFIX_PATH': '/home/raisa/raisa-mobrob/install/raisa_vision:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'id_ID.UTF-8', 'LC_MEASUREMENT': 'id_ID.UTF-8', 'LC_IDENTIFICATION': 'id_ID.UTF-8', 'PWD': '/home/raisa/raisa-mobrob/build/raisa_vision', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.200.186 55855 192.168.200.52 22', 'PYTHONPATH': '/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'id_ID.UTF-8', 'LC_PAPER': 'id_ID.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge', 'PYTHONDONTWRITEBYTECODE': '1'}, 'shell': False}
+[0.387264] (raisa_control) Command: {'cmd': ['/usr/bin/ctest', '-C', 'Release', '-D', 'ExperimentalTest', '--no-compress-output', '-V', '--force-new-ctest-process'], 'cwd': '/home/raisa/raisa-mobrob/build/raisa_control', 'env': OrderedDict([('USER', 'raisa'), ('SSH_CLIENT', '192.168.200.186 55855 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/raisa/raisa-mobrob/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '209'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('AMENT_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build/raisa_control'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.200.186 55855 192.168.200.52 22'), ('PYTHONPATH', '/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/vision_face')]), 'shell': False}
+[0.400084] (raisa_control) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini\n'}
+[0.402671] (-) TimerEvent: {}
+[0.402712] (raisa_control) StdoutLine: {'line': b'Parse Config file:/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini\n'}
+[0.402815] (raisa_control) StdoutLine: {'line': b'   Site: raisa-humanoid\n'}
+[0.402878] (raisa_control) StdoutLine: {'line': b'   Build name: (empty)\n'}
+[0.402934] (raisa_control) StdoutLine: {'line': b' Add coverage exclude regular expressions.\n'}
+[0.402991] (raisa_control) StdoutLine: {'line': b'Create new tag: 20261216-0932 - Experimental\n'}
+[0.405333] (raisa_control) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini\n'}
+[0.405426] (raisa_control) StdoutLine: {'line': b'Parse Config file:/home/raisa/raisa-mobrob/build/raisa_control/CTestConfiguration.ini\n'}
+[0.405498] (raisa_control) StdoutLine: {'line': b'Test project /home/raisa/raisa-mobrob/build/raisa_control\n'}
+[0.405569] (raisa_control) StdoutLine: {'line': b'Constructing a list of tests\n'}
+[0.405633] (raisa_control) StdoutLine: {'line': b'Done constructing a list of tests\n'}
+[0.405704] (raisa_control) StdoutLine: {'line': b'Updating test list for fixtures\n'}
+[0.405764] (raisa_control) StdoutLine: {'line': b'Added 0 tests to meet fixture requirements\n'}
+[0.405846] (raisa_control) StdoutLine: {'line': b'Checking test dependency graph...\n'}
+[0.405904] (raisa_control) StdoutLine: {'line': b'Checking test dependency graph end\n'}
+[0.407321] (raisa_control) StdoutLine: {'line': b'test 1\n'}
+[0.407425] (raisa_control) StdoutLine: {'line': b'    Start 1: test_vision\n'}
+[0.407490] (raisa_control) StdoutLine: {'line': b'\n'}
+[0.407555] (raisa_control) StdoutLine: {'line': b'1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_vision.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_vision" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml"\n'}
+[0.407623] (raisa_control) StdoutLine: {'line': b'1: Test timeout computed to be: 60\n'}
+[0.436384] (raisa_vision) StderrLine: {'line': b'\n'}
+[0.436936] (raisa_vision) StderrLine: {'line': b'----------------------------------------------------------------------\n'}
+[0.437025] (raisa_vision) StderrLine: {'line': b'Ran 0 tests in 0.000s\n'}
+[0.437092] (raisa_vision) StderrLine: {'line': b'\n'}
+[0.437154] (raisa_vision) StderrLine: {'line': b'OK\n'}
+[0.449686] (raisa_vision) CommandEnded: {'returncode': 0}
+[0.450115] (raisa_vision) JobEnded: {'identifier': 'raisa_vision', 'rc': 0}
+[0.504329] (-) TimerEvent: {}
+[0.516574] (raisa_control) StdoutLine: {'line': b"1: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':\n"}
+[0.517243] (raisa_control) StdoutLine: {'line': b'1:  - /home/raisa/raisa-mobrob/build/raisa_control/test_vision --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml\n'}
+[0.519204] (raisa_control) StdoutLine: {'line': b'1: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc\n'}
+[0.520117] (raisa_control) StdoutLine: {'line': b'1: [==========] Running 11 tests from 3 test suites.\n'}
+[0.520323] (raisa_control) StdoutLine: {'line': b'1: [----------] Global test environment set-up.\n'}
+[0.520857] (raisa_control) StdoutLine: {'line': b'1: [----------] 5 tests from vision\n'}
+[0.521388] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] vision.parsesCentreAndTopLeftBoxes\n'}
+[0.521476] (raisa_control) StdoutLine: {'line': b'1: [       OK ] vision.parsesCentreAndTopLeftBoxes (0 ms)\n'}
+[0.522101] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] vision.rejectsGarbageAndEmptyBoxes\n'}
+[0.522345] (raisa_control) StdoutLine: {'line': b'1: [       OK ] vision.rejectsGarbageAndEmptyBoxes (0 ms)\n'}
+[0.523049] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] vision.bearingSignAndScale\n'}
+[0.523419] (raisa_control) StdoutLine: {'line': b'1: [       OK ] vision.bearingSignAndScale (0 ms)\n'}
+[0.523493] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] vision.rangeFromFaceSize\n'}
+[0.523561] (raisa_control) StdoutLine: {'line': b'1: [       OK ] vision.rangeFromFaceSize (0 ms)\n'}
+[0.523631] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] vision.picksLockedThenMostCentral\n'}
+[0.523697] (raisa_control) StdoutLine: {'line': b'1: [       OK ] vision.picksLockedThenMostCentral (0 ms)\n'}
+[0.523760] (raisa_control) StdoutLine: {'line': b'1: [----------] 5 tests from vision (0 ms total)\n'}
+[0.523846] (raisa_control) StdoutLine: {'line': b'1: \n'}
+[0.523917] (raisa_control) StdoutLine: {'line': b'1: [----------] 3 tests from VisionFace\n'}
+[0.523984] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] VisionFace.BearingSignMatchesYaw\n'}
+[0.524049] (raisa_control) StdoutLine: {'line': b'1: [       OK ] VisionFace.BearingSignMatchesYaw (0 ms)\n'}
+[0.524114] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] VisionFace.DrivesOnlyInAutonomousStates\n'}
+[0.524180] (raisa_control) StdoutLine: {'line': b'1: [       OK ] VisionFace.DrivesOnlyInAutonomousStates (0 ms)\n'}
+[0.524313] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] VisionFace.OnTargetNeedsStateAndFreshFace\n'}
+[0.524401] (raisa_control) StdoutLine: {'line': b'1: [       OK ] VisionFace.OnTargetNeedsStateAndFreshFace (0 ms)\n'}
+[0.524460] (raisa_control) StdoutLine: {'line': b'1: [----------] 3 tests from VisionFace (0 ms total)\n'}
+[0.524514] (raisa_control) StdoutLine: {'line': b'1: \n'}
+[0.524595] (raisa_control) StdoutLine: {'line': b'1: [----------] 3 tests from VisionFaceCentered\n'}
+[0.524657] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] VisionFaceCentered.OnlyTheHorizontalOffsetCounts\n'}
+[0.524719] (raisa_control) StdoutLine: {'line': b'1: [       OK ] VisionFaceCentered.OnlyTheHorizontalOffsetCounts (0 ms)\n'}
+[0.525132] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] VisionFaceCentered.DistanceMustBeAligned\n'}
+[0.525221] (raisa_control) StdoutLine: {'line': b'1: [       OK ] VisionFaceCentered.DistanceMustBeAligned (0 ms)\n'}
+[0.525296] (raisa_control) StdoutLine: {'line': b'1: [ RUN      ] VisionFaceCentered.NeedsAFreshFace\n'}
+[0.525357] (raisa_control) StdoutLine: {'line': b'1: [       OK ] VisionFaceCentered.NeedsAFreshFace (0 ms)\n'}
+[0.525424] (raisa_control) StdoutLine: {'line': b'1: [----------] 3 tests from VisionFaceCentered (0 ms total)\n'}
+[0.525516] (raisa_control) StdoutLine: {'line': b'1: \n'}
+[0.525598] (raisa_control) StdoutLine: {'line': b'1: [----------] Global test environment tear-down\n'}
+[0.525682] (raisa_control) StdoutLine: {'line': b'1: [==========] 11 tests from 3 test suites ran. (0 ms total)\n'}
+[0.525764] (raisa_control) StdoutLine: {'line': b'1: [  PASSED  ] 11 tests.\n'}
+[0.529971] (raisa_control) StdoutLine: {'line': b'1: -- run_test.py: return code 0\n'}
+[0.531462] (raisa_control) StdoutLine: {'line': b"1: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml'\n"}
+[0.531697] (raisa_control) StdoutLine: {'line': b"1: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_vision.gtest.xml'\n"}
+[0.551409] (raisa_control) StdoutLine: {'line': b'1/5 Test #1: test_vision ......................   Passed    0.15 sec\n'}
+[0.556188] (raisa_control) StdoutLine: {'line': b'test 2\n'}
+[0.556472] (raisa_control) StdoutLine: {'line': b'    Start 2: test_fusion\n'}
+[0.556689] (raisa_control) StdoutLine: {'line': b'\n'}
+[0.556786] (raisa_control) StdoutLine: {'line': b'2: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_fusion.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_fusion" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml"\n'}
+[0.556872] (raisa_control) StdoutLine: {'line': b'2: Test timeout computed to be: 60\n'}
+[0.604424] (-) TimerEvent: {}
+[0.630951] (raisa_control) StdoutLine: {'line': b"2: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':\n"}
+[0.631676] (raisa_control) StdoutLine: {'line': b'2:  - /home/raisa/raisa-mobrob/build/raisa_control/test_fusion --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml\n'}
+[0.637004] (raisa_control) StdoutLine: {'line': b'2: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc\n'}
+[0.637088] (raisa_control) StdoutLine: {'line': b'2: [==========] Running 3 tests from 1 test suite.\n'}
+[0.637712] (raisa_control) StdoutLine: {'line': b'2: [----------] Global test environment set-up.\n'}
+[0.637897] (raisa_control) StdoutLine: {'line': b'2: [----------] 3 tests from fusion\n'}
+[0.637979] (raisa_control) StdoutLine: {'line': b'2: [ RUN      ] fusion.rangeAtBearingFindsNearestInWindow\n'}
+[0.638049] (raisa_control) StdoutLine: {'line': b'2: [       OK ] fusion.rangeAtBearingFindsNearestInWindow (0 ms)\n'}
+[0.638106] (raisa_control) StdoutLine: {'line': b'2: [ RUN      ] fusion.freeAheadConeAndBody\n'}
+[0.638884] (raisa_control) StdoutLine: {'line': b'2: [       OK ] fusion.freeAheadConeAndBody (0 ms)\n'}
+[0.639198] (raisa_control) StdoutLine: {'line': b'2: [ RUN      ] fusion.fuseRangeRejectsDisagreeingLidar\n'}
+[0.639424] (raisa_control) StdoutLine: {'line': b'2: [       OK ] fusion.fuseRangeRejectsDisagreeingLidar (0 ms)\n'}
+[0.639607] (raisa_control) StdoutLine: {'line': b'2: [----------] 3 tests from fusion (0 ms total)\n'}
+[0.639794] (raisa_control) StdoutLine: {'line': b'2: \n'}
+[0.639868] (raisa_control) StdoutLine: {'line': b'2: [----------] Global test environment tear-down\n'}
+[0.639929] (raisa_control) StdoutLine: {'line': b'2: [==========] 3 tests from 1 test suite ran. (2 ms total)\n'}
+[0.639993] (raisa_control) StdoutLine: {'line': b'2: [  PASSED  ] 3 tests.\n'}
+[0.640054] (raisa_control) StdoutLine: {'line': b'2: -- run_test.py: return code 0\n'}
+[0.640108] (raisa_control) StdoutLine: {'line': b"2: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml'\n"}
+[0.640173] (raisa_control) StdoutLine: {'line': b"2: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_fusion.gtest.xml'\n"}
+[0.652196] (raisa_control) StdoutLine: {'line': b'2/5 Test #2: test_fusion ......................   Passed    0.10 sec\n'}
+[0.652563] (raisa_control) StdoutLine: {'line': b'test 3\n'}
+[0.652693] (raisa_control) StdoutLine: {'line': b'    Start 3: test_servo\n'}
+[0.652741] (raisa_control) StdoutLine: {'line': b'\n'}
+[0.652795] (raisa_control) StdoutLine: {'line': b'3: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_servo.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_servo" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml"\n'}
+[0.652879] (raisa_control) StdoutLine: {'line': b'3: Test timeout computed to be: 60\n'}
+[0.704523] (-) TimerEvent: {}
+[0.732121] (raisa_control) StdoutLine: {'line': b"3: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':\n"}
+[0.732334] (raisa_control) StdoutLine: {'line': b'3:  - /home/raisa/raisa-mobrob/build/raisa_control/test_servo --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml\n'}
+[0.735266] (raisa_control) StdoutLine: {'line': b'3: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc\n'}
+[0.735828] (raisa_control) StdoutLine: {'line': b'3: [==========] Running 6 tests from 1 test suite.\n'}
+[0.735929] (raisa_control) StdoutLine: {'line': b'3: [----------] Global test environment set-up.\n'}
+[0.736003] (raisa_control) StdoutLine: {'line': b'3: [----------] 6 tests from servo\n'}
+[0.736070] (raisa_control) StdoutLine: {'line': b'3: [ RUN      ] servo.convergesToOneMetreAndHolds\n'}
+[0.736140] (raisa_control) StdoutLine: {'line': b'3: [       OK ] servo.convergesToOneMetreAndHolds (0 ms)\n'}
+[0.736212] (raisa_control) StdoutLine: {'line': b'3: [ RUN      ] servo.turnsBeforeDriving\n'}
+[0.736274] (raisa_control) StdoutLine: {'line': b'3: [       OK ] servo.turnsBeforeDriving (0 ms)\n'}
+[0.736416] (raisa_control) StdoutLine: {'line': b'3: [ RUN      ] servo.neverDrivesIntoSomethingClose\n'}
+[0.736478] (raisa_control) StdoutLine: {'line': b'3: [       OK ] servo.neverDrivesIntoSomethingClose (0 ms)\n'}
+[0.736542] (raisa_control) StdoutLine: {'line': b'3: [ RUN      ] servo.tooCloseDoesNotReverse\n'}
+[0.736634] (raisa_control) StdoutLine: {'line': b'3: [       OK ] servo.tooCloseDoesNotReverse (0 ms)\n'}
+[0.736721] (raisa_control) StdoutLine: {'line': b'3: [ RUN      ] servo.shortLossKeepsTurningLongLossStops\n'}
+[0.736817] (raisa_control) StdoutLine: {'line': b'3: [       OK ] servo.shortLossKeepsTurningLongLossStops (0 ms)\n'}
+[0.736906] (raisa_control) StdoutLine: {'line': b'3: [ RUN      ] servo.noRangeNoApproach\n'}
+[0.736986] (raisa_control) StdoutLine: {'line': b'3: [       OK ] servo.noRangeNoApproach (0 ms)\n'}
+[0.737055] (raisa_control) StdoutLine: {'line': b'3: [----------] 6 tests from servo (0 ms total)\n'}
+[0.737118] (raisa_control) StdoutLine: {'line': b'3: \n'}
+[0.737186] (raisa_control) StdoutLine: {'line': b'3: [----------] Global test environment tear-down\n'}
+[0.737248] (raisa_control) StdoutLine: {'line': b'3: [==========] 6 tests from 1 test suite ran. (0 ms total)\n'}
+[0.737316] (raisa_control) StdoutLine: {'line': b'3: [  PASSED  ] 6 tests.\n'}
+[0.737377] (raisa_control) StdoutLine: {'line': b'3: -- run_test.py: return code 0\n'}
+[0.737447] (raisa_control) StdoutLine: {'line': b"3: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml'\n"}
+[0.737521] (raisa_control) StdoutLine: {'line': b"3: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_servo.gtest.xml'\n"}
+[0.749738] (raisa_control) StdoutLine: {'line': b'3/5 Test #3: test_servo .......................   Passed    0.10 sec\n'}
+[0.749955] (raisa_control) StdoutLine: {'line': b'test 4\n'}
+[0.750037] (raisa_control) StdoutLine: {'line': b'    Start 4: test_center\n'}
+[0.750108] (raisa_control) StdoutLine: {'line': b'\n'}
+[0.750188] (raisa_control) StdoutLine: {'line': b'4: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_center.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_center" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml"\n'}
+[0.750281] (raisa_control) StdoutLine: {'line': b'4: Test timeout computed to be: 60\n'}
+[0.799563] (raisa_control) StdoutLine: {'line': b"4: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':\n"}
+[0.799732] (raisa_control) StdoutLine: {'line': b'4:  - /home/raisa/raisa-mobrob/build/raisa_control/test_center --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml\n'}
+[0.803006] (raisa_control) StdoutLine: {'line': b'4: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc\n'}
+[0.803150] (raisa_control) StdoutLine: {'line': b'4: [==========] Running 5 tests from 1 test suite.\n'}
+[0.803227] (raisa_control) StdoutLine: {'line': b'4: [----------] Global test environment set-up.\n'}
+[0.803296] (raisa_control) StdoutLine: {'line': b'4: [----------] 5 tests from CenterTest\n'}
+[0.804603] (-) TimerEvent: {}
+[0.806894] (raisa_control) StdoutLine: {'line': b'4: [ RUN      ] CenterTest.EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself\n'}
+[0.904727] (-) TimerEvent: {}
+[1.004918] (-) TimerEvent: {}
+[1.105097] (-) TimerEvent: {}
+[1.205305] (-) TimerEvent: {}
+[1.305541] (-) TimerEvent: {}
+[1.405702] (-) TimerEvent: {}
+[1.505954] (-) TimerEvent: {}
+[1.606172] (-) TimerEvent: {}
+[1.706347] (-) TimerEvent: {}
+[1.806528] (-) TimerEvent: {}
+[1.906746] (-) TimerEvent: {}
+[2.006956] (-) TimerEvent: {}
+[2.107169] (-) TimerEvent: {}
+[2.207374] (-) TimerEvent: {}
+[2.307562] (-) TimerEvent: {}
+[2.407787] (-) TimerEvent: {}
+[2.507964] (-) TimerEvent: {}
+[2.608187] (-) TimerEvent: {}
+[2.708365] (-) TimerEvent: {}
+[2.808627] (-) TimerEvent: {}
+[2.908821] (-) TimerEvent: {}
+[3.009016] (-) TimerEvent: {}
+[3.109245] (-) TimerEvent: {}
+[3.209447] (-) TimerEvent: {}
+[3.309652] (-) TimerEvent: {}
+[3.409858] (-) TimerEvent: {}
+[3.510034] (-) TimerEvent: {}
+[3.610260] (-) TimerEvent: {}
+[3.710451] (-) TimerEvent: {}
+[3.810675] (-) TimerEvent: {}
+[3.819094] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413570.079352976] [raisa_controller]: centeringFace: source=vision_face, hold 0.5 s, timeout 5 s\n'}
+[3.819422] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413570.079708688] [raisa_controller]: centeringFace: vision_face drives (autonomous)\n'}
+[3.819499] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413570.079737002] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)\n'}
+[3.910790] (-) TimerEvent: {}
+[4.010985] (-) TimerEvent: {}
+[4.111167] (-) TimerEvent: {}
+[4.211383] (-) TimerEvent: {}
+[4.311568] (-) TimerEvent: {}
+[4.322518] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413570.582763306] [raisa_controller]: CENTERING SUCCES !!\n'}
+[4.411690] (-) TimerEvent: {}
+[4.511968] (-) TimerEvent: {}
+[4.612191] (-) TimerEvent: {}
+[4.712392] (-) TimerEvent: {}
+[4.812626] (-) TimerEvent: {}
+[4.837493] (raisa_control) StdoutLine: {'line': b'4: [       OK ] CenterTest.EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself (4030 ms)\n'}
+[4.837667] (raisa_control) StdoutLine: {'line': b'4: [ RUN      ] CenterTest.DoneNeedsTheHorizontalOffsetAndTheDistanceNotTheStateString\n'}
+[4.912716] (-) TimerEvent: {}
+[5.012910] (-) TimerEvent: {}
+[5.113099] (-) TimerEvent: {}
+[5.213321] (-) TimerEvent: {}
+[5.313515] (-) TimerEvent: {}
+[5.413779] (-) TimerEvent: {}
+[5.513972] (-) TimerEvent: {}
+[5.614229] (-) TimerEvent: {}
+[5.714434] (-) TimerEvent: {}
+[5.814673] (-) TimerEvent: {}
+[5.914848] (-) TimerEvent: {}
+[6.015066] (-) TimerEvent: {}
+[6.115264] (-) TimerEvent: {}
+[6.215497] (-) TimerEvent: {}
+[6.315685] (-) TimerEvent: {}
+[6.415916] (-) TimerEvent: {}
+[6.516114] (-) TimerEvent: {}
+[6.616350] (-) TimerEvent: {}
+[6.716614] (-) TimerEvent: {}
+[6.816895] (-) TimerEvent: {}
+[6.917153] (-) TimerEvent: {}
+[7.017427] (-) TimerEvent: {}
+[7.117679] (-) TimerEvent: {}
+[7.217946] (-) TimerEvent: {}
+[7.318200] (-) TimerEvent: {}
+[7.418467] (-) TimerEvent: {}
+[7.518698] (-) TimerEvent: {}
+[7.618939] (-) TimerEvent: {}
+[7.719181] (-) TimerEvent: {}
+[7.819461] (-) TimerEvent: {}
+[7.845517] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413574.105660243] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s\n'}
+[7.845675] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413574.105962698] [raisa_controller]: centeringFace: vision_face drives (autonomous)\n'}
+[7.845746] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413574.105981725] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)\n'}
+[7.919612] (-) TimerEvent: {}
+[8.019859] (-) TimerEvent: {}
+[8.120092] (-) TimerEvent: {}
+[8.220334] (-) TimerEvent: {}
+[8.320591] (-) TimerEvent: {}
+[8.420828] (-) TimerEvent: {}
+[8.521253] (-) TimerEvent: {}
+[8.621510] (-) TimerEvent: {}
+[8.721783] (-) TimerEvent: {}
+[8.822077] (-) TimerEvent: {}
+[8.922284] (-) TimerEvent: {}
+[9.022719] (-) TimerEvent: {}
+[9.052946] (raisa_control) StdoutLine: {'line': b'4: [ERROR] [1797413575.313270205] [raisa_controller]: centeringFace: no face engaged in 1 s\n'}
+[9.122862] (-) TimerEvent: {}
+[9.223166] (-) TimerEvent: {}
+[9.323456] (-) TimerEvent: {}
+[9.424862] (-) TimerEvent: {}
+[9.525088] (-) TimerEvent: {}
+[9.625325] (-) TimerEvent: {}
+[9.725530] (-) TimerEvent: {}
+[9.825773] (-) TimerEvent: {}
+[9.925963] (-) TimerEvent: {}
+[10.026168] (-) TimerEvent: {}
+[10.126392] (-) TimerEvent: {}
+[10.226587] (-) TimerEvent: {}
+[10.326806] (-) TimerEvent: {}
+[10.427011] (-) TimerEvent: {}
+[10.527229] (-) TimerEvent: {}
+[10.627427] (-) TimerEvent: {}
+[10.727606] (-) TimerEvent: {}
+[10.827795] (-) TimerEvent: {}
+[10.928018] (-) TimerEvent: {}
+[11.028260] (-) TimerEvent: {}
+[11.128460] (-) TimerEvent: {}
+[11.228687] (-) TimerEvent: {}
+[11.328854] (-) TimerEvent: {}
+[11.429064] (-) TimerEvent: {}
+[11.529266] (-) TimerEvent: {}
+[11.629474] (-) TimerEvent: {}
+[11.729689] (-) TimerEvent: {}
+[11.829902] (-) TimerEvent: {}
+[11.930241] (-) TimerEvent: {}
+[12.030451] (-) TimerEvent: {}
+[12.080799] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413578.341062824] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s\n'}
+[12.081083] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413578.341383840] [raisa_controller]: centeringFace: vision_face drives (autonomous)\n'}
+[12.081160] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413578.341437864] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)\n'}
+[12.130563] (-) TimerEvent: {}
+[12.230825] (-) TimerEvent: {}
+[12.331025] (-) TimerEvent: {}
+[12.431269] (-) TimerEvent: {}
+[12.531466] (-) TimerEvent: {}
+[12.631672] (-) TimerEvent: {}
+[12.731826] (-) TimerEvent: {}
+[12.832041] (-) TimerEvent: {}
+[12.932404] (-) TimerEvent: {}
+[13.032793] (-) TimerEvent: {}
+[13.132960] (-) TimerEvent: {}
+[13.233162] (-) TimerEvent: {}
+[13.291819] (raisa_control) StdoutLine: {'line': b'4: [ERROR] [1797413579.549642016] [raisa_controller]: centeringFace: no face engaged in 1 s\n'}
+[13.333257] (-) TimerEvent: {}
+[13.433470] (-) TimerEvent: {}
+[13.533668] (-) TimerEvent: {}
+[13.633844] (-) TimerEvent: {}
+[13.734018] (-) TimerEvent: {}
+[13.834193] (-) TimerEvent: {}
+[13.934391] (-) TimerEvent: {}
+[14.034598] (-) TimerEvent: {}
+[14.134786] (-) TimerEvent: {}
+[14.234967] (-) TimerEvent: {}
+[14.335249] (-) TimerEvent: {}
+[14.435467] (-) TimerEvent: {}
+[14.535675] (-) TimerEvent: {}
+[14.635853] (-) TimerEvent: {}
+[14.736028] (-) TimerEvent: {}
+[14.836209] (-) TimerEvent: {}
+[14.936414] (-) TimerEvent: {}
+[15.036636] (-) TimerEvent: {}
+[15.136839] (-) TimerEvent: {}
+[15.237014] (-) TimerEvent: {}
+[15.337221] (-) TimerEvent: {}
+[15.437436] (-) TimerEvent: {}
+[15.537639] (-) TimerEvent: {}
+[15.637867] (-) TimerEvent: {}
+[15.738044] (-) TimerEvent: {}
+[15.838238] (-) TimerEvent: {}
+[15.938424] (-) TimerEvent: {}
+[16.038635] (-) TimerEvent: {}
+[16.138819] (-) TimerEvent: {}
+[16.238994] (-) TimerEvent: {}
+[16.306551] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413582.566843002] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 3 s\n'}
+[16.306816] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413582.567146514] [raisa_controller]: centeringFace: vision_face drives (autonomous)\n'}
+[16.306899] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413582.567161884] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)\n'}
+[16.339078] (-) TimerEvent: {}
+[16.439259] (-) TimerEvent: {}
+[16.539436] (-) TimerEvent: {}
+[16.608906] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413582.869205316] [raisa_controller]: CENTERING SUCCES !!\n'}
+[16.622916] (raisa_control) StdoutLine: {'line': b'4: [       OK ] CenterTest.DoneNeedsTheHorizontalOffsetAndTheDistanceNotTheStateString (11786 ms)\n'}
+[16.623307] (raisa_control) StdoutLine: {'line': b'4: [ RUN      ] CenterTest.TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff\n'}
+[16.639533] (-) TimerEvent: {}
+[16.739738] (-) TimerEvent: {}
+[16.839929] (-) TimerEvent: {}
+[16.940135] (-) TimerEvent: {}
+[17.040337] (-) TimerEvent: {}
+[17.140505] (-) TimerEvent: {}
+[17.240705] (-) TimerEvent: {}
+[17.340888] (-) TimerEvent: {}
+[17.441077] (-) TimerEvent: {}
+[17.541267] (-) TimerEvent: {}
+[17.641444] (-) TimerEvent: {}
+[17.741622] (-) TimerEvent: {}
+[17.841839] (-) TimerEvent: {}
+[17.942137] (-) TimerEvent: {}
+[18.042368] (-) TimerEvent: {}
+[18.142657] (-) TimerEvent: {}
+[18.244225] (-) TimerEvent: {}
+[18.346819] (-) TimerEvent: {}
+[18.447416] (-) TimerEvent: {}
+[18.547666] (-) TimerEvent: {}
+[18.647825] (-) TimerEvent: {}
+[18.748013] (-) TimerEvent: {}
+[18.848193] (-) TimerEvent: {}
+[18.948377] (-) TimerEvent: {}
+[19.048614] (-) TimerEvent: {}
+[19.148804] (-) TimerEvent: {}
+[19.249016] (-) TimerEvent: {}
+[19.349228] (-) TimerEvent: {}
+[19.449433] (-) TimerEvent: {}
+[19.549649] (-) TimerEvent: {}
+[19.631796] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413585.891928483] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 2 s\n'}
+[19.631954] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413585.892201006] [raisa_controller]: centeringFace: vision_face drives (autonomous)\n'}
+[19.632024] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413585.892222602] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)\n'}
+[19.649768] (-) TimerEvent: {}
+[19.749947] (-) TimerEvent: {}
+[19.850184] (-) TimerEvent: {}
+[19.950374] (-) TimerEvent: {}
+[20.050588] (-) TimerEvent: {}
+[20.150777] (-) TimerEvent: {}
+[20.250975] (-) TimerEvent: {}
+[20.351204] (-) TimerEvent: {}
+[20.451410] (-) TimerEvent: {}
+[20.551591] (-) TimerEvent: {}
+[20.651768] (-) TimerEvent: {}
+[20.751952] (-) TimerEvent: {}
+[20.852173] (-) TimerEvent: {}
+[20.952371] (-) TimerEvent: {}
+[21.052585] (-) TimerEvent: {}
+[21.141936] (raisa_control) StdoutLine: {'line': b'4: [ERROR] [1797413587.402160847] [raisa_controller]: centeringFace: no face engaged in 2 s\n'}
+[21.152695] (-) TimerEvent: {}
+[21.155163] (raisa_control) StdoutLine: {'line': b'4: [       OK ] CenterTest.TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff (4532 ms)\n'}
+[21.155413] (raisa_control) StdoutLine: {'line': b'4: [ RUN      ] CenterTest.LostFaceDoesNotCountAsEngaged\n'}
+[21.252841] (-) TimerEvent: {}
+[21.353025] (-) TimerEvent: {}
+[21.453230] (-) TimerEvent: {}
+[21.553450] (-) TimerEvent: {}
+[21.653634] (-) TimerEvent: {}
+[21.753839] (-) TimerEvent: {}
+[21.854028] (-) TimerEvent: {}
+[21.954224] (-) TimerEvent: {}
+[22.054578] (-) TimerEvent: {}
+[22.154784] (-) TimerEvent: {}
+[22.254995] (-) TimerEvent: {}
+[22.356725] (-) TimerEvent: {}
+[22.456938] (-) TimerEvent: {}
+[22.557143] (-) TimerEvent: {}
+[22.657340] (-) TimerEvent: {}
+[22.757527] (-) TimerEvent: {}
+[22.857780] (-) TimerEvent: {}
+[22.957963] (-) TimerEvent: {}
+[23.058160] (-) TimerEvent: {}
+[23.158331] (-) TimerEvent: {}
+[23.258515] (-) TimerEvent: {}
+[23.358708] (-) TimerEvent: {}
+[23.459010] (-) TimerEvent: {}
+[23.559207] (-) TimerEvent: {}
+[23.659392] (-) TimerEvent: {}
+[23.759598] (-) TimerEvent: {}
+[23.859821] (-) TimerEvent: {}
+[23.959994] (-) TimerEvent: {}
+[24.060216] (-) TimerEvent: {}
+[24.160605] (-) TimerEvent: {}
+[24.163529] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413590.423756922] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s\n'}
+[24.163886] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413590.424235717] [raisa_controller]: centeringFace: vision_face drives (autonomous)\n'}
+[24.164007] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413590.424260961] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)\n'}
+[24.260712] (-) TimerEvent: {}
+[24.361057] (-) TimerEvent: {}
+[24.461249] (-) TimerEvent: {}
+[24.561433] (-) TimerEvent: {}
+[24.661652] (-) TimerEvent: {}
+[24.761859] (-) TimerEvent: {}
+[24.862042] (-) TimerEvent: {}
+[24.962245] (-) TimerEvent: {}
+[25.062457] (-) TimerEvent: {}
+[25.162674] (-) TimerEvent: {}
+[25.262985] (-) TimerEvent: {}
+[25.363212] (-) TimerEvent: {}
+[25.371173] (raisa_control) StdoutLine: {'line': b'4: [ERROR] [1797413591.631418039] [raisa_controller]: centeringFace: no face engaged in 1 s\n'}
+[25.381944] (raisa_control) StdoutLine: {'line': b'4: [       OK ] CenterTest.LostFaceDoesNotCountAsEngaged (4227 ms)\n'}
+[25.382117] (raisa_control) StdoutLine: {'line': b'4: [ RUN      ] CenterTest.NoVisionFaceAtAllTimesOut\n'}
+[25.385737] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413591.646063408] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s\n'}
+[25.385881] (raisa_control) StdoutLine: {'line': b'4: [INFO] [1797413591.646177670] [raisa_controller]: centeringFace: no vision_face/state (is vision_face running?)\n'}
+[25.463330] (-) TimerEvent: {}
+[25.563517] (-) TimerEvent: {}
+[25.663730] (-) TimerEvent: {}
+[25.763908] (-) TimerEvent: {}
+[25.864107] (-) TimerEvent: {}
+[25.964326] (-) TimerEvent: {}
+[26.064529] (-) TimerEvent: {}
+[26.164735] (-) TimerEvent: {}
+[26.264928] (-) TimerEvent: {}
+[26.365123] (-) TimerEvent: {}
+[26.386069] (raisa_control) StdoutLine: {'line': b'4: [ERROR] [1797413592.646298117] [raisa_controller]: centeringFace: no face engaged in 1 s\n'}
+[26.388138] (raisa_control) StdoutLine: {'line': b'4: [       OK ] CenterTest.NoVisionFaceAtAllTimesOut (1006 ms)\n'}
+[26.388404] (raisa_control) StdoutLine: {'line': b'4: [----------] 5 tests from CenterTest (25581 ms total)\n'}
+[26.388569] (raisa_control) StdoutLine: {'line': b'4: \n'}
+[26.388640] (raisa_control) StdoutLine: {'line': b'4: [----------] Global test environment tear-down\n'}
+[26.388708] (raisa_control) StdoutLine: {'line': b'4: [==========] 5 tests from 1 test suite ran. (25585 ms total)\n'}
+[26.388782] (raisa_control) StdoutLine: {'line': b'4: [  PASSED  ] 5 tests.\n'}
+[26.465221] (-) TimerEvent: {}
+[26.490786] (raisa_control) StdoutLine: {'line': b'4: -- run_test.py: return code 0\n'}
+[26.491037] (raisa_control) StdoutLine: {'line': b"4: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml'\n"}
+[26.491185] (raisa_control) StdoutLine: {'line': b"4: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml'\n"}
+[26.498766] (raisa_control) StdoutLine: {'line': b'4/5 Test #4: test_center ......................   Passed   25.75 sec\n'}
+[26.498971] (raisa_control) StdoutLine: {'line': b'test 5\n'}
+[26.499033] (raisa_control) StdoutLine: {'line': b'    Start 5: test_gesture\n'}
+[26.499126] (raisa_control) StdoutLine: {'line': b'\n'}
+[26.499193] (raisa_control) StdoutLine: {'line': b'5: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_gesture.gtest.xml" "--package-name" "raisa_control" "--output-file" "/home/raisa/raisa-mobrob/build/raisa_control/ament_cmake_gtest/test_gesture.txt" "--command" "/home/raisa/raisa-mobrob/build/raisa_control/test_gesture" "--gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_gesture.gtest.xml"\n'}
+[26.499272] (raisa_control) StdoutLine: {'line': b'5: Test timeout computed to be: 60\n'}
+[26.545764] (raisa_control) StdoutLine: {'line': b"5: -- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':\n"}
+[26.545971] (raisa_control) StdoutLine: {'line': b'5:  - /home/raisa/raisa-mobrob/build/raisa_control/test_gesture --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_gesture.gtest.xml\n'}
+[26.547877] (raisa_control) StdoutLine: {'line': b'5: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc\n'}
+[26.548126] (raisa_control) StdoutLine: {'line': b'5: [==========] Running 3 tests from 1 test suite.\n'}
+[26.548200] (raisa_control) StdoutLine: {'line': b'5: [----------] Global test environment set-up.\n'}
+[26.548240] (raisa_control) StdoutLine: {'line': b'5: [----------] 3 tests from GestureTest\n'}
+[26.548277] (raisa_control) StdoutLine: {'line': b'5: [ RUN      ] GestureTest.ParseJson\n'}
+[26.548313] (raisa_control) StdoutLine: {'line': b'5: [       OK ] GestureTest.ParseJson (0 ms)\n'}
+[26.548377] (raisa_control) StdoutLine: {'line': b'5: [ RUN      ] GestureTest.TriggerHoldReleaseAndCooldown\n'}
+[26.548857] (raisa_control) StdoutLine: {'line': b'5: [       OK ] GestureTest.TriggerHoldReleaseAndCooldown (0 ms)\n'}
+[26.549093] (raisa_control) StdoutLine: {'line': b'5: [ RUN      ] GestureTest.ResolveAction\n'}
+[26.549187] (raisa_control) StdoutLine: {'line': b'5: [       OK ] GestureTest.ResolveAction (0 ms)\n'}
+[26.549315] (raisa_control) StdoutLine: {'line': b'5: [----------] 3 tests from GestureTest (0 ms total)\n'}
+[26.549379] (raisa_control) StdoutLine: {'line': b'5: \n'}
+[26.549442] (raisa_control) StdoutLine: {'line': b'5: [----------] Global test environment tear-down\n'}
+[26.549502] (raisa_control) StdoutLine: {'line': b'5: [==========] 3 tests from 1 test suite ran. (0 ms total)\n'}
+[26.549568] (raisa_control) StdoutLine: {'line': b'5: [  PASSED  ] 3 tests.\n'}
+[26.549635] (raisa_control) StdoutLine: {'line': b'5: -- run_test.py: return code 0\n'}
+[26.549692] (raisa_control) StdoutLine: {'line': b"5: -- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_gesture.gtest.xml'\n"}
+[26.549742] (raisa_control) StdoutLine: {'line': b"5: -- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_gesture.gtest.xml'\n"}
+[26.559171] (raisa_control) StdoutLine: {'line': b'5/5 Test #5: test_gesture .....................   Passed    0.06 sec\n'}
+[26.559622] (raisa_control) StdoutLine: {'line': b'\n'}
+[26.559730] (raisa_control) StdoutLine: {'line': b'100% tests passed, 0 tests failed out of 5\n'}
+[26.559808] (raisa_control) StdoutLine: {'line': b'\n'}
+[26.559873] (raisa_control) StdoutLine: {'line': b'Label Time Summary:\n'}
+[26.559934] (raisa_control) StdoutLine: {'line': b'gtest    =  26.15 sec*proc (5 tests)\n'}
+[26.560005] (raisa_control) StdoutLine: {'line': b'\n'}
+[26.560066] (raisa_control) StdoutLine: {'line': b'Total Test time (real) =  26.16 sec\n'}
+[26.561890] (raisa_control) CommandEnded: {'returncode': 0}
+[26.562190] (raisa_control) JobEnded: {'identifier': 'raisa_control', 'rc': 0}
+[26.562742] (-) EventReactorShutdown: {}

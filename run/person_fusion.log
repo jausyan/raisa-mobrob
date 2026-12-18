@@ -1,0 +1,381 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1797580441.084541   22534 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1797580441.093427   22537 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1797580441.111876   22540 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1797580441.119150   22529 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+[INFO] [1797580441.128830753] [person_fusion_node]: person_fusion_node: mode=url source=http://127.0.0.1:8090/mjpeg mirrored=True laser=reeman/laser_points pose=reeman/pose cone=+-35.0 deg range=[0.25, 4.00]m require_both=True
+W0000 00:00:1797580441.139735   22529 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1797580441.238302   22529 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+[INFO] [1797580441.245037086] [person_fusion_node]: front clear
+[INFO] [1797580441.355845643] [person_fusion_node]: PERSON IN FRONT: dist=1.97 m bearing=+31.0 deg src=pose conf=0.93 lidar_pts=2
+[INFO] [1797580459.733262125] [person_fusion_node]: front clear
+[INFO] [1797580459.999832198] [person_fusion_node]: PERSON IN FRONT: dist=3.33 m bearing=+0.3 deg src=pose conf=0.97 lidar_pts=2
+[INFO] [1797580467.230359937] [person_fusion_node]: front clear
+[INFO] [1797580469.619629546] [person_fusion_node]: PERSON IN FRONT: dist=3.30 m bearing=+0.2 deg src=pose conf=0.96 lidar_pts=2
+[INFO] [1797580471.617741139] [person_fusion_node]: front clear
+[INFO] [1797580476.231337588] [person_fusion_node]: PERSON IN FRONT: dist=3.30 m bearing=+0.2 deg src=pose conf=0.93 lidar_pts=2
+[INFO] [1797580496.607757045] [person_fusion_node]: front clear
+[INFO] [1797580498.738171460] [person_fusion_node]: PERSON IN FRONT: dist=3.33 m bearing=+0.5 deg src=pose conf=0.94 lidar_pts=2
+[INFO] [1797580505.617479326] [person_fusion_node]: front clear
+[INFO] [1797580505.868437557] [person_fusion_node]: PERSON IN FRONT: dist=3.37 m bearing=+27.3 deg src=pose conf=0.94 lidar_pts=5
+[INFO] [1797580507.731874101] [person_fusion_node]: front clear
+[INFO] [1797580508.863562384] [person_fusion_node]: PERSON IN FRONT: dist=3.30 m bearing=+0.2 deg src=pose conf=0.93 lidar_pts=2
+[INFO] [1797580566.991693991] [person_fusion_node]: front clear
+[INFO] [1797580567.612517723] [person_fusion_node]: PERSON IN FRONT: dist=3.33 m bearing=+0.5 deg src=pose conf=0.83 lidar_pts=2
+[INFO] [1797580568.864465049] [person_fusion_node]: front clear
+[INFO] [1797580572.981927804] [person_fusion_node]: PERSON IN FRONT: dist=3.29 m bearing=+0.1 deg src=pose conf=0.94 lidar_pts=2
+[INFO] [1797580619.739416282] [person_fusion_node]: front clear
+[INFO] [1797580620.002021878] [person_fusion_node]: PERSON IN FRONT: dist=3.33 m bearing=+0.5 deg src=pose conf=0.95 lidar_pts=2
+[INFO] [1797580620.489620429] [person_fusion_node]: front clear
+[INFO] [1797580621.009217711] [person_fusion_node]: PERSON IN FRONT: dist=3.36 m bearing=+27.1 deg src=pose conf=0.90 lidar_pts=5
+[INFO] [1797580633.227547314] [person_fusion_node]: front clear
+[INFO] [1797580633.618910673] [person_fusion_node]: PERSON IN FRONT: dist=0.55 m bearing=-32.5 deg src=pose+face conf=0.93 lidar_pts=31
+[INFO] [1797580646.102632244] [person_fusion_node]: front clear
+[INFO] [1797580661.240805399] [person_fusion_node]: PERSON IN FRONT: dist=3.37 m bearing=+27.4 deg src=pose conf=0.86 lidar_pts=5
+[INFO] [1797580666.358386463] [person_fusion_node]: front clear
+[INFO] [1797580666.609389620] [person_fusion_node]: PERSON IN FRONT: dist=2.85 m bearing=+34.1 deg src=pose conf=0.91 lidar_pts=3
+[INFO] [1797580703.995889272] [person_fusion_node]: front clear
+[INFO] [1797580704.358773742] [person_fusion_node]: PERSON IN FRONT: dist=2.58 m bearing=+23.2 deg src=pose conf=0.90 lidar_pts=2
+[INFO] [1797580706.730864040] [person_fusion_node]: front clear
+[INFO] [1797580706.983421797] [person_fusion_node]: PERSON IN FRONT: dist=2.87 m bearing=+32.5 deg src=pose conf=0.96 lidar_pts=3
+[INFO] [1797580707.488081875] [person_fusion_node]: front clear
+[INFO] [1797580710.359995394] [person_fusion_node]: PERSON IN FRONT: dist=2.84 m bearing=+32.1 deg src=pose conf=0.91 lidar_pts=3
+[INFO] [1797580735.734219819] [person_fusion_node]: front clear
+[INFO] [1797580736.610004922] [person_fusion_node]: PERSON IN FRONT: dist=0.77 m bearing=+23.3 deg src=pose conf=0.91 lidar_pts=10
+[INFO] [1797580751.485702598] [person_fusion_node]: front clear
+[INFO] [1797580754.357595041] [person_fusion_node]: PERSON IN FRONT: dist=1.12 m bearing=-39.4 deg src=face conf=0.79 lidar_pts=11
+[INFO] [1797580761.988021387] [person_fusion_node]: front clear
+[INFO] [1797580763.485918440] [person_fusion_node]: PERSON IN FRONT: dist=2.41 m bearing=-10.5 deg src=face conf=0.61 lidar_pts=11
+[INFO] [1797580764.236741248] [person_fusion_node]: front clear
+[INFO] [1797580764.857335762] [person_fusion_node]: PERSON IN FRONT: dist=3.17 m bearing=-3.1 deg src=pose conf=0.92 lidar_pts=6
+[INFO] [1797580765.993436088] [person_fusion_node]: front clear
+[INFO] [1797580768.232552075] [person_fusion_node]: PERSON IN FRONT: dist=3.33 m bearing=+26.8 deg src=pose conf=0.97 lidar_pts=2
+[INFO] [1797580795.731445103] [person_fusion_node]: front clear
+[INFO] [1797580796.612590977] [person_fusion_node]: PERSON IN FRONT: dist=2.03 m bearing=+32.9 deg src=pose conf=0.89 lidar_pts=4
+[INFO] [1797580819.002941449] [person_fusion_node]: front clear
+[INFO] [1797580819.362342288] [person_fusion_node]: PERSON IN FRONT: dist=1.96 m bearing=+29.1 deg src=pose conf=0.90 lidar_pts=4
+[INFO] [1797580848.697481007] [person_fusion_node]: front clear
+[INFO] [1797580848.869503172] [person_fusion_node]: PERSON IN FRONT: dist=1.68 m bearing=-3.6 deg src=pose+face conf=0.94 lidar_pts=9
+[INFO] [1797580890.489667366] [person_fusion_node]: front clear
+[INFO] [1797580893.110125336] [person_fusion_node]: PERSON IN FRONT: dist=3.76 m bearing=+23.2 deg src=pose conf=0.92 lidar_pts=7
+[INFO] [1797580908.605364490] [person_fusion_node]: front clear
+[INFO] [1797580914.107388339] [person_fusion_node]: PERSON IN FRONT: dist=3.27 m bearing=+19.6 deg src=pose conf=0.92 lidar_pts=7
+[INFO] [1797580914.733137626] [person_fusion_node]: front clear
+[INFO] [1797580936.235266063] [person_fusion_node]: PERSON IN FRONT: dist=3.70 m bearing=-3.1 deg src=pose+face conf=0.95 lidar_pts=3
+[INFO] [1797580991.987090236] [person_fusion_node]: front clear
+[INFO] [1797580999.860047223] [person_fusion_node]: PERSON IN FRONT: dist=3.73 m bearing=-24.9 deg src=pose+face conf=0.95 lidar_pts=3
+[INFO] [1797581002.109659780] [person_fusion_node]: front clear
+[INFO] [1797581004.106993013] [person_fusion_node]: PERSON IN FRONT: dist=2.94 m bearing=+27.7 deg src=pose conf=0.96 lidar_pts=10
+[INFO] [1797581026.983406748] [person_fusion_node]: front clear
+[INFO] [1797581029.358593655] [person_fusion_node]: PERSON IN FRONT: dist=2.23 m bearing=+43.1 deg src=pose conf=0.90 lidar_pts=7
+[INFO] [1797581088.980126022] [person_fusion_node]: front clear
+[INFO] [1797581090.610906399] [person_fusion_node]: PERSON IN FRONT: dist=2.42 m bearing=-18.7 deg src=pose conf=0.78 lidar_pts=9
+[INFO] [1797581094.505050414] [person_fusion_node]: front clear
+[INFO] [1797581094.733956360] [person_fusion_node]: PERSON IN FRONT: dist=1.79 m bearing=-1.2 deg src=pose conf=0.98 lidar_pts=5
+[INFO] [1797581095.369143019] [person_fusion_node]: front clear
+[INFO] [1797581096.232998840] [person_fusion_node]: PERSON IN FRONT: dist=1.89 m bearing=+14.7 deg src=pose+face conf=0.98 lidar_pts=16
+[INFO] [1797581122.606122663] [person_fusion_node]: front clear
+[INFO] [1797581123.235524556] [person_fusion_node]: PERSON IN FRONT: dist=2.00 m bearing=-40.3 deg src=pose conf=0.83 lidar_pts=7
+[INFO] [1797581124.001809803] [person_fusion_node]: front clear
+[INFO] [1797581132.861666135] [person_fusion_node]: PERSON IN FRONT: dist=1.28 m bearing=-26.9 deg src=pose conf=0.83 lidar_pts=12
+[INFO] [1797581134.482550969] [person_fusion_node]: front clear
+[INFO] [1797581150.108076933] [person_fusion_node]: PERSON IN FRONT: dist=2.71 m bearing=+43.1 deg src=pose conf=0.84 lidar_pts=14
+[INFO] [1797581152.990744172] [person_fusion_node]: front clear
+[INFO] [1797581153.362703410] [person_fusion_node]: PERSON IN FRONT: dist=1.13 m bearing=-25.8 deg src=pose+face conf=0.93 lidar_pts=10
+[INFO] [1797581161.236609490] [person_fusion_node]: front clear
+[INFO] [1797581166.231757751] [person_fusion_node]: PERSON IN FRONT: dist=2.40 m bearing=+2.8 deg src=pose conf=0.96 lidar_pts=16
+[INFO] [1797581173.361366874] [person_fusion_node]: front clear
+[INFO] [1797581173.620411329] [person_fusion_node]: PERSON IN FRONT: dist=1.70 m bearing=+28.9 deg src=pose+face conf=0.99 lidar_pts=23
+[INFO] [1797581174.107097343] [person_fusion_node]: front clear
+[INFO] [1797581175.236450161] [person_fusion_node]: PERSON IN FRONT: dist=3.97 m bearing=+6.1 deg src=pose conf=0.99 lidar_pts=3
+[INFO] [1797581186.864462170] [person_fusion_node]: front clear
+[INFO] [1797581187.236521252] [person_fusion_node]: PERSON IN FRONT: dist=3.94 m bearing=+1.0 deg src=pose conf=0.83 lidar_pts=2
+[INFO] [1797581206.980762767] [person_fusion_node]: front clear
+[INFO] [1797581208.112898313] [person_fusion_node]: PERSON IN FRONT: dist=2.59 m bearing=-28.0 deg src=pose conf=0.88 lidar_pts=10
+[INFO] [1797581211.864537556] [person_fusion_node]: front clear
+[INFO] [1797581213.357840552] [person_fusion_node]: PERSON IN FRONT: dist=0.66 m bearing=-32.5 deg src=pose conf=0.90 lidar_pts=15
+[INFO] [1797581215.487159847] [person_fusion_node]: front clear
+[INFO] [1797581215.869089004] [person_fusion_node]: PERSON IN FRONT: dist=0.87 m bearing=-6.0 deg src=pose+face conf=0.96 lidar_pts=31
+[INFO] [1797581258.483551415] [person_fusion_node]: front clear
+[INFO] [1797581261.982074444] [person_fusion_node]: PERSON IN FRONT: dist=1.21 m bearing=+15.9 deg src=pose conf=0.88 lidar_pts=15
+[INFO] [1797581263.851858735] [person_fusion_node]: front clear
+[INFO] [1797581265.736834068] [person_fusion_node]: PERSON IN FRONT: dist=3.87 m bearing=+36.4 deg src=pose conf=0.94 lidar_pts=3
+[INFO] [1797581267.229413104] [person_fusion_node]: front clear
+[INFO] [1797581274.607336077] [person_fusion_node]: PERSON IN FRONT: dist=3.93 m bearing=+29.1 deg src=pose conf=0.96 lidar_pts=3
+[INFO] [1797581289.856573023] [person_fusion_node]: front clear
+[INFO] [1797581291.358471240] [person_fusion_node]: PERSON IN FRONT: dist=1.89 m bearing=+36.3 deg src=pose conf=0.96 lidar_pts=4
+[INFO] [1797581299.369137212] [person_fusion_node]: front clear
+[INFO] [1797581301.481541784] [person_fusion_node]: PERSON IN FRONT: dist=2.27 m bearing=-24.0 deg src=face conf=0.73 lidar_pts=4
+[INFO] [1797581305.483390752] [person_fusion_node]: front clear
+[INFO] [1797581314.105270328] [person_fusion_node]: PERSON IN FRONT: dist=3.81 m bearing=+11.6 deg src=pose conf=0.90 lidar_pts=2
+[INFO] [1797581370.871939938] [person_fusion_node]: front clear
+[INFO] [1797581371.609294877] [person_fusion_node]: PERSON IN FRONT: dist=2.30 m bearing=-32.2 deg src=pose conf=0.91 lidar_pts=3
+[INFO] [1797581464.493564449] [person_fusion_node]: front clear
+[INFO] [1797581465.109291599] [person_fusion_node]: PERSON IN FRONT: dist=2.94 m bearing=+26.6 deg src=pose conf=0.85 lidar_pts=3
+[INFO] [1797581465.980251916] [person_fusion_node]: front clear
+[INFO] [1797581466.730435618] [person_fusion_node]: PERSON IN FRONT: dist=3.94 m bearing=-14.2 deg src=pose conf=0.87 lidar_pts=10
+[INFO] [1797581467.228660630] [person_fusion_node]: front clear
+[INFO] [1797581468.481112560] [person_fusion_node]: PERSON IN FRONT: dist=3.24 m bearing=-14.3 deg src=pose conf=0.85 lidar_pts=9
+[INFO] [1797581468.983278790] [person_fusion_node]: front clear
+[INFO] [1797581469.482552104] [person_fusion_node]: PERSON IN FRONT: dist=2.81 m bearing=-15.9 deg src=pose conf=0.85 lidar_pts=10
+[INFO] [1797581470.109490133] [person_fusion_node]: front clear
+[INFO] [1797581483.371691716] [person_fusion_node]: PERSON IN FRONT: dist=1.63 m bearing=+41.4 deg src=pose+face conf=0.86 lidar_pts=20
+[INFO] [1797581487.227197408] [person_fusion_node]: front clear
+[INFO] [1797581499.990453270] [person_fusion_node]: PERSON IN FRONT: dist=2.56 m bearing=+13.3 deg src=pose conf=0.87 lidar_pts=3
+[INFO] [1797581530.852258541] [person_fusion_node]: front clear
+[INFO] [1797581533.983391580] [person_fusion_node]: PERSON IN FRONT: dist=1.84 m bearing=+28.5 deg src=pose conf=0.91 lidar_pts=9
+[INFO] [1797581539.607973719] [person_fusion_node]: front clear
+[INFO] [1797581540.485254549] [person_fusion_node]: PERSON IN FRONT: dist=3.87 m bearing=+36.6 deg src=pose conf=0.94 lidar_pts=6
+[INFO] [1797581554.608415162] [person_fusion_node]: front clear
+[INFO] [1797581556.356578938] [person_fusion_node]: PERSON IN FRONT: dist=3.87 m bearing=+36.6 deg src=pose conf=0.95 lidar_pts=6
+[INFO] [1797581556.979851811] [person_fusion_node]: front clear
+[INFO] [1797581560.371376783] [person_fusion_node]: PERSON IN FRONT: dist=3.87 m bearing=+36.5 deg src=pose conf=0.98 lidar_pts=6
+[INFO] [1797581564.478734724] [person_fusion_node]: front clear
+[INFO] [1797581564.871504443] [person_fusion_node]: PERSON IN FRONT: dist=2.36 m bearing=+28.1 deg src=pose conf=0.91 lidar_pts=4
+[INFO] [1797581581.980686388] [person_fusion_node]: front clear
+[INFO] [1797581583.488461467] [person_fusion_node]: PERSON IN FRONT: dist=3.85 m bearing=+36.6 deg src=pose conf=0.93 lidar_pts=5
+[INFO] [1797581585.106524365] [person_fusion_node]: front clear
+[INFO] [1797581598.609436759] [person_fusion_node]: PERSON IN FRONT: dist=3.61 m bearing=+25.3 deg src=pose conf=0.98 lidar_pts=3
+[INFO] [1797581620.980423552] [person_fusion_node]: front clear
+[INFO] [1797581621.732708782] [person_fusion_node]: PERSON IN FRONT: dist=3.87 m bearing=+36.1 deg src=pose conf=0.97 lidar_pts=5
+[INFO] [1797581624.229418076] [person_fusion_node]: front clear
+[INFO] [1797581625.731486070] [person_fusion_node]: PERSON IN FRONT: dist=3.86 m bearing=+36.5 deg src=pose conf=0.97 lidar_pts=5
+[INFO] [1797581636.229884380] [person_fusion_node]: front clear
+[INFO] [1797581643.230050174] [person_fusion_node]: PERSON IN FRONT: dist=2.54 m bearing=+3.5 deg src=pose conf=0.92 lidar_pts=10
+[INFO] [1797581644.226587662] [person_fusion_node]: front clear
+[INFO] [1797581652.359201565] [person_fusion_node]: PERSON IN FRONT: dist=2.57 m bearing=+8.7 deg src=pose conf=0.93 lidar_pts=2
+[INFO] [1797581655.856207986] [person_fusion_node]: front clear
+[INFO] [1797581660.361057970] [person_fusion_node]: PERSON IN FRONT: dist=3.83 m bearing=+36.4 deg src=pose conf=0.91 lidar_pts=4
+[INFO] [1797581682.494148465] [person_fusion_node]: front clear
+[INFO] [1797581693.981243070] [person_fusion_node]: PERSON IN FRONT: dist=2.43 m bearing=+27.5 deg src=pose+face conf=0.81 lidar_pts=3
+[INFO] [1797581698.482552002] [person_fusion_node]: front clear
+[INFO] [1797581700.230153932] [person_fusion_node]: PERSON IN FRONT: dist=2.77 m bearing=+32.2 deg src=pose conf=0.83 lidar_pts=6
+[INFO] [1797581703.356365234] [person_fusion_node]: front clear
+[INFO] [1797581704.230938674] [person_fusion_node]: PERSON IN FRONT: dist=3.85 m bearing=+36.5 deg src=pose conf=0.95 lidar_pts=5
+[INFO] [1797581716.235660699] [person_fusion_node]: front clear
+[INFO] [1797581718.241601511] [person_fusion_node]: PERSON IN FRONT: dist=2.87 m bearing=+42.4 deg src=pose conf=0.87 lidar_pts=8
+[INFO] [1797581729.230606500] [person_fusion_node]: front clear
+[INFO] [1797581734.982065774] [person_fusion_node]: PERSON IN FRONT: dist=3.86 m bearing=+36.3 deg src=pose conf=0.95 lidar_pts=5
+[INFO] [1797581740.605894092] [person_fusion_node]: front clear
+[INFO] [1797581760.111805158] [person_fusion_node]: PERSON IN FRONT: dist=2.87 m bearing=+41.9 deg src=pose conf=0.87 lidar_pts=8
+[INFO] [1797581764.227101712] [person_fusion_node]: front clear
+[INFO] [1797581869.483841840] [person_fusion_node]: PERSON IN FRONT: dist=0.70 m bearing=-42.5 deg src=pose conf=0.82 lidar_pts=18
+[INFO] [1797581882.614337575] [person_fusion_node]: front clear
+[INFO] [1797581899.484239324] [person_fusion_node]: PERSON IN FRONT: dist=2.56 m bearing=+8.2 deg src=pose conf=0.90 lidar_pts=3
+[INFO] [1797581902.727773094] [person_fusion_node]: front clear
+[INFO] [1797581904.243038419] [person_fusion_node]: PERSON IN FRONT: dist=3.87 m bearing=+36.1 deg src=pose conf=0.97 lidar_pts=5
+[INFO] [1797581932.610783323] [person_fusion_node]: front clear
+[INFO] [1797581997.607937584] [person_fusion_node]: PERSON IN FRONT: dist=2.88 m bearing=+42.4 deg src=pose conf=0.94 lidar_pts=8
+[INFO] [1797582004.479578723] [person_fusion_node]: front clear
+[INFO] [1797582006.231832024] [person_fusion_node]: PERSON IN FRONT: dist=2.87 m bearing=+42.2 deg src=pose conf=0.87 lidar_pts=8
+[INFO] [1797582008.604048250] [person_fusion_node]: front clear
+[INFO] [1797582022.483319408] [person_fusion_node]: PERSON IN FRONT: dist=2.36 m bearing=+38.2 deg src=pose conf=0.96 lidar_pts=5
+[INFO] [1797582026.852816690] [person_fusion_node]: front clear
+[INFO] [1797582027.607190578] [person_fusion_node]: PERSON IN FRONT: dist=3.84 m bearing=+35.4 deg src=pose conf=0.94 lidar_pts=2
+[INFO] [1797582029.605238559] [person_fusion_node]: front clear
+[INFO] [1797582030.355765941] [person_fusion_node]: PERSON IN FRONT: dist=2.27 m bearing=+37.1 deg src=pose conf=0.94 lidar_pts=4
+[INFO] [1797582043.606069566] [person_fusion_node]: front clear
+[INFO] [1797582154.607401007] [person_fusion_node]: PERSON IN FRONT: dist=3.85 m bearing=+37.0 deg src=pose conf=0.83 lidar_pts=5
+[INFO] [1797582158.728044609] [person_fusion_node]: front clear
+[INFO] [1797582205.231083151] [person_fusion_node]: PERSON IN FRONT: dist=3.85 m bearing=+37.2 deg src=pose conf=0.89 lidar_pts=6
+[INFO] [1797582206.481876828] [person_fusion_node]: front clear
+[INFO] [1797582207.607336011] [person_fusion_node]: PERSON IN FRONT: dist=2.56 m bearing=+8.2 deg src=pose conf=0.95 lidar_pts=3
+[INFO] [1797582235.377279778] [person_fusion_node]: front clear
+[INFO] [1797582236.552950751] [person_fusion_node]: PERSON IN FRONT: dist=2.56 m bearing=+8.2 deg src=face conf=0.62 lidar_pts=3
+[INFO] [1797582237.126530025] [person_fusion_node]: front clear
+[INFO] [1797582240.379267177] [person_fusion_node]: PERSON IN FRONT: dist=3.87 m bearing=+36.8 deg src=pose conf=0.98 lidar_pts=6
+[INFO] [1797582251.004284096] [person_fusion_node]: front clear
+[INFO] [1797582251.390869986] [person_fusion_node]: PERSON IN FRONT: dist=1.11 m bearing=-34.6 deg src=pose+face conf=0.97 lidar_pts=16
+[INFO] [1797582270.520385236] [person_fusion_node]: front clear
+[INFO] [1797582273.016358395] [person_fusion_node]: PERSON IN FRONT: dist=3.80 m bearing=+20.4 deg src=pose conf=0.99 lidar_pts=2
+[INFO] [1797582295.120469267] [person_fusion_node]: front clear
+[INFO] [1797582299.013233147] [person_fusion_node]: PERSON IN FRONT: dist=0.81 m bearing=+23.4 deg src=pose+face conf=0.85 lidar_pts=23
+[INFO] [1797582301.367179505] [person_fusion_node]: front clear
+[INFO] [1797582306.509000355] [person_fusion_node]: PERSON IN FRONT: dist=1.36 m bearing=+34.3 deg src=pose+face conf=0.93 lidar_pts=43
+[INFO] [1797582308.868815008] [person_fusion_node]: front clear
+[INFO] [1797582329.504013620] [person_fusion_node]: PERSON IN FRONT: dist=1.82 m bearing=-28.1 deg src=pose+face conf=0.92 lidar_pts=10
+[INFO] [1797582336.114523800] [person_fusion_node]: front clear
+[INFO] [1797582338.754188593] [person_fusion_node]: PERSON IN FRONT: dist=1.95 m bearing=+17.1 deg src=pose conf=0.84 lidar_pts=3
+[INFO] [1797582340.507292932] [person_fusion_node]: front clear
+[INFO] [1797582351.387425145] [person_fusion_node]: PERSON IN FRONT: dist=2.85 m bearing=-24.1 deg src=pose conf=0.85 lidar_pts=2
+[INFO] [1797582352.900763282] [person_fusion_node]: front clear
+[INFO] [1797582356.119085872] [person_fusion_node]: PERSON IN FRONT: dist=2.45 m bearing=-34.2 deg src=pose conf=0.90 lidar_pts=9
+[INFO] [1797582358.634181103] [person_fusion_node]: front clear
+[INFO] [1797582364.636493004] [person_fusion_node]: PERSON IN FRONT: dist=3.79 m bearing=-19.1 deg src=pose conf=0.98 lidar_pts=2
+[INFO] [1797582372.118356273] [person_fusion_node]: front clear
+[INFO] [1797582374.119665538] [person_fusion_node]: PERSON IN FRONT: dist=2.84 m bearing=+5.0 deg src=pose conf=0.91 lidar_pts=2
+[INFO] [1797582378.498465778] [person_fusion_node]: front clear
+[INFO] [1797582379.753296111] [person_fusion_node]: PERSON IN FRONT: dist=2.28 m bearing=+5.2 deg src=pose conf=0.86 lidar_pts=2
+[INFO] [1797582383.285396272] [person_fusion_node]: front clear
+[INFO] [1797582383.627444602] [person_fusion_node]: PERSON IN FRONT: dist=2.04 m bearing=+24.8 deg src=pose conf=0.85 lidar_pts=17
+[INFO] [1797582384.499994798] [person_fusion_node]: front clear
+[INFO] [1797582385.016613975] [person_fusion_node]: PERSON IN FRONT: dist=2.04 m bearing=-0.2 deg src=pose conf=0.87 lidar_pts=13
+[INFO] [1797582401.368037638] [person_fusion_node]: front clear
+[INFO] [1797582413.106771009] [person_fusion_node]: PERSON IN FRONT: dist=0.43 m bearing=-19.3 deg src=face conf=0.73 lidar_pts=28
+[INFO] [1797582415.230782104] [person_fusion_node]: front clear
+[INFO] [1797582454.855359579] [person_fusion_node]: PERSON IN FRONT: dist=0.39 m bearing=-4.0 deg src=pose conf=0.89 lidar_pts=74
+[INFO] [1797582462.981538629] [person_fusion_node]: front clear
+[INFO] [1797582466.358704110] [person_fusion_node]: PERSON IN FRONT: dist=2.97 m bearing=-32.4 deg src=pose conf=0.84 lidar_pts=18
+[INFO] [1797582468.868124592] [person_fusion_node]: front clear
+[INFO] [1797582469.366721483] [person_fusion_node]: PERSON IN FRONT: dist=2.96 m bearing=-32.4 deg src=pose conf=0.80 lidar_pts=19
+[INFO] [1797582470.745761745] [person_fusion_node]: front clear
+[INFO] [1797582471.482006324] [person_fusion_node]: PERSON IN FRONT: dist=2.97 m bearing=-32.7 deg src=pose conf=0.82 lidar_pts=18
+[INFO] [1797582501.605850975] [person_fusion_node]: front clear
+[INFO] [1797582501.870272576] [person_fusion_node]: PERSON IN FRONT: dist=0.48 m bearing=-32.9 deg src=pose+face conf=0.91 lidar_pts=20
+[INFO] [1797582504.356481369] [person_fusion_node]: front clear
+[INFO] [1797582505.105417757] [person_fusion_node]: PERSON IN FRONT: dist=2.97 m bearing=-31.9 deg src=pose conf=0.86 lidar_pts=18
+[INFO] [1797582603.854918558] [person_fusion_node]: front clear
+[INFO] [1797582610.730457468] [person_fusion_node]: PERSON IN FRONT: dist=2.89 m bearing=-27.2 deg src=pose conf=0.90 lidar_pts=8
+[INFO] [1797582641.481178697] [person_fusion_node]: front clear
+[INFO] [1797582690.982650276] [person_fusion_node]: PERSON IN FRONT: dist=1.31 m bearing=+29.6 deg src=pose conf=0.87 lidar_pts=2
+[INFO] [1797582700.102589166] [person_fusion_node]: front clear
+[INFO] [1797582700.627508531] [person_fusion_node]: PERSON IN FRONT: dist=2.26 m bearing=-43.6 deg src=pose conf=0.90 lidar_pts=14
+[INFO] [1797582707.727101154] [person_fusion_node]: front clear
+[INFO] [1797582728.730265270] [person_fusion_node]: PERSON IN FRONT: dist=2.83 m bearing=-25.7 deg src=pose conf=0.87 lidar_pts=5
+[INFO] [1797582754.356706160] [person_fusion_node]: front clear
+[INFO] [1797582802.229839637] [person_fusion_node]: PERSON IN FRONT: dist=0.80 m bearing=+21.1 deg src=pose conf=0.92 lidar_pts=13
+[INFO] [1797582809.745006775] [person_fusion_node]: front clear
+[INFO] [1797582810.232689492] [person_fusion_node]: PERSON IN FRONT: dist=2.37 m bearing=-32.8 deg src=pose conf=0.97 lidar_pts=3
+[INFO] [1797582827.117495082] [person_fusion_node]: front clear
+[INFO] [1797582832.606064466] [person_fusion_node]: PERSON IN FRONT: dist=2.68 m bearing=-36.0 deg src=pose conf=0.84 lidar_pts=3
+[INFO] [1797582847.110886866] [person_fusion_node]: front clear
+[INFO] [1797582847.730175132] [person_fusion_node]: PERSON IN FRONT: dist=1.61 m bearing=-9.1 deg src=pose+face conf=0.91 lidar_pts=2
+[INFO] [1797582848.608111931] [person_fusion_node]: front clear
+[INFO] [1797582848.982439925] [person_fusion_node]: PERSON IN FRONT: dist=3.97 m bearing=-18.8 deg src=pose+face conf=0.90 lidar_pts=2
+[INFO] [1797582849.854822869] [person_fusion_node]: front clear
+[INFO] [1797582850.104602902] [person_fusion_node]: PERSON IN FRONT: dist=1.69 m bearing=-11.7 deg src=pose+face conf=0.94 lidar_pts=2
+[INFO] [1797582851.986280114] [person_fusion_node]: front clear
+[INFO] [1797582855.481691050] [person_fusion_node]: PERSON IN FRONT: dist=2.22 m bearing=-43.5 deg src=pose conf=0.86 lidar_pts=14
+[INFO] [1797582862.495577858] [person_fusion_node]: front clear
+[INFO] [1797582863.356576607] [person_fusion_node]: PERSON IN FRONT: dist=2.20 m bearing=-43.4 deg src=pose conf=0.92 lidar_pts=14
+[INFO] [1797582864.117028251] [person_fusion_node]: front clear
+[INFO] [1797582864.480674206] [person_fusion_node]: PERSON IN FRONT: dist=2.25 m bearing=-43.5 deg src=pose conf=0.93 lidar_pts=14
+[INFO] [1797582865.492763407] [person_fusion_node]: front clear
+[INFO] [1797582869.856108981] [person_fusion_node]: PERSON IN FRONT: dist=2.73 m bearing=-27.4 deg src=pose conf=0.92 lidar_pts=9
+[INFO] [1797582872.117428495] [person_fusion_node]: front clear
+[INFO] [1797582876.105198831] [person_fusion_node]: PERSON IN FRONT: dist=2.20 m bearing=-43.5 deg src=pose conf=0.90 lidar_pts=15
+[INFO] [1797582877.866018649] [person_fusion_node]: front clear
+[INFO] [1797582890.856181041] [person_fusion_node]: PERSON IN FRONT: dist=2.18 m bearing=-35.6 deg src=pose conf=0.87 lidar_pts=5
+[INFO] [1797582893.227231057] [person_fusion_node]: front clear
+[INFO] [1797582901.482621436] [person_fusion_node]: PERSON IN FRONT: dist=2.17 m bearing=+30.4 deg src=face conf=0.65 lidar_pts=4
+[INFO] [1797582902.234131842] [person_fusion_node]: front clear
+[INFO] [1797582902.480902555] [person_fusion_node]: PERSON IN FRONT: dist=2.45 m bearing=+14.6 deg src=pose conf=0.92 lidar_pts=6
+[INFO] [1797582904.981961597] [person_fusion_node]: front clear
+[INFO] [1797582908.605512500] [person_fusion_node]: PERSON IN FRONT: dist=2.48 m bearing=-26.4 deg src=pose conf=0.87 lidar_pts=2
+[INFO] [1797582910.256106186] [person_fusion_node]: front clear
+[INFO] [1797582911.607023400] [person_fusion_node]: PERSON IN FRONT: dist=2.22 m bearing=-35.9 deg src=pose conf=0.88 lidar_pts=3
+[INFO] [1797582922.618094558] [person_fusion_node]: front clear
+[INFO] [1797582924.605591139] [person_fusion_node]: PERSON IN FRONT: dist=2.54 m bearing=-33.2 deg src=pose conf=0.90 lidar_pts=2
+[INFO] [1797582925.106494858] [person_fusion_node]: front clear
+[INFO] [1797582929.482136573] [person_fusion_node]: PERSON IN FRONT: dist=2.45 m bearing=-15.8 deg src=face conf=0.64 lidar_pts=2
+[INFO] [1797582930.357192245] [person_fusion_node]: front clear
+[INFO] [1797582931.979998030] [person_fusion_node]: PERSON IN FRONT: dist=2.87 m bearing=-25.1 deg src=pose conf=0.90 lidar_pts=11
+[INFO] [1797582936.627327773] [person_fusion_node]: front clear
+[INFO] [1797582936.980436759] [person_fusion_node]: PERSON IN FRONT: dist=2.16 m bearing=-31.8 deg src=pose conf=0.90 lidar_pts=4
+[INFO] [1797582991.481051804] [person_fusion_node]: front clear
+[INFO] [1797583008.856211662] [person_fusion_node]: PERSON IN FRONT: dist=1.28 m bearing=+36.0 deg src=face conf=0.71 lidar_pts=11
+[INFO] [1797583011.732018858] [person_fusion_node]: front clear
+[INFO] [1797583013.732900251] [person_fusion_node]: PERSON IN FRONT: dist=2.35 m bearing=-9.3 deg src=pose conf=0.86 lidar_pts=4
+[INFO] [1797583015.118093537] [person_fusion_node]: front clear
+[INFO] [1797583015.605983129] [person_fusion_node]: PERSON IN FRONT: dist=2.04 m bearing=+23.5 deg src=pose conf=0.89 lidar_pts=5
+[INFO] [1797583167.854987896] [person_fusion_node]: front clear
+[INFO] [1797583168.107823991] [person_fusion_node]: PERSON IN FRONT: dist=3.47 m bearing=+3.9 deg src=pose conf=0.98 lidar_pts=10
+[INFO] [1797583290.617589620] [person_fusion_node]: front clear
+[INFO] [1797583291.106080248] [person_fusion_node]: PERSON IN FRONT: dist=0.45 m bearing=+12.8 deg src=pose conf=0.95 lidar_pts=32
+[INFO] [1797583298.102762875] [person_fusion_node]: front clear
+[INFO] [1797583298.980479696] [person_fusion_node]: PERSON IN FRONT: dist=2.94 m bearing=+19.5 deg src=face conf=0.65 lidar_pts=20
+[INFO] [1797583326.228905831] [person_fusion_node]: front clear
+[INFO] [1797583328.734778276] [person_fusion_node]: PERSON IN FRONT: dist=3.32 m bearing=-5.9 deg src=pose conf=0.85 lidar_pts=2
+[INFO] [1797583344.979971604] [person_fusion_node]: front clear
+[INFO] [1797583345.374785502] [person_fusion_node]: PERSON IN FRONT: dist=1.30 m bearing=+10.2 deg src=pose conf=0.97 lidar_pts=14
+[INFO] [1797583350.855535043] [person_fusion_node]: front clear
+[INFO] [1797583351.731225306] [person_fusion_node]: PERSON IN FRONT: dist=3.32 m bearing=-5.9 deg src=face conf=0.60 lidar_pts=2
+[INFO] [1797583424.855874681] [person_fusion_node]: front clear
+[INFO] [1797583425.105846476] [person_fusion_node]: PERSON IN FRONT: dist=3.28 m bearing=-8.5 deg src=pose conf=0.88 lidar_pts=14
+[INFO] [1797583495.245386963] [person_fusion_node]: front clear
+[INFO] [1797583495.483953112] [person_fusion_node]: PERSON IN FRONT: dist=3.15 m bearing=-9.7 deg src=pose conf=0.91 lidar_pts=10
+[INFO] [1797583541.229280645] [person_fusion_node]: front clear
+[INFO] [1797583541.606410948] [person_fusion_node]: PERSON IN FRONT: dist=0.62 m bearing=-21.3 deg src=pose conf=0.91 lidar_pts=19
+[INFO] [1797583592.481312385] [person_fusion_node]: front clear
+[INFO] [1797583593.480099373] [person_fusion_node]: PERSON IN FRONT: dist=2.88 m bearing=-3.7 deg src=pose conf=0.97 lidar_pts=2
+[INFO] [1797583687.234228355] [person_fusion_node]: front clear
+[INFO] [1797583695.606493958] [person_fusion_node]: PERSON IN FRONT: dist=3.90 m bearing=+27.0 deg src=pose conf=0.95 lidar_pts=2
+[INFO] [1797583743.233228971] [person_fusion_node]: front clear
+[INFO] [1797583744.369317368] [person_fusion_node]: PERSON IN FRONT: dist=2.99 m bearing=-1.2 deg src=face conf=0.65 lidar_pts=3
+[INFO] [1797583744.980934155] [person_fusion_node]: front clear
+[INFO] [1797583745.364059109] [person_fusion_node]: PERSON IN FRONT: dist=3.29 m bearing=-5.5 deg src=face conf=0.61 lidar_pts=14
+[INFO] [1797583746.232005633] [person_fusion_node]: front clear
+[INFO] [1797583748.606335508] [person_fusion_node]: PERSON IN FRONT: dist=2.41 m bearing=+37.8 deg src=pose conf=0.99 lidar_pts=2
+[INFO] [1797583759.855736373] [person_fusion_node]: front clear
+[INFO] [1797583760.733759485] [person_fusion_node]: PERSON IN FRONT: dist=3.99 m bearing=+18.4 deg src=pose conf=0.95 lidar_pts=2
+[INFO] [1797583762.231752210] [person_fusion_node]: front clear
+[INFO] [1797583763.480882960] [person_fusion_node]: PERSON IN FRONT: dist=3.00 m bearing=-1.4 deg src=face conf=0.60 lidar_pts=3
+[INFO] [1797583764.105861293] [person_fusion_node]: front clear
+[INFO] [1797583765.481759440] [person_fusion_node]: PERSON IN FRONT: dist=2.63 m bearing=+39.7 deg src=pose conf=0.96 lidar_pts=7
+[INFO] [1797583793.730776236] [person_fusion_node]: front clear
+[INFO] [1797583806.105966664] [person_fusion_node]: PERSON IN FRONT: dist=2.63 m bearing=+37.8 deg src=pose conf=0.99 lidar_pts=3
+[INFO] [1797583809.616536774] [person_fusion_node]: front clear
+[INFO] [1797583812.107014830] [person_fusion_node]: PERSON IN FRONT: dist=3.31 m bearing=-3.6 deg src=face conf=0.68 lidar_pts=2
+[INFO] [1797583820.496514239] [person_fusion_node]: front clear
+[INFO] [1797583820.980554014] [person_fusion_node]: PERSON IN FRONT: dist=3.46 m bearing=-7.2 deg src=pose conf=0.91 lidar_pts=9
+[INFO] [1797583822.609307923] [person_fusion_node]: front clear
+[INFO] [1797583823.358027573] [person_fusion_node]: PERSON IN FRONT: dist=3.98 m bearing=+11.7 deg src=pose conf=0.96 lidar_pts=2
+[INFO] [1797583825.358429823] [person_fusion_node]: front clear
+[INFO] [1797583825.730011869] [person_fusion_node]: PERSON IN FRONT: dist=2.62 m bearing=+38.0 deg src=pose conf=0.96 lidar_pts=3
+[INFO] [1797583829.729731240] [person_fusion_node]: front clear
+[INFO] [1797583837.237540474] [person_fusion_node]: PERSON IN FRONT: dist=3.45 m bearing=-7.3 deg src=face conf=0.64 lidar_pts=10
+[INFO] [1797583837.734616502] [person_fusion_node]: front clear
+[INFO] [1797583839.980570743] [person_fusion_node]: PERSON IN FRONT: dist=3.30 m bearing=-3.5 deg src=face conf=0.62 lidar_pts=2
+[INFO] [1797583840.605502809] [person_fusion_node]: front clear
+[INFO] [1797583840.980875825] [person_fusion_node]: PERSON IN FRONT: dist=3.37 m bearing=-4.0 deg src=face conf=0.67 lidar_pts=4
+[INFO] [1797583841.856599714] [person_fusion_node]: front clear
+[INFO] [1797583842.481138596] [person_fusion_node]: PERSON IN FRONT: dist=3.46 m bearing=-5.6 deg src=face conf=0.68 lidar_pts=6
+[INFO] [1797583843.240396955] [person_fusion_node]: front clear
+[INFO] [1797583876.614660344] [person_fusion_node]: PERSON IN FRONT: dist=3.33 m bearing=-2.4 deg src=face conf=0.64 lidar_pts=3
+[INFO] [1797583879.855503141] [person_fusion_node]: front clear
+[INFO] [1797583880.105937705] [person_fusion_node]: PERSON IN FRONT: dist=3.33 m bearing=-2.4 deg src=face conf=0.63 lidar_pts=3
+[INFO] [1797583880.980962597] [person_fusion_node]: front clear
+[INFO] [1797583898.605239105] [person_fusion_node]: PERSON IN FRONT: dist=2.07 m bearing=-14.9 deg src=face conf=0.69 lidar_pts=7
+[INFO] [1797583901.480015322] [person_fusion_node]: front clear
+[INFO] [1797583901.980850078] [person_fusion_node]: PERSON IN FRONT: dist=0.87 m bearing=-26.4 deg src=face conf=0.82 lidar_pts=12
+[INFO] [1797583902.980649467] [person_fusion_node]: front clear
+[INFO] [1797583903.233506550] [person_fusion_node]: PERSON IN FRONT: dist=0.84 m bearing=+3.0 deg src=pose conf=0.98 lidar_pts=14
+[INFO] [1797583922.232684832] [person_fusion_node]: front clear
+[INFO] [1797583922.604344623] [person_fusion_node]: PERSON IN FRONT: dist=0.59 m bearing=-1.3 deg src=pose conf=0.97 lidar_pts=8
+[INFO] [1797583989.991638429] [person_fusion_node]: front clear
+[INFO] [1797583991.635460294] [person_fusion_node]: PERSON IN FRONT: dist=3.45 m bearing=+39.9 deg src=face conf=0.75 lidar_pts=2
+[INFO] [1797584003.377857687] [person_fusion_node]: front clear
+[INFO] [1797584013.889448668] [person_fusion_node]: PERSON IN FRONT: dist=2.33 m bearing=+18.4 deg src=pose conf=0.91 lidar_pts=4
+[INFO] [1797584046.631710702] [person_fusion_node]: front clear
+[INFO] [1797584049.780246458] [person_fusion_node]: PERSON IN FRONT: dist=1.91 m bearing=-19.7 deg src=pose conf=0.91 lidar_pts=13
+[INFO] [1797584060.493062582] [person_fusion_node]: front clear
+[INFO] [1797584098.657114748] [person_fusion_node]: PERSON IN FRONT: dist=2.63 m bearing=+18.7 deg src=pose conf=0.87 lidar_pts=13
+[INFO] [1797584099.116016527] [person_fusion_node]: front clear
+[INFO] [1797584099.758048830] [person_fusion_node]: PERSON IN FRONT: dist=3.12 m bearing=+40.9 deg src=pose conf=0.89 lidar_pts=4
+[INFO] [1797584100.759159884] [person_fusion_node]: front clear
+[INFO] [1797584108.755463447] [person_fusion_node]: PERSON IN FRONT: dist=3.15 m bearing=+39.8 deg src=pose conf=0.94 lidar_pts=4
+[INFO] [1797584110.626025780] [person_fusion_node]: front clear
+[INFO] [1797584117.749189592] [person_fusion_node]: PERSON IN FRONT: dist=3.12 m bearing=+39.4 deg src=pose conf=0.93 lidar_pts=4
+[INFO] [1797584119.230714319] [person_fusion_node]: front clear
+[INFO] [1797584119.865068640] [person_fusion_node]: PERSON IN FRONT: dist=2.89 m bearing=+37.3 deg src=pose conf=0.85 lidar_pts=5
+[INFO] [1797584123.232227161] [person_fusion_node]: front clear
+[INFO] [1797584124.733341389] [person_fusion_node]: PERSON IN FRONT: dist=2.77 m bearing=+3.0 deg src=pose conf=0.96 lidar_pts=11
+[INFO] [1797584125.977534715] [person_fusion_node]: front clear
+[INFO] [1797584134.483303504] [person_fusion_node]: PERSON IN FRONT: dist=2.92 m bearing=+39.8 deg src=pose conf=0.94 lidar_pts=4
+[INFO] [1797584140.982895505] [person_fusion_node]: front clear
+[INFO] [1797584148.980744317] [person_fusion_node]: PERSON IN FRONT: dist=2.89 m bearing=+33.2 deg src=pose conf=0.90 lidar_pts=6
+[INFO] [1797584151.856101293] [person_fusion_node]: front clear
+[INFO] [1797584154.493656380] [person_fusion_node]: PERSON IN FRONT: dist=3.17 m bearing=+40.2 deg src=pose conf=0.94 lidar_pts=4
+[INFO] [1797584156.854384103] [person_fusion_node]: front clear
+[INFO] [1797584160.360297848] [person_fusion_node]: PERSON IN FRONT: dist=3.03 m bearing=+32.3 deg src=pose conf=0.77 lidar_pts=5
+[INFO] [1797584163.605547671] [person_fusion_node]: front clear
+[INFO] [1797584176.979686801] [person_fusion_node]: PERSON IN FRONT: dist=3.17 m bearing=+40.3 deg src=pose conf=0.97 lidar_pts=4
+[INFO] [1797584179.234613311] [person_fusion_node]: front clear
+[INFO] [1797584181.235214865] [person_fusion_node]: PERSON IN FRONT: dist=2.79 m bearing=+3.2 deg src=pose conf=0.97 lidar_pts=11
+[INFO] [1797584183.480498816] [person_fusion_node]: front clear
+[INFO] [1797584185.480850945] [person_fusion_node]: PERSON IN FRONT: dist=3.17 m bearing=+40.0 deg src=pose conf=0.94 lidar_pts=4
+[INFO] [1797584186.731501533] [person_fusion_node]: front clear
+[INFO] [1797584195.862903873] [person_fusion_node]: PERSON IN FRONT: dist=3.15 m bearing=+39.8 deg src=pose conf=0.93 lidar_pts=4
+[INFO] [1797584224.484449693] [person_fusion_node]: front clear
+[INFO] [1797584225.483115583] [person_fusion_node]: PERSON IN FRONT: dist=3.96 m bearing=+34.9 deg src=pose conf=0.91 lidar_pts=4

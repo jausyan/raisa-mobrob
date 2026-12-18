@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="20" failures="0" disabled="0" errors="0" time="0.002" timestamp="2026-12-18T16:05:28" name="AllTests">
+  <testsuite name="Servo" tests="13" failures="0" disabled="0" errors="0" time="0.002" timestamp="2026-12-18T16:05:28">
+    <testcase name="PulseLengthFollowsTheMeasuredModelAndIsClamped" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="TurnsTowardTheFaceWithTheRightSign" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="ApulseRunsToItsEndThenStopsAndSettles" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="NoNewPulseWhileTheBaseIsStillMoving" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="InsideTheDeadbandNothingMoves" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="ClosedLoopWithTheMeasuredBaseConvergesWithoutReversals" status="run" result="completed" time="0.001" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="ForwardCanBeSwitchedOff" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="ForwardPulseLengthFollowsTheMeasuredModel" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="ClosedLoopApproachReachesFaceDistWithoutOvershoot" status="run" result="completed" time="0.001" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="ForwardPulseWhenEnabledAlignedAndClear" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="ShortLossDoesNothingLongLossRecoversThenGivesUp" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="RecoveryOffMeansLost" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+    <testcase name="SearchBeforeAnyFaceIsIdle" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Servo" />
+  </testsuite>
+  <testsuite name="Guard" tests="2" failures="0" disabled="0" errors="0" time="0" timestamp="2026-12-18T16:05:28">
+    <testcase name="NearestInCone" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Guard" />
+    <testcase name="ForwardAllowedRules" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Guard" />
+  </testsuite>
+  <testsuite name="ServoRaw" tests="5" failures="0" disabled="0" errors="0" time="0" timestamp="2026-12-18T16:05:28">
+    <testcase name="SpeedRampsUpIsCappedAndProportionalNearTheTarget" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.ServoRaw" />
+    <testcase name="NeverDrivesBackwardsAndHonoursTheGuard" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.ServoRaw" />
+    <testcase name="StopsAtOnceBeforeTurningAndOnlyTurnsOnceTheBaseHasStopped" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.ServoRaw" />
+    <testcase name="ReachingTheTargetOrAGuardBlockZeroesTheSpeedImmediately" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.ServoRaw" />
+    <testcase name="WaitsForTheSettleTimeAfterATurnBeforeDriving" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.ServoRaw" />
+  </testsuite>
+</testsuites>

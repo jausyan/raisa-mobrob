@@ -1,0 +1,283 @@
+[0.000000] (-) TimerEvent: {}
+[0.000054] (-) JobUnselected: {'identifier': 'raisa_control'}
+[0.000073] (-) JobUnselected: {'identifier': 'raisa_social_nav'}
+[0.000085] (-) JobUnselected: {'identifier': 'raisa_vision'}
+[0.000097] (-) JobUnselected: {'identifier': 'vision_face'}
+[0.000111] (reeman_bridge) JobQueued: {'identifier': 'reeman_bridge', 'dependencies': OrderedDict()}
+[0.000438] (reeman_bridge) JobStarted: {'identifier': 'reeman_bridge'}
+[0.007880] (reeman_bridge) JobProgress: {'identifier': 'reeman_bridge', 'progress': 'cmake'}
+[0.008367] (reeman_bridge) JobProgress: {'identifier': 'reeman_bridge', 'progress': 'build'}
+[0.008899] (reeman_bridge) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/raisa/raisa-mobrob/build/reeman_bridge', '--', '-j4', '-l4'], 'cwd': '/home/raisa/raisa-mobrob/build/reeman_bridge', 'env': OrderedDict([('USER', 'raisa'), ('SSH_CLIENT', '192.168.200.159 35274 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '77'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build/reeman_bridge'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.200.159 35274 192.168.200.52 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.063076] (reeman_bridge) StdoutLine: {'line': b'[  6%] Built target gtest_main\n'}
+[0.063312] (reeman_bridge) StdoutLine: {'line': b'[ 12%] Built target gtest\n'}
+[0.063914] (reeman_bridge) StdoutLine: {'line': b'[ 43%] Built target reeman_bridge_lib\n'}
+[0.096591] (reeman_bridge) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/reeman_bridge_node.dir/src/bridge/reeman_bridge_node.cpp.o\n'}
+[0.096763] (reeman_bridge) StdoutLine: {'line': b'[ 53%] Built target waypoint_runner_node\n'}
+[0.098024] (reeman_bridge) StdoutLine: {'line': b'[ 59%] Built target rviz_waypoints_node\n'}
+[0.099858] (-) TimerEvent: {}
+[0.106383] (reeman_bridge) StdoutLine: {'line': b'[ 65%] Built target social_supervisor_node\n'}
+[0.129847] (reeman_bridge) StdoutLine: {'line': b'[ 71%] Built target test_codec\n'}
+[0.132259] (reeman_bridge) StdoutLine: {'line': b'[ 78%] Built target test_map\n'}
+[0.145679] (reeman_bridge) StdoutLine: {'line': b'[ 84%] Built target test_social\n'}
+[0.170542] (reeman_bridge) StdoutLine: {'line': b'[ 90%] Built target test_nav_monitor\n'}
+[0.173326] (reeman_bridge) StdoutLine: {'line': b'[ 96%] Built target test_waypoint_queue\n'}
+[0.199985] (-) TimerEvent: {}
+[0.300180] (-) TimerEvent: {}
+[0.400350] (-) TimerEvent: {}
+[0.500538] (-) TimerEvent: {}
+[0.600740] (-) TimerEvent: {}
+[0.700935] (-) TimerEvent: {}
+[0.801147] (-) TimerEvent: {}
+[0.901330] (-) TimerEvent: {}
+[1.001546] (-) TimerEvent: {}
+[1.101751] (-) TimerEvent: {}
+[1.201957] (-) TimerEvent: {}
+[1.302173] (-) TimerEvent: {}
+[1.402368] (-) TimerEvent: {}
+[1.502555] (-) TimerEvent: {}
+[1.602874] (-) TimerEvent: {}
+[1.703093] (-) TimerEvent: {}
+[1.803283] (-) TimerEvent: {}
+[1.903491] (-) TimerEvent: {}
+[2.003701] (-) TimerEvent: {}
+[2.103909] (-) TimerEvent: {}
+[2.204106] (-) TimerEvent: {}
+[2.304317] (-) TimerEvent: {}
+[2.404524] (-) TimerEvent: {}
+[2.504733] (-) TimerEvent: {}
+[2.604954] (-) TimerEvent: {}
+[2.705257] (-) TimerEvent: {}
+[2.805446] (-) TimerEvent: {}
+[2.905672] (-) TimerEvent: {}
+[3.005884] (-) TimerEvent: {}
+[3.106109] (-) TimerEvent: {}
+[3.206432] (-) TimerEvent: {}
+[3.306657] (-) TimerEvent: {}
+[3.406887] (-) TimerEvent: {}
+[3.507112] (-) TimerEvent: {}
+[3.607305] (-) TimerEvent: {}
+[3.707506] (-) TimerEvent: {}
+[3.807778] (-) TimerEvent: {}
+[3.907980] (-) TimerEvent: {}
+[4.008243] (-) TimerEvent: {}
+[4.108431] (-) TimerEvent: {}
+[4.208644] (-) TimerEvent: {}
+[4.308929] (-) TimerEvent: {}
+[4.409152] (-) TimerEvent: {}
+[4.509344] (-) TimerEvent: {}
+[4.609555] (-) TimerEvent: {}
+[4.709756] (-) TimerEvent: {}
+[4.809973] (-) TimerEvent: {}
+[4.910200] (-) TimerEvent: {}
+[5.010404] (-) TimerEvent: {}
+[5.110631] (-) TimerEvent: {}
+[5.210856] (-) TimerEvent: {}
+[5.311057] (-) TimerEvent: {}
+[5.411214] (-) TimerEvent: {}
+[5.511401] (-) TimerEvent: {}
+[5.611608] (-) TimerEvent: {}
+[5.711821] (-) TimerEvent: {}
+[5.812146] (-) TimerEvent: {}
+[5.912405] (-) TimerEvent: {}
+[6.012611] (-) TimerEvent: {}
+[6.112856] (-) TimerEvent: {}
+[6.213071] (-) TimerEvent: {}
+[6.313305] (-) TimerEvent: {}
+[6.413524] (-) TimerEvent: {}
+[6.513744] (-) TimerEvent: {}
+[6.613964] (-) TimerEvent: {}
+[6.714170] (-) TimerEvent: {}
+[6.814351] (-) TimerEvent: {}
+[6.914540] (-) TimerEvent: {}
+[7.014735] (-) TimerEvent: {}
+[7.114944] (-) TimerEvent: {}
+[7.215159] (-) TimerEvent: {}
+[7.315336] (-) TimerEvent: {}
+[7.415543] (-) TimerEvent: {}
+[7.515757] (-) TimerEvent: {}
+[7.615933] (-) TimerEvent: {}
+[7.716141] (-) TimerEvent: {}
+[7.816319] (-) TimerEvent: {}
+[7.916512] (-) TimerEvent: {}
+[8.016750] (-) TimerEvent: {}
+[8.116956] (-) TimerEvent: {}
+[8.217176] (-) TimerEvent: {}
+[8.317357] (-) TimerEvent: {}
+[8.417555] (-) TimerEvent: {}
+[8.517763] (-) TimerEvent: {}
+[8.617974] (-) TimerEvent: {}
+[8.718422] (-) TimerEvent: {}
+[8.818959] (-) TimerEvent: {}
+[8.919289] (-) TimerEvent: {}
+[9.019732] (-) TimerEvent: {}
+[9.119968] (-) TimerEvent: {}
+[9.220203] (-) TimerEvent: {}
+[9.320415] (-) TimerEvent: {}
+[9.420657] (-) TimerEvent: {}
+[9.520848] (-) TimerEvent: {}
+[9.621086] (-) TimerEvent: {}
+[9.721322] (-) TimerEvent: {}
+[9.821548] (-) TimerEvent: {}
+[9.921782] (-) TimerEvent: {}
+[10.021965] (-) TimerEvent: {}
+[10.122180] (-) TimerEvent: {}
+[10.222357] (-) TimerEvent: {}
+[10.322554] (-) TimerEvent: {}
+[10.422754] (-) TimerEvent: {}
+[10.522966] (-) TimerEvent: {}
+[10.623167] (-) TimerEvent: {}
+[10.723363] (-) TimerEvent: {}
+[10.823577] (-) TimerEvent: {}
+[10.923861] (-) TimerEvent: {}
+[11.024083] (-) TimerEvent: {}
+[11.124261] (-) TimerEvent: {}
+[11.224440] (-) TimerEvent: {}
+[11.324646] (-) TimerEvent: {}
+[11.424834] (-) TimerEvent: {}
+[11.525047] (-) TimerEvent: {}
+[11.625190] (-) TimerEvent: {}
+[11.725357] (-) TimerEvent: {}
+[11.825549] (-) TimerEvent: {}
+[11.925774] (-) TimerEvent: {}
+[12.025976] (-) TimerEvent: {}
+[12.126190] (-) TimerEvent: {}
+[12.226362] (-) TimerEvent: {}
+[12.326542] (-) TimerEvent: {}
+[12.426737] (-) TimerEvent: {}
+[12.526932] (-) TimerEvent: {}
+[12.627103] (-) TimerEvent: {}
+[12.727293] (-) TimerEvent: {}
+[12.827481] (-) TimerEvent: {}
+[12.927650] (-) TimerEvent: {}
+[13.027847] (-) TimerEvent: {}
+[13.128043] (-) TimerEvent: {}
+[13.228213] (-) TimerEvent: {}
+[13.328387] (-) TimerEvent: {}
+[13.428586] (-) TimerEvent: {}
+[13.528758] (-) TimerEvent: {}
+[13.628951] (-) TimerEvent: {}
+[13.729153] (-) TimerEvent: {}
+[13.829337] (-) TimerEvent: {}
+[13.929509] (-) TimerEvent: {}
+[14.029685] (-) TimerEvent: {}
+[14.129888] (-) TimerEvent: {}
+[14.230098] (-) TimerEvent: {}
+[14.330274] (-) TimerEvent: {}
+[14.430442] (-) TimerEvent: {}
+[14.530635] (-) TimerEvent: {}
+[14.630805] (-) TimerEvent: {}
+[14.730997] (-) TimerEvent: {}
+[14.831199] (-) TimerEvent: {}
+[14.931370] (-) TimerEvent: {}
+[15.031541] (-) TimerEvent: {}
+[15.131734] (-) TimerEvent: {}
+[15.231931] (-) TimerEvent: {}
+[15.332092] (-) TimerEvent: {}
+[15.432269] (-) TimerEvent: {}
+[15.532432] (-) TimerEvent: {}
+[15.632619] (-) TimerEvent: {}
+[15.732853] (-) TimerEvent: {}
+[15.833014] (-) TimerEvent: {}
+[15.933200] (-) TimerEvent: {}
+[16.033371] (-) TimerEvent: {}
+[16.133567] (-) TimerEvent: {}
+[16.233765] (-) TimerEvent: {}
+[16.333934] (-) TimerEvent: {}
+[16.434120] (-) TimerEvent: {}
+[16.534324] (-) TimerEvent: {}
+[16.634654] (-) TimerEvent: {}
+[16.734867] (-) TimerEvent: {}
+[16.835092] (-) TimerEvent: {}
+[16.935318] (-) TimerEvent: {}
+[17.035518] (-) TimerEvent: {}
+[17.135716] (-) TimerEvent: {}
+[17.235918] (-) TimerEvent: {}
+[17.336126] (-) TimerEvent: {}
+[17.436327] (-) TimerEvent: {}
+[17.536517] (-) TimerEvent: {}
+[17.636678] (-) TimerEvent: {}
+[17.736882] (-) TimerEvent: {}
+[17.837057] (-) TimerEvent: {}
+[17.937283] (-) TimerEvent: {}
+[18.037481] (-) TimerEvent: {}
+[18.137689] (-) TimerEvent: {}
+[18.237880] (-) TimerEvent: {}
+[18.338090] (-) TimerEvent: {}
+[18.438295] (-) TimerEvent: {}
+[18.538532] (-) TimerEvent: {}
+[18.638730] (-) TimerEvent: {}
+[18.738931] (-) TimerEvent: {}
+[18.839139] (-) TimerEvent: {}
+[18.939327] (-) TimerEvent: {}
+[19.005670] (reeman_bridge) StdoutLine: {'line': b'[100%] Linking CXX executable reeman_bridge_node\n'}
+[19.039421] (-) TimerEvent: {}
+[19.139616] (-) TimerEvent: {}
+[19.239826] (-) TimerEvent: {}
+[19.340095] (-) TimerEvent: {}
+[19.440410] (-) TimerEvent: {}
+[19.540713] (-) TimerEvent: {}
+[19.640992] (-) TimerEvent: {}
+[19.741190] (-) TimerEvent: {}
+[19.841364] (-) TimerEvent: {}
+[19.941567] (-) TimerEvent: {}
+[20.041788] (-) TimerEvent: {}
+[20.142025] (-) TimerEvent: {}
+[20.242261] (-) TimerEvent: {}
+[20.342586] (-) TimerEvent: {}
+[20.442926] (-) TimerEvent: {}
+[20.543136] (-) TimerEvent: {}
+[20.643332] (-) TimerEvent: {}
+[20.721816] (reeman_bridge) StdoutLine: {'line': b'[100%] Built target reeman_bridge_node\n'}
+[20.734297] (reeman_bridge) CommandEnded: {'returncode': 0}
+[20.734791] (reeman_bridge) JobProgress: {'identifier': 'reeman_bridge', 'progress': 'install'}
+[20.740964] (reeman_bridge) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/raisa/raisa-mobrob/build/reeman_bridge'], 'cwd': '/home/raisa/raisa-mobrob/build/reeman_bridge', 'env': OrderedDict([('USER', 'raisa'), ('SSH_CLIENT', '192.168.200.159 35274 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '77'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build/reeman_bridge'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.200.159 35274 192.168.200.52 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[20.743404] (-) TimerEvent: {}
+[20.747040] (reeman_bridge) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[20.747344] (reeman_bridge) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/reeman_bridge_node\n'}
+[20.756953] (reeman_bridge) StdoutLine: {'line': b'-- Set runtime path of "/home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/reeman_bridge_node" to ""\n'}
+[20.757113] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/rviz_waypoints_node\n'}
+[20.757323] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/waypoint_runner_node\n'}
+[20.757531] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/social_supervisor_node\n'}
+[20.757705] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/libreeman_bridge_lib.a\n'}
+[20.758481] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/include\n'}
+[20.758557] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/include/reeman_.hpp\n'}
+[20.758621] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/include/codec_.hpp\n'}
+[20.758827] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/include/math_.hpp\n'}
+[20.758976] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/include/http_.hpp\n'}
+[20.759041] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/include/social_.hpp\n'}
+[20.759101] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/include/markers_.hpp\n'}
+[20.759163] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/include/waypoint_queue_.hpp\n'}
+[20.759219] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/include/nav_monitor_.hpp\n'}
+[20.759276] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/include/map_.hpp\n'}
+[20.759328] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/lib/reeman_bridge/mock_reeman.py\n'}
+[20.759380] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/launch\n'}
+[20.759434] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/launch/bringup.launch.py\n'}
+[20.759483] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/launch/waypoints.launch.py\n'}
+[20.759531] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/config\n'}
+[20.759582] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/config/params.yaml\n'}
+[20.759632] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/rviz\n'}
+[20.759685] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/rviz/reeman.rviz\n'}
+[20.759738] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/environment/library_path.sh\n'}
+[20.759791] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/environment/library_path.dsv\n'}
+[20.759843] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/ament_index/resource_index/package_run_dependencies/reeman_bridge\n'}
+[20.759901] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/ament_index/resource_index/parent_prefix_path/reeman_bridge\n'}
+[20.759951] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/environment/ament_prefix_path.sh\n'}
+[20.760000] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/environment/ament_prefix_path.dsv\n'}
+[20.760056] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/environment/path.sh\n'}
+[20.760110] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/environment/path.dsv\n'}
+[20.760171] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/local_setup.bash\n'}
+[20.760223] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/local_setup.sh\n'}
+[20.760307] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/local_setup.zsh\n'}
+[20.760378] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/local_setup.dsv\n'}
+[20.760494] (reeman_bridge) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.dsv\n'}
+[20.760614] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/ament_index/resource_index/packages/reeman_bridge\n'}
+[20.760753] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/cmake/export_reeman_bridgeExport.cmake\n'}
+[20.761061] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/cmake/export_reeman_bridgeExport-noconfig.cmake\n'}
+[20.761303] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[20.761390] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[20.761437] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/cmake/reeman_bridgeConfig.cmake\n'}
+[20.761497] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/cmake/reeman_bridgeConfig-version.cmake\n'}
+[20.761554] (reeman_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/reeman_bridge/share/reeman_bridge/package.xml\n'}
+[20.761622] (reeman_bridge) CommandEnded: {'returncode': 0}
+[20.772959] (reeman_bridge) JobEnded: {'identifier': 'reeman_bridge', 'rc': 0}
+[20.773370] (-) EventReactorShutdown: {}

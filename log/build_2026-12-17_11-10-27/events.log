@@ -1,0 +1,721 @@
+[0.000000] (-) TimerEvent: {}
+[0.000052] (-) JobUnselected: {'identifier': 'raisa_social_nav'}
+[0.000124] (-) JobUnselected: {'identifier': 'raisa_vision'}
+[0.000230] (-) JobUnselected: {'identifier': 'reeman_bridge'}
+[0.000313] (-) JobUnselected: {'identifier': 'vision_face'}
+[0.000479] (-) JobUnselected: {'identifier': 'vision_hand'}
+[0.000516] (raisa_web) JobQueued: {'identifier': 'raisa_web', 'dependencies': OrderedDict()}
+[0.000533] (raisa_control) JobQueued: {'identifier': 'raisa_control', 'dependencies': OrderedDict([('reeman_bridge', '/home/raisa/raisa-mobrob/install/reeman_bridge')])}
+[0.000548] (raisa_web) JobStarted: {'identifier': 'raisa_web'}
+[0.099861] (-) TimerEvent: {}
+[0.200115] (-) TimerEvent: {}
+[0.300321] (-) TimerEvent: {}
+[0.400516] (-) TimerEvent: {}
+[0.466539] (raisa_web) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/raisa_web', 'build', '--build-base', '/home/raisa/raisa-mobrob/build/raisa_web/build', 'install', '--record', '/home/raisa/raisa-mobrob/build/raisa_web/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/raisa/raisa-mobrob/src/raisa_web', 'env': {'USER': 'raisa', 'SSH_CLIENT': '192.168.200.159 44606 22', 'LC_TIME': 'id_ID.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/raisa/raisa-mobrob/install/reeman_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/raisa', 'OLDPWD': '/home/raisa', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'id_ID.UTF-8', 'MAKEFLAGS': '-j2', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/raisa/raisa-mobrob/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'raisa', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '69', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'id_ID.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'id_ID.UTF-8', 'AMENT_PREFIX_PATH': '/home/raisa/raisa-mobrob/install/vision_hand:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/raisa_web:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'id_ID.UTF-8', 'LC_MEASUREMENT': 'id_ID.UTF-8', 'LC_IDENTIFICATION': 'id_ID.UTF-8', 'PWD': '/home/raisa/raisa-mobrob/build/raisa_web', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.200.159 44606 192.168.200.52 22', 'PYTHONPATH': '/home/raisa/raisa-mobrob/build/raisa_web/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages:/home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages:/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages:/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'id_ID.UTF-8', 'LC_PAPER': 'id_ID.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge'}, 'shell': False}
+[0.500631] (-) TimerEvent: {}
+[0.600850] (-) TimerEvent: {}
+[0.701772] (-) TimerEvent: {}
+[0.732572] (raisa_web) StdoutLine: {'line': b'running egg_info\n'}
+[0.735046] (raisa_web) StdoutLine: {'line': b'writing ../../build/raisa_web/raisa_web.egg-info/PKG-INFO\n'}
+[0.736193] (raisa_web) StdoutLine: {'line': b'writing dependency_links to ../../build/raisa_web/raisa_web.egg-info/dependency_links.txt\n'}
+[0.739423] (raisa_web) StdoutLine: {'line': b'writing entry points to ../../build/raisa_web/raisa_web.egg-info/entry_points.txt\n'}
+[0.741860] (raisa_web) StdoutLine: {'line': b'writing requirements to ../../build/raisa_web/raisa_web.egg-info/requires.txt\n'}
+[0.741977] (raisa_web) StdoutLine: {'line': b'writing top-level names to ../../build/raisa_web/raisa_web.egg-info/top_level.txt\n'}
+[0.743002] (raisa_web) StdoutLine: {'line': b"reading manifest file '../../build/raisa_web/raisa_web.egg-info/SOURCES.txt'\n"}
+[0.743553] (raisa_web) StdoutLine: {'line': b"writing manifest file '../../build/raisa_web/raisa_web.egg-info/SOURCES.txt'\n"}
+[0.743789] (raisa_web) StdoutLine: {'line': b'running build\n'}
+[0.745380] (raisa_web) StdoutLine: {'line': b'running build_py\n'}
+[0.745463] (raisa_web) StdoutLine: {'line': b'copying raisa_web/__init__.py -> /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web\n'}
+[0.745514] (raisa_web) StdoutLine: {'line': b'copying raisa_web/node.py -> /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web\n'}
+[0.745566] (raisa_web) StdoutLine: {'line': b'copying raisa_web/kiosk.py -> /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web\n'}
+[0.745862] (raisa_web) StdoutLine: {'line': b'copying raisa_web/mapimg.py -> /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web\n'}
+[0.746076] (raisa_web) StdoutLine: {'line': b'copying raisa_web/store.py -> /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web\n'}
+[0.746130] (raisa_web) StdoutLine: {'line': b'copying raisa_web/server.py -> /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web\n'}
+[0.746184] (raisa_web) StdoutLine: {'line': b'running install\n'}
+[0.746243] (raisa_web) StdoutLine: {'line': b'running install_lib\n'}
+[0.748012] (raisa_web) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web/__init__.py -> /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web\n'}
+[0.748132] (raisa_web) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web/node.py -> /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web\n'}
+[0.748200] (raisa_web) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web/kiosk.py -> /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web\n'}
+[0.748262] (raisa_web) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web/mapimg.py -> /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web\n'}
+[0.748324] (raisa_web) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web/store.py -> /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web\n'}
+[0.748439] (raisa_web) StdoutLine: {'line': b'copying /home/raisa/raisa-mobrob/build/raisa_web/build/lib/raisa_web/server.py -> /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web\n'}
+[0.748791] (raisa_web) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web/__init__.py to __init__.cpython-310.pyc\n'}
+[0.748884] (raisa_web) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web/node.py to node.cpython-310.pyc\n'}
+[0.756399] (raisa_web) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web/kiosk.py to kiosk.cpython-310.pyc\n'}
+[0.758797] (raisa_web) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web/mapimg.py to mapimg.cpython-310.pyc\n'}
+[0.761113] (raisa_web) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web/store.py to store.cpython-310.pyc\n'}
+[0.762031] (raisa_web) StdoutLine: {'line': b'byte-compiling /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web/server.py to server.cpython-310.pyc\n'}
+[0.762323] (raisa_web) StdoutLine: {'line': b'running install_data\n'}
+[0.762619] (raisa_web) StdoutLine: {'line': b'copying raisa_web/web/admin.html -> /home/raisa/raisa-mobrob/install/raisa_web/share/raisa_web/web\n'}
+[0.762863] (raisa_web) StdoutLine: {'line': b'copying raisa_web/web/kiosk.html -> /home/raisa/raisa-mobrob/install/raisa_web/share/raisa_web/web\n'}
+[0.764926] (raisa_web) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.765751] (raisa_web) StdoutLine: {'line': b"removing '/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web-0.1.0-py3.10.egg-info' (and everything under it)\n"}
+[0.766028] (raisa_web) StdoutLine: {'line': b'Copying ../../build/raisa_web/raisa_web.egg-info to /home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages/raisa_web-0.1.0-py3.10.egg-info\n'}
+[0.768451] (raisa_web) StdoutLine: {'line': b'running install_scripts\n'}
+[0.797936] (raisa_web) StdoutLine: {'line': b'Installing raisa_web script to /home/raisa/raisa-mobrob/install/raisa_web/lib/raisa_web\n'}
+[0.798657] (raisa_web) StdoutLine: {'line': b"writing list of installed files to '/home/raisa/raisa-mobrob/build/raisa_web/install.log'\n"}
+[0.802111] (-) TimerEvent: {}
+[0.845448] (raisa_web) CommandEnded: {'returncode': 0}
+[0.858320] (raisa_web) JobEnded: {'identifier': 'raisa_web', 'rc': 0}
+[0.859277] (raisa_control) JobStarted: {'identifier': 'raisa_control'}
+[0.864258] (raisa_control) JobProgress: {'identifier': 'raisa_control', 'progress': 'cmake'}
+[0.864711] (raisa_control) JobProgress: {'identifier': 'raisa_control', 'progress': 'build'}
+[0.865236] (raisa_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/raisa/raisa-mobrob/build/raisa_control'], 'cwd': '/home/raisa/raisa-mobrob/build/raisa_control', 'env': OrderedDict([('USER', 'raisa'), ('SSH_CLIENT', '192.168.200.159 44606 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MAKEFLAGS', '-j2'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/raisa/raisa-mobrob/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '69'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('AMENT_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/vision_hand:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/raisa_web:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build/raisa_control'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.200.159 44606 192.168.200.52 22'), ('PYTHONPATH', '/home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages:/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages:/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/vision_hand:/home/raisa/raisa-mobrob/install/raisa_web:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble')]), 'shell': False}
+[0.902478] (-) TimerEvent: {}
+[0.932981] (raisa_control) StdoutLine: {'line': b'[  5%] Built target gtest_main\n'}
+[0.956012] (raisa_control) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/raisa_control_lib.dir/src/testing/raisa_controller.cpp.o\n'}
+[0.984794] (raisa_control) StdoutLine: {'line': b'[ 14%] Built target gtest\n'}
+[0.997633] (raisa_control) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/raisa_control_lib.dir/utils/control_.cpp.o\n'}
+[1.002715] (-) TimerEvent: {}
+[1.104475] (-) TimerEvent: {}
+[1.205012] (-) TimerEvent: {}
+[1.305285] (-) TimerEvent: {}
+[1.405530] (-) TimerEvent: {}
+[1.505766] (-) TimerEvent: {}
+[1.606000] (-) TimerEvent: {}
+[1.706212] (-) TimerEvent: {}
+[1.806431] (-) TimerEvent: {}
+[1.906648] (-) TimerEvent: {}
+[2.006870] (-) TimerEvent: {}
+[2.107093] (-) TimerEvent: {}
+[2.207318] (-) TimerEvent: {}
+[2.307539] (-) TimerEvent: {}
+[2.407767] (-) TimerEvent: {}
+[2.507998] (-) TimerEvent: {}
+[2.608251] (-) TimerEvent: {}
+[2.708487] (-) TimerEvent: {}
+[2.808716] (-) TimerEvent: {}
+[2.909006] (-) TimerEvent: {}
+[3.009247] (-) TimerEvent: {}
+[3.109472] (-) TimerEvent: {}
+[3.209700] (-) TimerEvent: {}
+[3.309923] (-) TimerEvent: {}
+[3.410137] (-) TimerEvent: {}
+[3.510368] (-) TimerEvent: {}
+[3.610601] (-) TimerEvent: {}
+[3.710819] (-) TimerEvent: {}
+[3.811061] (-) TimerEvent: {}
+[3.911316] (-) TimerEvent: {}
+[3.995996] (raisa_control) StdoutLine: {'line': b'[ 20%] Building CXX object CMakeFiles/raisa_control_lib.dir/utils/mission_.cpp.o\n'}
+[4.011434] (-) TimerEvent: {}
+[4.111658] (-) TimerEvent: {}
+[4.211881] (-) TimerEvent: {}
+[4.312105] (-) TimerEvent: {}
+[4.412332] (-) TimerEvent: {}
+[4.512563] (-) TimerEvent: {}
+[4.612785] (-) TimerEvent: {}
+[4.713018] (-) TimerEvent: {}
+[4.813262] (-) TimerEvent: {}
+[4.913484] (-) TimerEvent: {}
+[5.013709] (-) TimerEvent: {}
+[5.113948] (-) TimerEvent: {}
+[5.214175] (-) TimerEvent: {}
+[5.314426] (-) TimerEvent: {}
+[5.414649] (-) TimerEvent: {}
+[5.514863] (-) TimerEvent: {}
+[5.615093] (-) TimerEvent: {}
+[5.715311] (-) TimerEvent: {}
+[5.815534] (-) TimerEvent: {}
+[5.915744] (-) TimerEvent: {}
+[6.015949] (-) TimerEvent: {}
+[6.116156] (-) TimerEvent: {}
+[6.216376] (-) TimerEvent: {}
+[6.248441] (raisa_control) StdoutLine: {'line': b'[ 22%] Building CXX object CMakeFiles/raisa_control_lib.dir/utils/missions_.cpp.o\n'}
+[6.316590] (-) TimerEvent: {}
+[6.416812] (-) TimerEvent: {}
+[6.517039] (-) TimerEvent: {}
+[6.617272] (-) TimerEvent: {}
+[6.717507] (-) TimerEvent: {}
+[6.817725] (-) TimerEvent: {}
+[6.917952] (-) TimerEvent: {}
+[7.018962] (-) TimerEvent: {}
+[7.119756] (-) TimerEvent: {}
+[7.220099] (-) TimerEvent: {}
+[7.320327] (-) TimerEvent: {}
+[7.420581] (-) TimerEvent: {}
+[7.520833] (-) TimerEvent: {}
+[7.621091] (-) TimerEvent: {}
+[7.721337] (-) TimerEvent: {}
+[7.821567] (-) TimerEvent: {}
+[7.921792] (-) TimerEvent: {}
+[8.022168] (-) TimerEvent: {}
+[8.122396] (-) TimerEvent: {}
+[8.222647] (-) TimerEvent: {}
+[8.322883] (-) TimerEvent: {}
+[8.423119] (-) TimerEvent: {}
+[8.523344] (-) TimerEvent: {}
+[8.623583] (-) TimerEvent: {}
+[8.723815] (-) TimerEvent: {}
+[8.824050] (-) TimerEvent: {}
+[8.924281] (-) TimerEvent: {}
+[9.024506] (-) TimerEvent: {}
+[9.124733] (-) TimerEvent: {}
+[9.224946] (-) TimerEvent: {}
+[9.325157] (-) TimerEvent: {}
+[9.425344] (-) TimerEvent: {}
+[9.526095] (-) TimerEvent: {}
+[9.626739] (-) TimerEvent: {}
+[9.726925] (-) TimerEvent: {}
+[9.827102] (-) TimerEvent: {}
+[9.927296] (-) TimerEvent: {}
+[10.027519] (-) TimerEvent: {}
+[10.127718] (-) TimerEvent: {}
+[10.227945] (-) TimerEvent: {}
+[10.328174] (-) TimerEvent: {}
+[10.428394] (-) TimerEvent: {}
+[10.528598] (-) TimerEvent: {}
+[10.628796] (-) TimerEvent: {}
+[10.729007] (-) TimerEvent: {}
+[10.829222] (-) TimerEvent: {}
+[10.929436] (-) TimerEvent: {}
+[11.029683] (-) TimerEvent: {}
+[11.129912] (-) TimerEvent: {}
+[11.230154] (-) TimerEvent: {}
+[11.330379] (-) TimerEvent: {}
+[11.430695] (-) TimerEvent: {}
+[11.530923] (-) TimerEvent: {}
+[11.631103] (-) TimerEvent: {}
+[11.731392] (-) TimerEvent: {}
+[11.831678] (-) TimerEvent: {}
+[11.931901] (-) TimerEvent: {}
+[12.032150] (-) TimerEvent: {}
+[12.132363] (-) TimerEvent: {}
+[12.232576] (-) TimerEvent: {}
+[12.332790] (-) TimerEvent: {}
+[12.432952] (-) TimerEvent: {}
+[12.533140] (-) TimerEvent: {}
+[12.633353] (-) TimerEvent: {}
+[12.733631] (-) TimerEvent: {}
+[12.833834] (-) TimerEvent: {}
+[12.934027] (-) TimerEvent: {}
+[13.034238] (-) TimerEvent: {}
+[13.134454] (-) TimerEvent: {}
+[13.234663] (-) TimerEvent: {}
+[13.334890] (-) TimerEvent: {}
+[13.435098] (-) TimerEvent: {}
+[13.535310] (-) TimerEvent: {}
+[13.635513] (-) TimerEvent: {}
+[13.735723] (-) TimerEvent: {}
+[13.835930] (-) TimerEvent: {}
+[13.936103] (-) TimerEvent: {}
+[14.036290] (-) TimerEvent: {}
+[14.136477] (-) TimerEvent: {}
+[14.236722] (-) TimerEvent: {}
+[14.336923] (-) TimerEvent: {}
+[14.437095] (-) TimerEvent: {}
+[14.537266] (-) TimerEvent: {}
+[14.637454] (-) TimerEvent: {}
+[14.737637] (-) TimerEvent: {}
+[14.837826] (-) TimerEvent: {}
+[14.938016] (-) TimerEvent: {}
+[15.038204] (-) TimerEvent: {}
+[15.138384] (-) TimerEvent: {}
+[15.238567] (-) TimerEvent: {}
+[15.338766] (-) TimerEvent: {}
+[15.438953] (-) TimerEvent: {}
+[15.539165] (-) TimerEvent: {}
+[15.639339] (-) TimerEvent: {}
+[15.739547] (-) TimerEvent: {}
+[15.839725] (-) TimerEvent: {}
+[15.939925] (-) TimerEvent: {}
+[16.040167] (-) TimerEvent: {}
+[16.140408] (-) TimerEvent: {}
+[16.240682] (-) TimerEvent: {}
+[16.340926] (-) TimerEvent: {}
+[16.441288] (-) TimerEvent: {}
+[16.541487] (-) TimerEvent: {}
+[16.641688] (-) TimerEvent: {}
+[16.741885] (-) TimerEvent: {}
+[16.842049] (-) TimerEvent: {}
+[16.942206] (-) TimerEvent: {}
+[17.042372] (-) TimerEvent: {}
+[17.142546] (-) TimerEvent: {}
+[17.242719] (-) TimerEvent: {}
+[17.342906] (-) TimerEvent: {}
+[17.443095] (-) TimerEvent: {}
+[17.543323] (-) TimerEvent: {}
+[17.643531] (-) TimerEvent: {}
+[17.743741] (-) TimerEvent: {}
+[17.843933] (-) TimerEvent: {}
+[17.944132] (-) TimerEvent: {}
+[18.044337] (-) TimerEvent: {}
+[18.144524] (-) TimerEvent: {}
+[18.244709] (-) TimerEvent: {}
+[18.344892] (-) TimerEvent: {}
+[18.445052] (-) TimerEvent: {}
+[18.545239] (-) TimerEvent: {}
+[18.645618] (-) TimerEvent: {}
+[18.745912] (-) TimerEvent: {}
+[18.846225] (-) TimerEvent: {}
+[18.946424] (-) TimerEvent: {}
+[19.046602] (-) TimerEvent: {}
+[19.146804] (-) TimerEvent: {}
+[19.246997] (-) TimerEvent: {}
+[19.347182] (-) TimerEvent: {}
+[19.447361] (-) TimerEvent: {}
+[19.547568] (-) TimerEvent: {}
+[19.647760] (-) TimerEvent: {}
+[19.747945] (-) TimerEvent: {}
+[19.848103] (-) TimerEvent: {}
+[19.948277] (-) TimerEvent: {}
+[20.048472] (-) TimerEvent: {}
+[20.148652] (-) TimerEvent: {}
+[20.248971] (-) TimerEvent: {}
+[20.349174] (-) TimerEvent: {}
+[20.449396] (-) TimerEvent: {}
+[20.549626] (-) TimerEvent: {}
+[20.649824] (-) TimerEvent: {}
+[20.750005] (-) TimerEvent: {}
+[20.850172] (-) TimerEvent: {}
+[20.950385] (-) TimerEvent: {}
+[21.050581] (-) TimerEvent: {}
+[21.150780] (-) TimerEvent: {}
+[21.251010] (-) TimerEvent: {}
+[21.351245] (-) TimerEvent: {}
+[21.451473] (-) TimerEvent: {}
+[21.551680] (-) TimerEvent: {}
+[21.651911] (-) TimerEvent: {}
+[21.752106] (-) TimerEvent: {}
+[21.852324] (-) TimerEvent: {}
+[21.929796] (raisa_control) StdoutLine: {'line': b'[ 25%] Linking CXX static library libraisa_control_lib.a\n'}
+[21.952430] (-) TimerEvent: {}
+[22.052642] (-) TimerEvent: {}
+[22.152826] (-) TimerEvent: {}
+[22.253026] (-) TimerEvent: {}
+[22.353213] (-) TimerEvent: {}
+[22.406860] (raisa_control) StdoutLine: {'line': b'[ 37%] Built target raisa_control_lib\n'}
+[22.426025] (raisa_control) StdoutLine: {'line': b'[ 42%] Building CXX object CMakeFiles/control.dir/src/mission/control.cpp.o\n'}
+[22.426204] (raisa_control) StdoutLine: {'line': b'[ 42%] Building CXX object CMakeFiles/testing.dir/src/mission/testing.cpp.o\n'}
+[22.453321] (-) TimerEvent: {}
+[22.553529] (-) TimerEvent: {}
+[22.653746] (-) TimerEvent: {}
+[22.753963] (-) TimerEvent: {}
+[22.854196] (-) TimerEvent: {}
+[22.954593] (-) TimerEvent: {}
+[23.054821] (-) TimerEvent: {}
+[23.155066] (-) TimerEvent: {}
+[23.255276] (-) TimerEvent: {}
+[23.355462] (-) TimerEvent: {}
+[23.455729] (-) TimerEvent: {}
+[23.555944] (-) TimerEvent: {}
+[23.656265] (-) TimerEvent: {}
+[23.756507] (-) TimerEvent: {}
+[23.856735] (-) TimerEvent: {}
+[23.956954] (-) TimerEvent: {}
+[24.057165] (-) TimerEvent: {}
+[24.157408] (-) TimerEvent: {}
+[24.257667] (-) TimerEvent: {}
+[24.357910] (-) TimerEvent: {}
+[24.458140] (-) TimerEvent: {}
+[24.558363] (-) TimerEvent: {}
+[24.658748] (-) TimerEvent: {}
+[24.759078] (-) TimerEvent: {}
+[24.859334] (-) TimerEvent: {}
+[24.959546] (-) TimerEvent: {}
+[25.059762] (-) TimerEvent: {}
+[25.159967] (-) TimerEvent: {}
+[25.260211] (-) TimerEvent: {}
+[25.360438] (-) TimerEvent: {}
+[25.460746] (-) TimerEvent: {}
+[25.560955] (-) TimerEvent: {}
+[25.576979] (raisa_control) StdoutLine: {'line': b'[ 45%] Linking CXX executable control\n'}
+[25.601376] (raisa_control) StdoutLine: {'line': b'[ 48%] Linking CXX executable testing\n'}
+[25.661079] (-) TimerEvent: {}
+[25.761395] (-) TimerEvent: {}
+[25.861766] (-) TimerEvent: {}
+[25.962213] (-) TimerEvent: {}
+[26.062618] (-) TimerEvent: {}
+[26.163323] (-) TimerEvent: {}
+[26.263595] (-) TimerEvent: {}
+[26.363830] (-) TimerEvent: {}
+[26.464245] (-) TimerEvent: {}
+[26.564614] (-) TimerEvent: {}
+[26.666228] (-) TimerEvent: {}
+[26.766718] (-) TimerEvent: {}
+[26.867366] (-) TimerEvent: {}
+[26.967896] (-) TimerEvent: {}
+[27.068153] (-) TimerEvent: {}
+[27.170267] (-) TimerEvent: {}
+[27.270600] (-) TimerEvent: {}
+[27.370860] (-) TimerEvent: {}
+[27.471122] (-) TimerEvent: {}
+[27.571728] (-) TimerEvent: {}
+[27.672384] (-) TimerEvent: {}
+[27.773013] (-) TimerEvent: {}
+[27.873557] (-) TimerEvent: {}
+[27.979009] (-) TimerEvent: {}
+[28.079232] (-) TimerEvent: {}
+[28.169333] (raisa_control) StdoutLine: {'line': b'[ 48%] Built target control\n'}
+[28.183099] (-) TimerEvent: {}
+[28.197251] (raisa_control) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/mission_server.dir/src/mission/mission_server.cpp.o\n'}
+[28.273872] (raisa_control) StdoutLine: {'line': b'[ 51%] Built target testing\n'}
+[28.283196] (-) TimerEvent: {}
+[28.295413] (raisa_control) StdoutLine: {'line': b'[ 54%] Building CXX object CMakeFiles/gesture_mission.dir/src/mission/gesture_mission.cpp.o\n'}
+[28.383331] (-) TimerEvent: {}
+[28.483560] (-) TimerEvent: {}
+[28.583806] (-) TimerEvent: {}
+[28.684054] (-) TimerEvent: {}
+[28.784293] (-) TimerEvent: {}
+[28.884546] (-) TimerEvent: {}
+[28.984777] (-) TimerEvent: {}
+[29.085034] (-) TimerEvent: {}
+[29.185259] (-) TimerEvent: {}
+[29.285487] (-) TimerEvent: {}
+[29.386729] (-) TimerEvent: {}
+[29.487341] (-) TimerEvent: {}
+[29.588763] (-) TimerEvent: {}
+[29.688946] (-) TimerEvent: {}
+[29.789182] (-) TimerEvent: {}
+[29.889428] (-) TimerEvent: {}
+[29.989678] (-) TimerEvent: {}
+[30.089933] (-) TimerEvent: {}
+[30.190171] (-) TimerEvent: {}
+[30.290417] (-) TimerEvent: {}
+[30.390648] (-) TimerEvent: {}
+[30.490887] (-) TimerEvent: {}
+[30.591228] (-) TimerEvent: {}
+[30.691460] (-) TimerEvent: {}
+[30.791683] (-) TimerEvent: {}
+[30.891929] (-) TimerEvent: {}
+[30.992369] (-) TimerEvent: {}
+[31.092584] (-) TimerEvent: {}
+[31.190594] (raisa_control) StdoutLine: {'line': b'[ 57%] Linking CXX executable mission_server\n'}
+[31.192689] (-) TimerEvent: {}
+[31.292908] (-) TimerEvent: {}
+[31.367431] (raisa_control) StdoutLine: {'line': b'[ 60%] Linking CXX executable gesture_mission\n'}
+[31.393037] (-) TimerEvent: {}
+[31.493288] (-) TimerEvent: {}
+[31.593575] (-) TimerEvent: {}
+[31.694037] (-) TimerEvent: {}
+[31.794454] (-) TimerEvent: {}
+[31.895744] (-) TimerEvent: {}
+[31.996115] (-) TimerEvent: {}
+[32.096525] (-) TimerEvent: {}
+[32.197622] (-) TimerEvent: {}
+[32.297892] (-) TimerEvent: {}
+[32.398859] (-) TimerEvent: {}
+[32.499176] (-) TimerEvent: {}
+[32.599585] (-) TimerEvent: {}
+[32.699989] (-) TimerEvent: {}
+[32.800309] (-) TimerEvent: {}
+[32.900598] (-) TimerEvent: {}
+[33.000849] (-) TimerEvent: {}
+[33.101078] (-) TimerEvent: {}
+[33.201286] (-) TimerEvent: {}
+[33.301558] (-) TimerEvent: {}
+[33.401776] (-) TimerEvent: {}
+[33.505138] (-) TimerEvent: {}
+[33.607941] (-) TimerEvent: {}
+[33.708128] (-) TimerEvent: {}
+[33.776416] (raisa_control) StdoutLine: {'line': b'[ 60%] Built target mission_server\n'}
+[33.797901] (raisa_control) StdoutLine: {'line': b'[ 62%] Linking CXX executable test_vision\n'}
+[33.808246] (-) TimerEvent: {}
+[33.845339] (raisa_control) StdoutLine: {'line': b'[ 62%] Built target gesture_mission\n'}
+[33.862320] (raisa_control) StdoutLine: {'line': b'[ 65%] Linking CXX executable test_fusion\n'}
+[33.908353] (-) TimerEvent: {}
+[34.008595] (-) TimerEvent: {}
+[34.102189] (raisa_control) StdoutLine: {'line': b'[ 68%] Built target test_vision\n'}
+[34.108709] (-) TimerEvent: {}
+[34.120137] (raisa_control) StdoutLine: {'line': b'[ 71%] Linking CXX executable test_servo\n'}
+[34.123372] (raisa_control) StdoutLine: {'line': b'[ 74%] Built target test_fusion\n'}
+[34.143787] (raisa_control) StdoutLine: {'line': b'[ 77%] Building CXX object CMakeFiles/test_center.dir/test/test_center.cpp.o\n'}
+[34.208825] (-) TimerEvent: {}
+[34.309046] (-) TimerEvent: {}
+[34.369368] (raisa_control) StdoutLine: {'line': b'[ 80%] Built target test_servo\n'}
+[34.390576] (raisa_control) StdoutLine: {'line': b'[ 82%] Linking CXX executable test_gesture\n'}
+[34.409157] (-) TimerEvent: {}
+[34.509369] (-) TimerEvent: {}
+[34.609583] (-) TimerEvent: {}
+[34.667368] (raisa_control) StdoutLine: {'line': b'[ 85%] Built target test_gesture\n'}
+[34.684777] (raisa_control) StdoutLine: {'line': b'[ 88%] Building CXX object CMakeFiles/test_mission.dir/test/test_mission.cpp.o\n'}
+[34.709679] (-) TimerEvent: {}
+[34.809894] (-) TimerEvent: {}
+[34.910344] (-) TimerEvent: {}
+[35.010622] (-) TimerEvent: {}
+[35.110851] (-) TimerEvent: {}
+[35.211079] (-) TimerEvent: {}
+[35.311302] (-) TimerEvent: {}
+[35.411574] (-) TimerEvent: {}
+[35.511822] (-) TimerEvent: {}
+[35.612066] (-) TimerEvent: {}
+[35.712315] (-) TimerEvent: {}
+[35.812811] (-) TimerEvent: {}
+[35.913055] (-) TimerEvent: {}
+[36.013307] (-) TimerEvent: {}
+[36.113953] (-) TimerEvent: {}
+[36.214180] (-) TimerEvent: {}
+[36.314413] (-) TimerEvent: {}
+[36.414639] (-) TimerEvent: {}
+[36.514877] (-) TimerEvent: {}
+[36.615492] (-) TimerEvent: {}
+[36.715725] (-) TimerEvent: {}
+[36.816033] (-) TimerEvent: {}
+[36.916287] (-) TimerEvent: {}
+[37.016531] (-) TimerEvent: {}
+[37.116902] (-) TimerEvent: {}
+[37.217279] (-) TimerEvent: {}
+[37.317509] (-) TimerEvent: {}
+[37.417715] (-) TimerEvent: {}
+[37.517946] (-) TimerEvent: {}
+[37.618144] (-) TimerEvent: {}
+[37.718362] (-) TimerEvent: {}
+[37.818576] (-) TimerEvent: {}
+[37.918802] (-) TimerEvent: {}
+[38.019044] (-) TimerEvent: {}
+[38.039193] (raisa_control) StdoutLine: {'line': b'[ 91%] Linking CXX executable test_mission\n'}
+[38.119163] (-) TimerEvent: {}
+[38.219383] (-) TimerEvent: {}
+[38.319624] (-) TimerEvent: {}
+[38.367449] (raisa_control) StdoutLine: {'line': b'[ 91%] Built target test_mission\n'}
+[38.390666] (raisa_control) StdoutLine: {'line': b'[ 94%] Building CXX object CMakeFiles/test_missions.dir/test/test_missions.cpp.o\n'}
+[38.420935] (-) TimerEvent: {}
+[38.521221] (-) TimerEvent: {}
+[38.621587] (-) TimerEvent: {}
+[38.722006] (-) TimerEvent: {}
+[38.822338] (-) TimerEvent: {}
+[38.922588] (-) TimerEvent: {}
+[39.022820] (-) TimerEvent: {}
+[39.123050] (-) TimerEvent: {}
+[39.223282] (-) TimerEvent: {}
+[39.323512] (-) TimerEvent: {}
+[39.423753] (-) TimerEvent: {}
+[39.523956] (-) TimerEvent: {}
+[39.624201] (-) TimerEvent: {}
+[39.724427] (-) TimerEvent: {}
+[39.824659] (-) TimerEvent: {}
+[39.924899] (-) TimerEvent: {}
+[40.025131] (-) TimerEvent: {}
+[40.125352] (-) TimerEvent: {}
+[40.225573] (-) TimerEvent: {}
+[40.325828] (-) TimerEvent: {}
+[40.426067] (-) TimerEvent: {}
+[40.526303] (-) TimerEvent: {}
+[40.626537] (-) TimerEvent: {}
+[40.726764] (-) TimerEvent: {}
+[40.826952] (-) TimerEvent: {}
+[40.927176] (-) TimerEvent: {}
+[41.027401] (-) TimerEvent: {}
+[41.127621] (-) TimerEvent: {}
+[41.227844] (-) TimerEvent: {}
+[41.328075] (-) TimerEvent: {}
+[41.428306] (-) TimerEvent: {}
+[41.528531] (-) TimerEvent: {}
+[41.628743] (-) TimerEvent: {}
+[41.728940] (-) TimerEvent: {}
+[41.829163] (-) TimerEvent: {}
+[41.929400] (-) TimerEvent: {}
+[42.029636] (-) TimerEvent: {}
+[42.129872] (-) TimerEvent: {}
+[42.230102] (-) TimerEvent: {}
+[42.330332] (-) TimerEvent: {}
+[42.430563] (-) TimerEvent: {}
+[42.530795] (-) TimerEvent: {}
+[42.631093] (-) TimerEvent: {}
+[42.731323] (-) TimerEvent: {}
+[42.831566] (-) TimerEvent: {}
+[42.931832] (-) TimerEvent: {}
+[43.032068] (-) TimerEvent: {}
+[43.132292] (-) TimerEvent: {}
+[43.232509] (-) TimerEvent: {}
+[43.332721] (-) TimerEvent: {}
+[43.432951] (-) TimerEvent: {}
+[43.533272] (-) TimerEvent: {}
+[43.633490] (-) TimerEvent: {}
+[43.733698] (-) TimerEvent: {}
+[43.833924] (-) TimerEvent: {}
+[43.934137] (-) TimerEvent: {}
+[44.034376] (-) TimerEvent: {}
+[44.134591] (-) TimerEvent: {}
+[44.234968] (-) TimerEvent: {}
+[44.335194] (-) TimerEvent: {}
+[44.435459] (-) TimerEvent: {}
+[44.535678] (-) TimerEvent: {}
+[44.635913] (-) TimerEvent: {}
+[44.736184] (-) TimerEvent: {}
+[44.836769] (-) TimerEvent: {}
+[44.937238] (-) TimerEvent: {}
+[45.037453] (-) TimerEvent: {}
+[45.137674] (-) TimerEvent: {}
+[45.237894] (-) TimerEvent: {}
+[45.338106] (-) TimerEvent: {}
+[45.438319] (-) TimerEvent: {}
+[45.538629] (-) TimerEvent: {}
+[45.639749] (-) TimerEvent: {}
+[45.742392] (-) TimerEvent: {}
+[45.844983] (-) TimerEvent: {}
+[45.945203] (-) TimerEvent: {}
+[46.045748] (-) TimerEvent: {}
+[46.145948] (-) TimerEvent: {}
+[46.246162] (-) TimerEvent: {}
+[46.346379] (-) TimerEvent: {}
+[46.446713] (-) TimerEvent: {}
+[46.546940] (-) TimerEvent: {}
+[46.647157] (-) TimerEvent: {}
+[46.747373] (-) TimerEvent: {}
+[46.847583] (-) TimerEvent: {}
+[46.947794] (-) TimerEvent: {}
+[47.048024] (-) TimerEvent: {}
+[47.148238] (-) TimerEvent: {}
+[47.248455] (-) TimerEvent: {}
+[47.348671] (-) TimerEvent: {}
+[47.448899] (-) TimerEvent: {}
+[47.549115] (-) TimerEvent: {}
+[47.649349] (-) TimerEvent: {}
+[47.749564] (-) TimerEvent: {}
+[47.849779] (-) TimerEvent: {}
+[47.950015] (-) TimerEvent: {}
+[48.050257] (-) TimerEvent: {}
+[48.150482] (-) TimerEvent: {}
+[48.250785] (-) TimerEvent: {}
+[48.351024] (-) TimerEvent: {}
+[48.451309] (-) TimerEvent: {}
+[48.551598] (-) TimerEvent: {}
+[48.651924] (-) TimerEvent: {}
+[48.752197] (-) TimerEvent: {}
+[48.781301] (raisa_control) StdoutLine: {'line': b'[ 97%] Linking CXX executable test_center\n'}
+[48.852312] (-) TimerEvent: {}
+[48.952520] (-) TimerEvent: {}
+[49.052729] (-) TimerEvent: {}
+[49.152975] (-) TimerEvent: {}
+[49.253208] (-) TimerEvent: {}
+[49.353476] (-) TimerEvent: {}
+[49.453945] (-) TimerEvent: {}
+[49.554189] (-) TimerEvent: {}
+[49.654447] (-) TimerEvent: {}
+[49.754797] (-) TimerEvent: {}
+[49.855080] (-) TimerEvent: {}
+[49.955356] (-) TimerEvent: {}
+[50.055571] (-) TimerEvent: {}
+[50.155779] (-) TimerEvent: {}
+[50.255950] (-) TimerEvent: {}
+[50.356166] (-) TimerEvent: {}
+[50.456560] (-) TimerEvent: {}
+[50.556780] (-) TimerEvent: {}
+[50.656961] (-) TimerEvent: {}
+[50.757192] (-) TimerEvent: {}
+[50.857409] (-) TimerEvent: {}
+[50.957633] (-) TimerEvent: {}
+[51.057871] (-) TimerEvent: {}
+[51.158933] (-) TimerEvent: {}
+[51.259152] (-) TimerEvent: {}
+[51.333550] (raisa_control) StdoutLine: {'line': b'[ 97%] Built target test_center\n'}
+[51.359264] (-) TimerEvent: {}
+[51.459686] (-) TimerEvent: {}
+[51.559943] (-) TimerEvent: {}
+[51.660161] (-) TimerEvent: {}
+[51.760373] (-) TimerEvent: {}
+[51.860581] (-) TimerEvent: {}
+[51.960767] (-) TimerEvent: {}
+[52.061015] (-) TimerEvent: {}
+[52.161196] (-) TimerEvent: {}
+[52.261377] (-) TimerEvent: {}
+[52.361547] (-) TimerEvent: {}
+[52.461730] (-) TimerEvent: {}
+[52.561933] (-) TimerEvent: {}
+[52.662107] (-) TimerEvent: {}
+[52.762267] (-) TimerEvent: {}
+[52.862437] (-) TimerEvent: {}
+[52.962623] (-) TimerEvent: {}
+[53.062811] (-) TimerEvent: {}
+[53.162983] (-) TimerEvent: {}
+[53.263148] (-) TimerEvent: {}
+[53.363334] (-) TimerEvent: {}
+[53.463521] (-) TimerEvent: {}
+[53.563721] (-) TimerEvent: {}
+[53.663913] (-) TimerEvent: {}
+[53.764082] (-) TimerEvent: {}
+[53.864250] (-) TimerEvent: {}
+[53.964448] (-) TimerEvent: {}
+[54.064645] (-) TimerEvent: {}
+[54.164816] (-) TimerEvent: {}
+[54.265026] (-) TimerEvent: {}
+[54.365233] (-) TimerEvent: {}
+[54.465417] (-) TimerEvent: {}
+[54.565779] (-) TimerEvent: {}
+[54.665979] (-) TimerEvent: {}
+[54.766141] (-) TimerEvent: {}
+[54.866311] (-) TimerEvent: {}
+[54.966510] (-) TimerEvent: {}
+[55.066682] (-) TimerEvent: {}
+[55.166880] (-) TimerEvent: {}
+[55.267053] (-) TimerEvent: {}
+[55.367225] (-) TimerEvent: {}
+[55.467416] (-) TimerEvent: {}
+[55.567631] (-) TimerEvent: {}
+[55.667795] (-) TimerEvent: {}
+[55.767919] (-) TimerEvent: {}
+[55.868084] (-) TimerEvent: {}
+[55.968259] (-) TimerEvent: {}
+[56.068455] (-) TimerEvent: {}
+[56.168640] (-) TimerEvent: {}
+[56.268844] (-) TimerEvent: {}
+[56.369016] (-) TimerEvent: {}
+[56.469194] (-) TimerEvent: {}
+[56.569366] (-) TimerEvent: {}
+[56.669725] (-) TimerEvent: {}
+[56.769952] (-) TimerEvent: {}
+[56.870151] (-) TimerEvent: {}
+[56.970338] (-) TimerEvent: {}
+[57.010523] (raisa_control) StdoutLine: {'line': b'[100%] Linking CXX executable test_missions\n'}
+[57.070463] (-) TimerEvent: {}
+[57.170684] (-) TimerEvent: {}
+[57.270914] (-) TimerEvent: {}
+[57.371137] (-) TimerEvent: {}
+[57.471397] (-) TimerEvent: {}
+[57.571653] (-) TimerEvent: {}
+[57.671982] (-) TimerEvent: {}
+[57.772260] (-) TimerEvent: {}
+[57.872534] (-) TimerEvent: {}
+[57.972825] (-) TimerEvent: {}
+[58.073032] (-) TimerEvent: {}
+[58.173251] (-) TimerEvent: {}
+[58.273479] (-) TimerEvent: {}
+[58.373674] (-) TimerEvent: {}
+[58.473893] (-) TimerEvent: {}
+[58.574117] (-) TimerEvent: {}
+[58.674339] (-) TimerEvent: {}
+[58.774575] (-) TimerEvent: {}
+[58.874802] (-) TimerEvent: {}
+[58.974935] (-) TimerEvent: {}
+[59.075105] (-) TimerEvent: {}
+[59.175369] (-) TimerEvent: {}
+[59.275671] (-) TimerEvent: {}
+[59.375964] (-) TimerEvent: {}
+[59.414850] (raisa_control) StdoutLine: {'line': b'[100%] Built target test_missions\n'}
+[59.423385] (raisa_control) CommandEnded: {'returncode': 0}
+[59.423875] (raisa_control) JobProgress: {'identifier': 'raisa_control', 'progress': 'install'}
+[59.429987] (raisa_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/raisa/raisa-mobrob/build/raisa_control'], 'cwd': '/home/raisa/raisa-mobrob/build/raisa_control', 'env': OrderedDict([('USER', 'raisa'), ('SSH_CLIENT', '192.168.200.159 44606 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('MAKEFLAGS', '-j2'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/raisa/raisa-mobrob/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '69'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('AMENT_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/vision_hand:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/raisa_web:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build/raisa_control'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.200.159 44606 192.168.200.52 22'), ('PYTHONPATH', '/home/raisa/raisa-mobrob/install/vision_hand/lib/python3.10/site-packages:/home/raisa/raisa-mobrob/install/raisa_web/lib/python3.10/site-packages:/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/vision_hand:/home/raisa/raisa-mobrob/install/raisa_web:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble')]), 'shell': False}
+[59.436035] (raisa_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[59.437147] (raisa_control) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/control\n'}
+[59.449737] (raisa_control) StdoutLine: {'line': b'-- Set runtime path of "/home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/control" to ""\n'}
+[59.450026] (raisa_control) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/testing\n'}
+[59.462884] (raisa_control) StdoutLine: {'line': b'-- Set runtime path of "/home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/testing" to ""\n'}
+[59.463097] (raisa_control) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/mission_server\n'}
+[59.478789] (raisa_control) StdoutLine: {'line': b'-- Set runtime path of "/home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/mission_server" to ""\n'}
+[59.478978] (-) TimerEvent: {}
+[59.479003] (raisa_control) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/gesture_mission\n'}
+[59.488327] (raisa_control) StdoutLine: {'line': b'-- Set runtime path of "/home/raisa/raisa-mobrob/install/raisa_control/lib/raisa_control/gesture_mission" to ""\n'}
+[59.488487] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch\n'}
+[59.488769] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch/control.launch.py\n'}
+[59.488853] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/launch/gesture.launch.py\n'}
+[59.488929] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config\n'}
+[59.488997] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config/config.yaml\n'}
+[59.489057] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/config/gesture.yaml\n'}
+[59.489110] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/package_run_dependencies/raisa_control\n'}
+[59.489169] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/parent_prefix_path/raisa_control\n'}
+[59.489228] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/ament_prefix_path.sh\n'}
+[59.489287] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/ament_prefix_path.dsv\n'}
+[59.489345] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/path.sh\n'}
+[59.489404] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/environment/path.dsv\n'}
+[59.489562] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.bash\n'}
+[59.489643] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.sh\n'}
+[59.489705] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.zsh\n'}
+[59.489763] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/local_setup.dsv\n'}
+[59.489820] (raisa_control) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/package.dsv\n'}
+[59.489895] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/ament_index/resource_index/packages/raisa_control\n'}
+[59.489956] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/cmake/raisa_controlConfig.cmake\n'}
+[59.490012] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/cmake/raisa_controlConfig-version.cmake\n'}
+[59.490068] (raisa_control) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/raisa_control/share/raisa_control/package.xml\n'}
+[59.491969] (raisa_control) CommandEnded: {'returncode': 0}
+[59.500781] (raisa_control) JobEnded: {'identifier': 'raisa_control', 'rc': 0}
+[59.501254] (-) EventReactorShutdown: {}

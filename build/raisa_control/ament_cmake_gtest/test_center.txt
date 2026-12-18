@@ -1,0 +1,54 @@
+-- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+ - /home/raisa/raisa-mobrob/build/raisa_control/test_center --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml
+
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from CenterTest
+[ RUN      ] CenterTest.EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself
+[INFO] [1797584732.037006102] [raisa_controller]: centeringFace: source=vision_face, hold 0.5 s, timeout 5 s
+[INFO] [1797584732.037386388] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797584732.037416522] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[INFO] [1797584732.540702823] [raisa_controller]: CENTERING SUCCES !!
+[       OK ] CenterTest.EngagesWhenVisionFaceReportsOnTargetAndNeverDrivesItself (4037 ms)
+[ RUN      ] CenterTest.DoneNeedsTheHorizontalOffsetAndTheDistanceNotTheStateString
+[INFO] [1797584736.061084589] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+[INFO] [1797584736.061373414] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797584736.061391754] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[ERROR] [1797584737.271307051] [raisa_controller]: centeringFace: no face engaged in 1 s
+[INFO] [1797584740.297671197] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+[INFO] [1797584740.298007586] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797584740.298024407] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[ERROR] [1797584741.508031597] [raisa_controller]: centeringFace: no face engaged in 1 s
+[INFO] [1797584744.554039646] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 3 s
+[INFO] [1797584744.554923865] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797584744.554949865] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[INFO] [1797584744.858361675] [raisa_controller]: CENTERING SUCCES !!
+[       OK ] CenterTest.DoneNeedsTheHorizontalOffsetAndTheDistanceNotTheStateString (11829 ms)
+[ RUN      ] CenterTest.TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff
+[INFO] [1797584747.900493618] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 2 s
+[INFO] [1797584747.901059069] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797584747.901083994] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[ERROR] [1797584749.415684357] [raisa_controller]: centeringFace: no face engaged in 2 s
+[       OK ] CenterTest.TimesOutWhileVisionFaceIsStillApproachingAndStaysHandsOff (4553 ms)
+[ RUN      ] CenterTest.LostFaceDoesNotCountAsEngaged
+[INFO] [1797584752.447724246] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+[INFO] [1797584752.448056440] [raisa_controller]: centeringFace: vision_face drives (autonomous)
+[INFO] [1797584752.448076380] [raisa_controller]: centeringFace: centred (-1.1 deg) and at distance (0.52 m, +0 cm from face_dist)
+[ERROR] [1797584753.657543243] [raisa_controller]: centeringFace: no face engaged in 1 s
+[       OK ] CenterTest.LostFaceDoesNotCountAsEngaged (4242 ms)
+[ RUN      ] CenterTest.NoVisionFaceAtAllTimesOut
+[INFO] [1797584753.681484509] [raisa_controller]: centeringFace: source=vision_face, hold 0.3 s, timeout 1 s
+[INFO] [1797584753.681617491] [raisa_controller]: centeringFace: no vision_face/state (is vision_face running?)
+[ERROR] [1797584754.681725767] [raisa_controller]: centeringFace: no face engaged in 1 s
+[       OK ] CenterTest.NoVisionFaceAtAllTimesOut (1011 ms)
+[----------] 5 tests from CenterTest (25672 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (25676 ms total)
+[  PASSED  ] 5 tests.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml'
+-- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_center.gtest.xml'

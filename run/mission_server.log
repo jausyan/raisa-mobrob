@@ -1,0 +1,10 @@
+[INFO] [1797583800.012871133] [raisa_controller]: mission_server: waiting for mission/command (delivery | guide) from the web panel
+[INFO] [1797583934.513892786] [raisa_controller]: === guide START ===
+[INFO] [1797583934.514178393] [raisa_controller]: centeringFace: source=vision_face, hold 1.5 s, timeout 25 s
+[INFO] [1797583934.514304462] [raisa_controller]: centeringFace: vision_face pose-only, servoing here
+[INFO] [1797583944.213897671] [raisa_controller]: centeringFace: pose-only, aligning to vision_face's face_dist = 0.50 m
+[ERROR] [1797583959.515064897] [raisa_controller]: centeringFace: no face engaged in 25 s
+[WARN] [1797583959.515509536] [raisa_controller]: approach: no face engaged at Pintu Masuk, carrying on
+[INFO] [1797583963.115004140] [raisa_controller]: moveTo (-4.11, 0.80) heading -0.68
+[INFO] [1797584100.614372026] [raisa_controller]: moveTo: arrived (-4.11, 0.80)
+[INFO] [1797584108.614951600] [raisa_controller]: === guide DONE ===

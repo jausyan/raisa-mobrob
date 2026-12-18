@@ -1,0 +1,299 @@
+[0.000000] (-) TimerEvent: {}
+[0.000379] (-) JobUnselected: {'identifier': 'raisa_control'}
+[0.000691] (-) JobUnselected: {'identifier': 'raisa_social_nav'}
+[0.000717] (-) JobUnselected: {'identifier': 'raisa_vision'}
+[0.000733] (-) JobUnselected: {'identifier': 'reeman_bridge'}
+[0.000754] (vision_face) JobQueued: {'identifier': 'vision_face', 'dependencies': OrderedDict()}
+[0.000811] (vision_face) JobStarted: {'identifier': 'vision_face'}
+[0.005824] (vision_face) JobProgress: {'identifier': 'vision_face', 'progress': 'cmake'}
+[0.006358] (vision_face) JobProgress: {'identifier': 'vision_face', 'progress': 'build'}
+[0.006881] (vision_face) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/raisa/raisa-mobrob/build/vision_face', '--', '-j4', '-l4'], 'cwd': '/home/raisa/raisa-mobrob/build/vision_face', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'raisa'), ('SSH_CLIENT', '192.168.200.159 46224 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('BUN_INSTALL', '/home/raisa/.bun'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa/raisa-mobrob/script'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/raisa/raisa-mobrob/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/raisa/.local/bin:/home/raisa/bin:/home/raisa/.bun/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build/vision_face'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.200.159 46224 192.168.200.52 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble')]), 'shell': False}
+[0.039431] (vision_face) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target vision_face_lib\x1b[0m\n'}
+[0.046061] (vision_face) StdoutLine: {'line': b'[  8%] Built target gtest_main\n'}
+[0.049679] (vision_face) StdoutLine: {'line': b'[ 17%] Built target gtest\n'}
+[0.052838] (vision_face) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/vision_face_lib.dir/utils/face_servo_.cpp.o\x1b[0m\n'}
+[0.099764] (-) TimerEvent: {}
+[0.200093] (-) TimerEvent: {}
+[0.300434] (-) TimerEvent: {}
+[0.400773] (-) TimerEvent: {}
+[0.501106] (-) TimerEvent: {}
+[0.601453] (-) TimerEvent: {}
+[0.701725] (-) TimerEvent: {}
+[0.802017] (-) TimerEvent: {}
+[0.855142] (vision_face) StdoutLine: {'line': b'[ 26%] \x1b[32m\x1b[1mLinking CXX static library libvision_face_lib.a\x1b[0m\n'}
+[0.877578] (vision_face) StdoutLine: {'line': b'[ 43%] Built target vision_face_lib\n'}
+[0.889496] (vision_face) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target test_face_servo\x1b[0m\n'}
+[0.895777] (vision_face) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target vision_face\x1b[0m\n'}
+[0.901617] (vision_face) StdoutLine: {'line': b'[ 52%] \x1b[32m\x1b[1mLinking CXX executable test_face_tracker\x1b[0m\n'}
+[0.901816] (vision_face) StdoutLine: {'line': b'[ 52%] \x1b[32m\x1b[1mLinking CXX executable test_face_pose\x1b[0m\n'}
+[0.902084] (-) TimerEvent: {}
+[0.903938] (vision_face) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/test_face_servo.dir/test/test_face_servo.cpp.o\x1b[0m\n'}
+[0.927035] (vision_face) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/vision_face.dir/src/vision_face.cpp.o\x1b[0m\n'}
+[1.002230] (-) TimerEvent: {}
+[1.042763] (vision_face) StdoutLine: {'line': b'[ 65%] Built target test_face_pose\n'}
+[1.055323] (vision_face) StdoutLine: {'line': b'[ 69%] Built target test_face_tracker\n'}
+[1.064870] (vision_face) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/vision_face.dir/utils/vision_face_.cpp.o\x1b[0m\n'}
+[1.068843] (vision_face) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX executable test_face_detector\x1b[0m\n'}
+[1.102322] (-) TimerEvent: {}
+[1.203029] (-) TimerEvent: {}
+[1.236572] (vision_face) StdoutLine: {'line': b'[ 82%] Built target test_face_detector\n'}
+[1.266417] (vision_face) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking CXX executable test_pose_history\x1b[0m\n'}
+[1.303141] (-) TimerEvent: {}
+[1.403599] (-) TimerEvent: {}
+[1.423596] (vision_face) StdoutLine: {'line': b'[ 91%] Built target test_pose_history\n'}
+[1.503721] (-) TimerEvent: {}
+[1.604083] (-) TimerEvent: {}
+[1.704451] (-) TimerEvent: {}
+[1.804797] (-) TimerEvent: {}
+[1.905138] (-) TimerEvent: {}
+[2.007913] (-) TimerEvent: {}
+[2.108271] (-) TimerEvent: {}
+[2.208663] (-) TimerEvent: {}
+[2.309131] (-) TimerEvent: {}
+[2.409609] (-) TimerEvent: {}
+[2.510096] (-) TimerEvent: {}
+[2.610579] (-) TimerEvent: {}
+[2.712379] (-) TimerEvent: {}
+[2.812860] (-) TimerEvent: {}
+[2.914958] (-) TimerEvent: {}
+[3.015308] (-) TimerEvent: {}
+[3.115658] (-) TimerEvent: {}
+[3.216123] (-) TimerEvent: {}
+[3.317951] (-) TimerEvent: {}
+[3.418413] (-) TimerEvent: {}
+[3.518919] (-) TimerEvent: {}
+[3.619279] (-) TimerEvent: {}
+[3.719675] (-) TimerEvent: {}
+[3.820030] (-) TimerEvent: {}
+[3.920376] (-) TimerEvent: {}
+[4.020739] (-) TimerEvent: {}
+[4.121094] (-) TimerEvent: {}
+[4.221639] (-) TimerEvent: {}
+[4.322057] (-) TimerEvent: {}
+[4.422494] (-) TimerEvent: {}
+[4.522914] (-) TimerEvent: {}
+[4.623325] (-) TimerEvent: {}
+[4.723859] (-) TimerEvent: {}
+[4.767373] (vision_face) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking CXX executable test_face_servo\x1b[0m\n'}
+[4.823967] (-) TimerEvent: {}
+[4.924846] (-) TimerEvent: {}
+[4.932884] (vision_face) StdoutLine: {'line': b'[ 95%] Built target test_face_servo\n'}
+[5.024917] (-) TimerEvent: {}
+[5.125268] (-) TimerEvent: {}
+[5.225625] (-) TimerEvent: {}
+[5.325982] (-) TimerEvent: {}
+[5.426315] (-) TimerEvent: {}
+[5.526653] (-) TimerEvent: {}
+[5.626992] (-) TimerEvent: {}
+[5.727325] (-) TimerEvent: {}
+[5.827671] (-) TimerEvent: {}
+[5.928001] (-) TimerEvent: {}
+[6.028359] (-) TimerEvent: {}
+[6.128713] (-) TimerEvent: {}
+[6.229012] (-) TimerEvent: {}
+[6.329295] (-) TimerEvent: {}
+[6.429638] (-) TimerEvent: {}
+[6.529962] (-) TimerEvent: {}
+[6.630662] (-) TimerEvent: {}
+[6.730956] (-) TimerEvent: {}
+[6.831481] (-) TimerEvent: {}
+[6.933916] (-) TimerEvent: {}
+[7.034272] (-) TimerEvent: {}
+[7.134622] (-) TimerEvent: {}
+[7.235015] (-) TimerEvent: {}
+[7.336924] (-) TimerEvent: {}
+[7.437399] (-) TimerEvent: {}
+[7.537909] (-) TimerEvent: {}
+[7.638492] (-) TimerEvent: {}
+[7.738795] (-) TimerEvent: {}
+[7.839164] (-) TimerEvent: {}
+[7.939463] (-) TimerEvent: {}
+[8.039844] (-) TimerEvent: {}
+[8.140132] (-) TimerEvent: {}
+[8.240481] (-) TimerEvent: {}
+[8.340771] (-) TimerEvent: {}
+[8.441109] (-) TimerEvent: {}
+[8.541813] (-) TimerEvent: {}
+[8.644353] (-) TimerEvent: {}
+[8.744732] (-) TimerEvent: {}
+[8.845078] (-) TimerEvent: {}
+[8.945405] (-) TimerEvent: {}
+[9.045720] (-) TimerEvent: {}
+[9.146015] (-) TimerEvent: {}
+[9.246322] (-) TimerEvent: {}
+[9.346640] (-) TimerEvent: {}
+[9.447028] (-) TimerEvent: {}
+[9.547857] (-) TimerEvent: {}
+[9.648326] (-) TimerEvent: {}
+[9.748652] (-) TimerEvent: {}
+[9.848939] (-) TimerEvent: {}
+[9.949302] (-) TimerEvent: {}
+[10.049603] (-) TimerEvent: {}
+[10.149875] (-) TimerEvent: {}
+[10.250164] (-) TimerEvent: {}
+[10.350456] (-) TimerEvent: {}
+[10.450746] (-) TimerEvent: {}
+[10.551016] (-) TimerEvent: {}
+[10.651348] (-) TimerEvent: {}
+[10.751681] (-) TimerEvent: {}
+[10.852027] (-) TimerEvent: {}
+[10.952353] (-) TimerEvent: {}
+[11.052695] (-) TimerEvent: {}
+[11.153052] (-) TimerEvent: {}
+[11.253379] (-) TimerEvent: {}
+[11.353718] (-) TimerEvent: {}
+[11.454058] (-) TimerEvent: {}
+[11.554385] (-) TimerEvent: {}
+[11.654711] (-) TimerEvent: {}
+[11.755057] (-) TimerEvent: {}
+[11.855383] (-) TimerEvent: {}
+[11.955740] (-) TimerEvent: {}
+[12.056072] (-) TimerEvent: {}
+[12.156392] (-) TimerEvent: {}
+[12.256662] (-) TimerEvent: {}
+[12.356941] (-) TimerEvent: {}
+[12.457236] (-) TimerEvent: {}
+[12.557542] (-) TimerEvent: {}
+[12.657847] (-) TimerEvent: {}
+[12.758154] (-) TimerEvent: {}
+[12.858457] (-) TimerEvent: {}
+[12.959469] (-) TimerEvent: {}
+[13.059785] (-) TimerEvent: {}
+[13.160075] (-) TimerEvent: {}
+[13.260369] (-) TimerEvent: {}
+[13.360673] (-) TimerEvent: {}
+[13.460986] (-) TimerEvent: {}
+[13.561298] (-) TimerEvent: {}
+[13.661649] (-) TimerEvent: {}
+[13.761964] (-) TimerEvent: {}
+[13.862248] (-) TimerEvent: {}
+[13.962585] (-) TimerEvent: {}
+[14.062869] (-) TimerEvent: {}
+[14.163171] (-) TimerEvent: {}
+[14.263474] (-) TimerEvent: {}
+[14.363752] (-) TimerEvent: {}
+[14.464036] (-) TimerEvent: {}
+[14.564324] (-) TimerEvent: {}
+[14.664638] (-) TimerEvent: {}
+[14.764889] (-) TimerEvent: {}
+[14.865165] (-) TimerEvent: {}
+[14.965465] (-) TimerEvent: {}
+[15.065755] (-) TimerEvent: {}
+[15.166057] (-) TimerEvent: {}
+[15.266397] (-) TimerEvent: {}
+[15.366689] (-) TimerEvent: {}
+[15.466965] (-) TimerEvent: {}
+[15.567258] (-) TimerEvent: {}
+[15.667604] (-) TimerEvent: {}
+[15.768001] (-) TimerEvent: {}
+[15.868364] (-) TimerEvent: {}
+[15.968687] (-) TimerEvent: {}
+[16.068973] (-) TimerEvent: {}
+[16.169270] (-) TimerEvent: {}
+[16.269578] (-) TimerEvent: {}
+[16.369849] (-) TimerEvent: {}
+[16.470121] (-) TimerEvent: {}
+[16.570415] (-) TimerEvent: {}
+[16.670691] (-) TimerEvent: {}
+[16.770978] (-) TimerEvent: {}
+[16.871278] (-) TimerEvent: {}
+[16.971617] (-) TimerEvent: {}
+[17.071886] (-) TimerEvent: {}
+[17.172181] (-) TimerEvent: {}
+[17.272474] (-) TimerEvent: {}
+[17.372761] (-) TimerEvent: {}
+[17.473050] (-) TimerEvent: {}
+[17.573347] (-) TimerEvent: {}
+[17.673647] (-) TimerEvent: {}
+[17.773887] (-) TimerEvent: {}
+[17.874209] (-) TimerEvent: {}
+[17.974540] (-) TimerEvent: {}
+[18.074857] (-) TimerEvent: {}
+[18.175134] (-) TimerEvent: {}
+[18.277666] (-) TimerEvent: {}
+[18.377993] (-) TimerEvent: {}
+[18.478277] (-) TimerEvent: {}
+[18.578561] (-) TimerEvent: {}
+[18.678867] (-) TimerEvent: {}
+[18.779153] (-) TimerEvent: {}
+[18.879476] (-) TimerEvent: {}
+[18.979779] (-) TimerEvent: {}
+[19.080072] (-) TimerEvent: {}
+[19.180412] (-) TimerEvent: {}
+[19.280840] (-) TimerEvent: {}
+[19.381155] (-) TimerEvent: {}
+[19.481522] (-) TimerEvent: {}
+[19.581840] (-) TimerEvent: {}
+[19.682121] (-) TimerEvent: {}
+[19.782390] (-) TimerEvent: {}
+[19.882694] (-) TimerEvent: {}
+[19.983021] (-) TimerEvent: {}
+[20.083328] (-) TimerEvent: {}
+[20.183617] (-) TimerEvent: {}
+[20.283913] (-) TimerEvent: {}
+[20.384223] (-) TimerEvent: {}
+[20.484548] (-) TimerEvent: {}
+[20.584946] (-) TimerEvent: {}
+[20.685227] (-) TimerEvent: {}
+[20.785531] (-) TimerEvent: {}
+[20.885823] (-) TimerEvent: {}
+[20.986136] (-) TimerEvent: {}
+[21.086415] (-) TimerEvent: {}
+[21.186698] (-) TimerEvent: {}
+[21.287015] (-) TimerEvent: {}
+[21.387331] (-) TimerEvent: {}
+[21.487640] (-) TimerEvent: {}
+[21.587950] (-) TimerEvent: {}
+[21.688274] (-) TimerEvent: {}
+[21.788567] (-) TimerEvent: {}
+[21.888872] (-) TimerEvent: {}
+[21.989178] (-) TimerEvent: {}
+[22.089493] (-) TimerEvent: {}
+[22.189854] (-) TimerEvent: {}
+[22.290127] (-) TimerEvent: {}
+[22.390404] (-) TimerEvent: {}
+[22.490735] (-) TimerEvent: {}
+[22.591256] (-) TimerEvent: {}
+[22.692271] (-) TimerEvent: {}
+[22.793236] (-) TimerEvent: {}
+[22.893540] (-) TimerEvent: {}
+[22.993867] (-) TimerEvent: {}
+[23.094164] (-) TimerEvent: {}
+[23.194448] (-) TimerEvent: {}
+[23.294744] (-) TimerEvent: {}
+[23.395069] (-) TimerEvent: {}
+[23.495427] (-) TimerEvent: {}
+[23.539363] (vision_face) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable vision_face\x1b[0m\n'}
+[23.595521] (-) TimerEvent: {}
+[23.695799] (-) TimerEvent: {}
+[23.796080] (-) TimerEvent: {}
+[23.896352] (-) TimerEvent: {}
+[23.996657] (-) TimerEvent: {}
+[24.061815] (vision_face) StdoutLine: {'line': b'[100%] Built target vision_face\n'}
+[24.074027] (vision_face) CommandEnded: {'returncode': 0}
+[24.074499] (vision_face) JobProgress: {'identifier': 'vision_face', 'progress': 'install'}
+[24.080888] (vision_face) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/raisa/raisa-mobrob/build/vision_face'], 'cwd': '/home/raisa/raisa-mobrob/build/vision_face', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'raisa'), ('SSH_CLIENT', '192.168.200.159 46224 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('BUN_INSTALL', '/home/raisa/.bun'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/raisa/raisa-mobrob/install/reeman_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/raisa'), ('OLDPWD', '/home/raisa/raisa-mobrob/script'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/raisa/raisa-mobrob/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'raisa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/raisa/.local/bin:/home/raisa/bin:/home/raisa/.bun/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/raisa/raisa-mobrob/build/vision_face'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.200.159 46224 192.168.200.52 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/raisa/raisa-mobrob/install/vision_face:/home/raisa/raisa-mobrob/install/raisa_control:/home/raisa/raisa-mobrob/install/reeman_bridge:/home/raisa/raisa-mobrob/install/raisa_vision:/opt/ros/humble')]), 'shell': False}
+[24.086675] (vision_face) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[24.086899] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/vision_face/lib/vision_face/vision_face\n'}
+[24.088381] (vision_face) StdoutLine: {'line': b'-- Set runtime path of "/home/raisa/raisa-mobrob/install/vision_face/lib/vision_face/vision_face" to ""\n'}
+[24.088547] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/config\n'}
+[24.088639] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/config/vision_config.yaml\n'}
+[24.088734] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/package_run_dependencies/vision_face\n'}
+[24.088834] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/parent_prefix_path/vision_face\n'}
+[24.088938] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/ament_prefix_path.sh\n'}
+[24.089036] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/ament_prefix_path.dsv\n'}
+[24.089097] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/path.sh\n'}
+[24.089185] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/path.dsv\n'}
+[24.089273] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.bash\n'}
+[24.089334] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.sh\n'}
+[24.089393] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.zsh\n'}
+[24.089454] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.dsv\n'}
+[24.089517] (vision_face) StdoutLine: {'line': b'-- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.dsv\n'}
+[24.089581] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/packages/vision_face\n'}
+[24.089645] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/cmake/vision_faceConfig.cmake\n'}
+[24.089702] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/cmake/vision_faceConfig-version.cmake\n'}
+[24.089763] (vision_face) StdoutLine: {'line': b'-- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.xml\n'}
+[24.090895] (vision_face) CommandEnded: {'returncode': 0}
+[24.096773] (-) TimerEvent: {}
+[24.102849] (vision_face) JobEnded: {'identifier': 'vision_face', 'rc': 0}
+[24.103427] (-) EventReactorShutdown: {}

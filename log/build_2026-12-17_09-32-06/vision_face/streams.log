@@ -1,0 +1,84 @@
+[0.036s] Invoking command in '/home/raisa/raisa-mobrob/build/vision_face': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/vision_face
+[0.391s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.391s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.395s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.398s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.414s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.436s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.458s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.510s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.516s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.638s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.698s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.715s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.746s] -- vision_face: OpenCV 4.5.4 (/usr/lib/x86_64-linux-gnu/cmake/opencv4)
+[0.749s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[0.750s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.831s] -- Configuring done
+[0.869s] -- Generating done
+[0.876s] -- Build files have been written to: /home/raisa/raisa-mobrob/build/vision_face
+[0.898s] Consolidate compiler generated dependencies of target gtest_main
+[0.905s] Consolidate compiler generated dependencies of target vision_face_lib
+[0.916s] [  5%] Built target gtest_main
+[0.919s] [  8%] Building CXX object CMakeFiles/vision_face_lib.dir/utils/vision_gate_.cpp.o
+[0.924s] Consolidate compiler generated dependencies of target gtest
+[0.934s] [ 14%] Built target gtest
+[0.941s] [ 17%] Building CXX object CMakeFiles/vision_face_lib.dir/utils/vision_order_.cpp.o
+[1.315s] [ 20%] Building CXX object CMakeFiles/vision_face_lib.dir/utils/hand_trigger_.cpp.o
+[1.623s] [ 22%] Linking CXX static library libvision_face_lib.a
+[1.648s] [ 40%] Built target vision_face_lib
+[1.657s] Consolidate compiler generated dependencies of target test_face_tracker
+[1.660s] Consolidate compiler generated dependencies of target vision_face
+[1.665s] [ 42%] Linking CXX executable test_face_tracker
+[1.685s] [ 45%] Building CXX object CMakeFiles/vision_face.dir/src/vision_face.cpp.o
+[1.765s] [ 48%] Built target test_face_tracker
+[1.774s] Consolidate compiler generated dependencies of target test_face_pose
+[1.782s] [ 51%] Linking CXX executable test_face_pose
+[1.878s] [ 54%] Built target test_face_pose
+[1.887s] Consolidate compiler generated dependencies of target test_face_servo
+[1.895s] [ 57%] Linking CXX executable test_face_servo
+[1.988s] [ 60%] Built target test_face_servo
+[1.996s] Consolidate compiler generated dependencies of target test_fast_servo
+[2.008s] [ 62%] Linking CXX executable test_fast_servo
+[2.100s] [ 65%] Built target test_fast_servo
+[2.109s] Consolidate compiler generated dependencies of target test_face_detector
+[2.117s] [ 68%] Linking CXX executable test_face_detector
+[2.218s] [ 71%] Built target test_face_detector
+[2.227s] Consolidate compiler generated dependencies of target test_pose_history
+[2.238s] [ 74%] Linking CXX executable test_pose_history
+[2.318s] [ 77%] Built target test_pose_history
+[2.332s] [ 80%] Building CXX object CMakeFiles/test_vision_gate.dir/test/test_vision_gate.cpp.o
+[3.489s] [ 82%] Linking CXX executable test_vision_gate
+[3.563s] [ 82%] Built target test_vision_gate
+[3.577s] [ 85%] Building CXX object CMakeFiles/test_vision_order.dir/test/test_vision_order.cpp.o
+[4.513s] [ 88%] Linking CXX executable test_vision_order
+[4.588s] [ 88%] Built target test_vision_order
+[4.604s] [ 91%] Building CXX object CMakeFiles/test_hand_trigger.dir/test/test_hand_trigger.cpp.o
+[4.959s] [ 94%] Building CXX object CMakeFiles/vision_face.dir/utils/vision_face_.cpp.o
+[5.729s] [ 97%] Linking CXX executable test_hand_trigger
+[5.802s] [ 97%] Built target test_hand_trigger
+[31.316s] [100%] Linking CXX executable vision_face
+[31.917s] [100%] Built target vision_face
+[31.925s] Invoked command in '/home/raisa/raisa-mobrob/build/vision_face' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/raisa/raisa-mobrob/build/vision_face
+[31.931s] Invoking command in '/home/raisa/raisa-mobrob/build/vision_face': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/vision_face
+[31.936s] -- Install configuration: "Release"
+[31.937s] -- Installing: /home/raisa/raisa-mobrob/install/vision_face/lib/vision_face/vision_face
+[31.939s] -- Set runtime path of "/home/raisa/raisa-mobrob/install/vision_face/lib/vision_face/vision_face" to ""
+[31.939s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/config
+[31.939s] -- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/config/vision_config.yaml
+[31.939s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/package_run_dependencies/vision_face
+[31.939s] -- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/parent_prefix_path/vision_face
+[31.939s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/ament_prefix_path.sh
+[31.939s] -- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/ament_prefix_path.dsv
+[31.940s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/path.sh
+[31.940s] -- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/environment/path.dsv
+[31.940s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.bash
+[31.940s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.sh
+[31.940s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.zsh
+[31.940s] -- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/local_setup.dsv
+[31.940s] -- Installing: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.dsv
+[31.940s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/ament_index/resource_index/packages/vision_face
+[31.940s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/cmake/vision_faceConfig.cmake
+[31.940s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/cmake/vision_faceConfig-version.cmake
+[31.940s] -- Up-to-date: /home/raisa/raisa-mobrob/install/vision_face/share/vision_face/package.xml
+[31.942s] Invoked command in '/home/raisa/raisa-mobrob/build/vision_face' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/raisa/raisa-mobrob/build/vision_face

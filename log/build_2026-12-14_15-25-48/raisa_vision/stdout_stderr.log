@@ -1,0 +1,41 @@
+running egg_info
+writing ../../build/raisa_vision/raisa_vision.egg-info/PKG-INFO
+writing dependency_links to ../../build/raisa_vision/raisa_vision.egg-info/dependency_links.txt
+writing entry points to ../../build/raisa_vision/raisa_vision.egg-info/entry_points.txt
+writing requirements to ../../build/raisa_vision/raisa_vision.egg-info/requires.txt
+writing top-level names to ../../build/raisa_vision/raisa_vision.egg-info/top_level.txt
+reading manifest file '../../build/raisa_vision/raisa_vision.egg-info/SOURCES.txt'
+writing manifest file '../../build/raisa_vision/raisa_vision.egg-info/SOURCES.txt'
+running build
+running build_py
+copying raisa_vision/calibrate_camera.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+copying raisa_vision/__init__.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+copying raisa_vision/gst_streamer.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+copying raisa_vision/face_pose_node.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+copying raisa_vision/tracker.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+copying raisa_vision/pnp.py -> /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision
+running install
+running install_lib
+copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/calibrate_camera.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/__init__.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/gst_streamer.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/face_pose_node.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/tracker.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+copying /home/raisa/raisa-mobrob/build/raisa_vision/build/lib/raisa_vision/pnp.py -> /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision
+byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/calibrate_camera.py to calibrate_camera.cpython-310.pyc
+byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/gst_streamer.py to gst_streamer.cpython-310.pyc
+byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/face_pose_node.py to face_pose_node.cpython-310.pyc
+byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/tracker.py to tracker.cpython-310.pyc
+byte-compiling /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision/pnp.py to pnp.cpython-310.pyc
+running install_data
+copying resource/raisa_vision -> /home/raisa/raisa-mobrob/install/raisa_vision/share/ament_index/resource_index/packages
+copying package.xml -> /home/raisa/raisa-mobrob/install/raisa_vision/share/raisa_vision
+copying launch/face_pose.launch.py -> /home/raisa/raisa-mobrob/install/raisa_vision/share/raisa_vision/launch
+running install_egg_info
+removing '/home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision-0.1.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/raisa_vision/raisa_vision.egg-info to /home/raisa/raisa-mobrob/install/raisa_vision/lib/python3.10/site-packages/raisa_vision-0.1.0-py3.10.egg-info
+running install_scripts
+Installing calibrate_camera script to /home/raisa/raisa-mobrob/install/raisa_vision/lib/raisa_vision
+Installing face_pose_node script to /home/raisa/raisa-mobrob/install/raisa_vision/lib/raisa_vision
+writing list of installed files to '/home/raisa/raisa-mobrob/build/raisa_vision/install.log'

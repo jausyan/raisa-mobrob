@@ -1,0 +1,35 @@
+-- run_test.py: invoking following command in '/home/raisa/raisa-mobrob/build/raisa_control':
+ - /home/raisa/raisa-mobrob/build/raisa_control/test_mission --gtest_output=xml:/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_mission.gtest.xml
+
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 6 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 3 tests from MissionCommand
+[ RUN      ] MissionCommand.DeliveryParses
+[       OK ] MissionCommand.DeliveryParses (0 ms)
+[ RUN      ] MissionCommand.GuideAndOptionalHome
+[       OK ] MissionCommand.GuideAndOptionalHome (0 ms)
+[ RUN      ] MissionCommand.RefusesAnythingMalformed
+[       OK ] MissionCommand.RefusesAnythingMalformed (0 ms)
+[----------] 3 tests from MissionCommand (0 ms total)
+
+[----------] 1 test from MissionUi
+[ RUN      ] MissionUi.JsonShape
+[       OK ] MissionUi.JsonShape (0 ms)
+[----------] 1 test from MissionUi (0 ms total)
+
+[----------] 2 tests from Mission
+[ RUN      ] Mission.ParsesAHelpCommand
+[       OK ] Mission.ParsesAHelpCommand (0 ms)
+[ RUN      ] Mission.RefusesBadHelpCommands
+[       OK ] Mission.RefusesBadHelpCommands (0 ms)
+[----------] 2 tests from Mission (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 3 test suites ran. (0 ms total)
+[  PASSED  ] 6 tests.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_mission.gtest.xml'
+-- run_test.py: verify result file '/home/raisa/raisa-mobrob/build/raisa_control/test_results/raisa_control/test_mission.gtest.xml'
