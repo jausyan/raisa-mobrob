@@ -1,9 +1,0 @@
-test_vision 4 0.0141558
-test_fusion 4 0.0145887
-test_servo 4 0.0150869
-test_center 4 6.4613
-test_gesture 5 0.0144131
-test_mission 2 0.0299161
-test_missions 1 0
----
-test_missions

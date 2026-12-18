@@ -38,6 +38,11 @@ rosbag2_*/
 *.jpeg
 *.png
 !docs/**/*.png
+!src/raisa_web/raisa_web/web/*.png
+
+# scratch backups and typescript logs
+*.bak_*
+typescript
 
 # vendor SDK documents from Reeman (PDFs/zip, not ours to redistribute, 7 MB)
 dev/

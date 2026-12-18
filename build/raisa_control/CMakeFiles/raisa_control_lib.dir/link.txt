@@ -1,2 +1,0 @@
-/usr/bin/ar qc libraisa_control_lib.a CMakeFiles/raisa_control_lib.dir/src/testing/raisa_controller.cpp.o CMakeFiles/raisa_control_lib.dir/utils/control_.cpp.o CMakeFiles/raisa_control_lib.dir/utils/vision_.cpp.o CMakeFiles/raisa_control_lib.dir/utils/fusion_.cpp.o CMakeFiles/raisa_control_lib.dir/utils/servo_.cpp.o CMakeFiles/raisa_control_lib.dir/utils/gesture_.cpp.o CMakeFiles/raisa_control_lib.dir/utils/mission_.cpp.o CMakeFiles/raisa_control_lib.dir/utils/missions_.cpp.o
-/usr/bin/ranlib libraisa_control_lib.a

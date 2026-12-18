@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuites tests="4" failures="0" disabled="0" errors="0" time="0" timestamp="2026-12-18T16:05:28" name="AllTests">
-  <testsuite name="Tracker" tests="4" failures="0" disabled="0" errors="0" time="0" timestamp="2026-12-18T16:05:28">
-    <testcase name="LocksLargestAndIgnoresBiggerNewcomerFarAway" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Tracker" />
-    <testcase name="ShortOcclusionKeepsLockLongOneFreesIt" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Tracker" />
-    <testcase name="SmoothingFollows" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Tracker" />
-    <testcase name="NoBoxesNoLock" status="run" result="completed" time="0" timestamp="2026-12-18T16:05:28" classname="vision_face.Tracker" />
-  </testsuite>
-</testsuites>

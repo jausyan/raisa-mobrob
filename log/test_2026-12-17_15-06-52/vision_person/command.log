@@ -1,2 +1,0 @@
-Invoking command in '/home/raisa/raisa-mobrob/src/vision_person': PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m unittest -v
-Invoked command in '/home/raisa/raisa-mobrob/src/vision_person' returned '0': PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m unittest -v

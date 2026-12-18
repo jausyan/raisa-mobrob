@@ -1,5 +1,0 @@
-[INFO] [1797583800.191340551] [raisa_web]: panel on http://127.0.0.1:8300  (admin: /  kiosk: /kiosk)  waypoints: /home/raisa/.local/share/raisa_web/waypoints.json  kiosk window: ON  pin: none (admin = localhost only)
-[INFO] [1797583934.471153761] [raisa_web]: mission/command: guide
-[INFO] [1797583934.672019071] [raisa_web]: kiosk window opened
-[INFO] [1797583963.065449575] [raisa_web]: button: start
-[INFO] [1797584118.225459681] [raisa_web]: kiosk window closed

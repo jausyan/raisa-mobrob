@@ -1,3 +1,0 @@
-[console_scripts]
-raisa_web = raisa_web.node:main
-

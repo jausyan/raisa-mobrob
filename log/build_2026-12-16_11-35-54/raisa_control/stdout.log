@@ -1,9 +1,0 @@
-[35m[1mConsolidate compiler generated dependencies of target raisa_control_lib[0m
-[ 11%] Built target gtest
-[ 22%] Built target gtest_main
-[ 55%] Built target raisa_control_lib
-[35m[1mConsolidate compiler generated dependencies of target control[0m
-[ 77%] Built target test_fusion
-[ 77%] Built target test_servo
-[ 88%] Built target test_vision
-[ 94%] [32mBuilding CXX object CMakeFiles/control.dir/src/mission/control.cpp.o[0m
