@@ -379,3 +379,5 @@ W0000 00:00:1797580441.238302   22529 landmark_projection_calculator.cc:186] Usi
 [INFO] [1797584195.862903873] [person_fusion_node]: PERSON IN FRONT: dist=3.15 m bearing=+39.8 deg src=pose conf=0.93 lidar_pts=4
 [INFO] [1797584224.484449693] [person_fusion_node]: front clear
 [INFO] [1797584225.483115583] [person_fusion_node]: PERSON IN FRONT: dist=3.96 m bearing=+34.9 deg src=pose conf=0.91 lidar_pts=4
+[INFO] [1797585225.231124576] [person_fusion_node]: front clear
+[INFO] [1797585225.982975028] [person_fusion_node]: PERSON IN FRONT: dist=0.91 m bearing=-11.5 deg src=pose conf=0.83 lidar_pts=11
